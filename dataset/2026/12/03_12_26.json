@@ -15,16 +15,18 @@
       "University of Pennsylvania"
     ],
     "people": [],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/cg9x4m2p7q1z.png",
+    "image_prompt": "Photorealistic news-style scene: sleek AI lab with translucent holographic cell diagrams and a glowing GPU core, stylized CAR T cell visuals targeting resistant thyroid cancer cells; modern researchers in lab coats; cool blue lighting, high detail, realistic depth of field, cinematic, no text."
   },
   {
     "date": "2026-12-02",
     "source_file": "Daily Tech News Compilation (4).pdf",
     "page": 3,
-    "title": "Gemini 4 Live Just Crushed Voice AI Prices by 3x—Is OpenAI in Trouble?",
+    "title": "Gemini 4 Live Just Crushed Voice AI Prices by 3x\u2014Is OpenAI in Trouble?",
     "summary": "Google DeepMind launched Gemini 4 Live and Gemini 4 Live Translate, real-time speech-to-speech and multimodal streaming APIs priced around $0.023 per minute for active audio. The release cuts time-to-first-audio to 0.39 seconds on Big Bench Audio and adds Proactive Video mode and translation across more than 70 languages with SynthID watermarking.",
     "engagement": "High",
-    "raw_text": "So check this out—the voice AI war just got way more aggressive! Google DeepMind rolled out Gemini 4 Live and Gemini 4 Live Translate, undercutting rivals like OpenAI and ElevenLabs by more than 3x at roughly two cents per minute of active audio. Here's the wild part: it streams audio and video over a WebSocket, hits a 0.39-second response time on Big Bench Audio, and even includes a Proactive Video mode that can watch a live feed and speak up on its own. We are also getting live translation across over 70 languages while keeping speaker identity intact. Honestly, this is huge if you build voice agents or live translation tools, though I will say Phonic 1.1 still edges it out on tough multi-step agent tasks and we still need independent stress tests under noisy real-world calls. What do you think—does pricing like this force every competitor to slash rates right now?",
+    "raw_text": "So check this out\u2014the voice AI war just got way more aggressive! Google DeepMind rolled out Gemini 4 Live and Gemini 4 Live Translate, undercutting rivals like OpenAI and ElevenLabs by more than 3x at roughly two cents per minute of active audio. Here's the wild part: it streams audio and video over a WebSocket, hits a 0.39-second response time on Big Bench Audio, and even includes a Proactive Video mode that can watch a live feed and speak up on its own. We are also getting live translation across over 70 languages while keeping speaker identity intact. Honestly, this is huge if you build voice agents or live translation tools, though I will say Phonic 1.1 still edges it out on tough multi-step agent tasks and we still need independent stress tests under noisy real-world calls. What do you think\u2014does pricing like this force every competitor to slash rates right now?",
     "id": "g4l8k3n5v2y9",
     "category": "AI",
     "companies": [
@@ -39,7 +41,9 @@
     "people": [
       "Carl Franzen"
     ],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/g4l8k3n5v2y9.png",
+    "image_prompt": "Photorealistic newsroom scene: a sleek AI server rack glowing with holographic audio waveforms and floating multilingual chat bubbles, split-screen comparison of price tags as fading shadow icons (no text), dynamic motion blur suggesting real-time streaming, dramatic cool lighting, high contrast, news-style realism, ultra-detailed, no text."
   },
   {
     "date": "2026-12-02",
@@ -48,7 +52,7 @@
     "title": "Jensen Huang Grilled for 12 Hours Over China Chip Diversions!",
     "summary": "Following a nearly 12-hour closed-door congressional interview, Nvidia CEO Jensen Huang acknowledged that restricted Nvidia AI chips had been diverted to China while saying he was unaware of any Blackwell chips entering the country. House lawmakers accused him of willful blindness regarding national security and unattended devices, and Nvidia general counsel Tim Teter faced questioning ahead of Huang's Senate Banking Committee appearance.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge and super dramatic—Nvidia CEO Jensen Huang just spent nearly 12 hours being grilled behind closed doors by House lawmakers over AI chip diversions to China. So check this out: after years of pushing back on diversion claims, Huang acknowledged that restricted Nvidia chips had reached China, though he said he didn't know of any Blackwell chips making it there. Here's the wild part: lawmakers threw around accusations of willful blindness and pressed him about leaving devices unattended in China alongside a former Megaspeed executive he had an affair with, while general counsel Tim Teter also got pulled into questioning. I find this whole geopolitical chess match wild because Nvidia is right at the center of global tech power and export rules. Keep an eye on what comes out of the Senate hearing because the fallout here could reshape how AI hardware is tracked and sold worldwide.",
+    "raw_text": "Honestly, this is huge and super dramatic\u2014Nvidia CEO Jensen Huang just spent nearly 12 hours being grilled behind closed doors by House lawmakers over AI chip diversions to China. So check this out: after years of pushing back on diversion claims, Huang acknowledged that restricted Nvidia chips had reached China, though he said he didn't know of any Blackwell chips making it there. Here's the wild part: lawmakers threw around accusations of willful blindness and pressed him about leaving devices unattended in China alongside a former Megaspeed executive he had an affair with, while general counsel Tim Teter also got pulled into questioning. I find this whole geopolitical chess match wild because Nvidia is right at the center of global tech power and export rules. Keep an eye on what comes out of the Senate hearing because the fallout here could reshape how AI hardware is tracked and sold worldwide.",
     "id": "jhc7w2r9t4b6",
     "category": "Policy",
     "companies": [
@@ -65,7 +69,9 @@
       "Donald Trump",
       "Ro Khanna"
     ],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/jhc7w2r9t4b6.png",
+    "image_prompt": "Photojournalistic newsroom scene: stern U.S. Capitol hallway, fluorescent lights, blurred security agents. Center: suited Jensen Huang, tense expression, flanked by aides, holding folder. Foreground: tense congressional staff with cables/phones. Background: shadowy committee doors, dramatic moody lighting, realistic, high-detail, no text."
   },
   {
     "date": "2026-12-02",
@@ -74,7 +80,7 @@
     "title": "Zero Drivers in Las Vegas! Motional Robotaxis Go Live on Uber",
     "summary": "Hyundai Motor Group's autonomous vehicle unit Motional launched fully driverless commercial robotaxi rides on Uber in Las Vegas using Hyundai Ioniq 5 vehicles with no safety driver behind the wheel. Initial coverage spans designated pick-up spots on the Las Vegas Strip, Downtown District, and Town Square while excluding airport trips, and riders can opt for a human driver if matched.",
     "engagement": "High",
-    "raw_text": "So check this out—if you are heading to Vegas soon, your Uber might pull up with nobody in the driver's seat! Motional, Hyundai's autonomous driving unit, officially launched fully driverless commercial robotaxis on Uber in Las Vegas using Ioniq 5s with zero safety driver inside. Here's the wild part: they are picking up passengers on the Strip, Downtown, and Town Square right now, though airport runs are off the table for now and you can still switch to a human driver if you want. I am genuinely stoked to see real driverless competition heating up alongside Zoox in cities like Vegas, even if industry folks doubt anyone hits the full 7,000-vehicle permit ceiling in 2027. Would you hop in a completely driverless car on the Vegas Strip, or would you hit that human-driver button first?",
+    "raw_text": "So check this out\u2014if you are heading to Vegas soon, your Uber might pull up with nobody in the driver's seat! Motional, Hyundai's autonomous driving unit, officially launched fully driverless commercial robotaxis on Uber in Las Vegas using Ioniq 5s with zero safety driver inside. Here's the wild part: they are picking up passengers on the Strip, Downtown, and Town Square right now, though airport runs are off the table for now and you can still switch to a human driver if you want. I am genuinely stoked to see real driverless competition heating up alongside Zoox in cities like Vegas, even if industry folks doubt anyone hits the full 7,000-vehicle permit ceiling in 2027. Would you hop in a completely driverless car on the Vegas Strip, or would you hit that human-driver button first?",
     "id": "mtv5d8h1k6p3",
     "category": "Hardware",
     "companies": [
@@ -88,16 +94,18 @@
     "people": [
       "Kirsten Korosec"
     ],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/mtv5d8h1k6p3.png",
+    "image_prompt": "Ultra-realistic news photo: sleek Hyundai Ioniq 5 robotaxi idling curbside on the Las Vegas Strip at dusk, no driver visible, Uber branding implied (no text), glowing skyline bokeh, neon reflections on wet pavement, diverse passengers boarding, cinematic lighting, shallow depth of field, high detail."
   },
   {
     "date": "2026-12-01",
     "source_file": "Daily Tech News Compilation (4).pdf",
     "page": 8,
-    "title": "Two More 'Dire Wolf' Pups Born—Is De-Extinction Getting Real?",
+    "title": "Two More 'Dire Wolf' Pups Born\u2014Is De-Extinction Getting Real?",
     "summary": "Colossal Biosciences announced two additional gene-edited male pups, Baer and Ghost, born via surrogate domestic dogs from a second gray wolf cell line edited with its 20-locus Dire Wolf Panel. The two pups join Romulus, Remus, and Khaleesi to form a five-wolf pack as the company aims for six to eight animals, while outside ecologists note they are engineered gray wolves rather than true Pleistocene dire wolves.",
     "engagement": "High",
-    "raw_text": "Here's the wild part if you love sci-fi-level science: Colossal Biosciences just welcomed two more gene-edited pups named Baer and Ghost into its dire wolf project, bringing the pack up to five. So check this out—they used a second gray wolf cell line modified with a 20-locus panel and surrogate domestic dogs to bring Baer and Ghost into the world. I think the gene-editing tech behind this is mind-blowing, especially with plans to grow the pack and eventually work toward fertile females. At the same time, we have to keep it real: ecologists point out these are genetically modified gray wolves rather than true ancient dire wolves, and raising larger packs brings real questions about genetics and space. Still, watching de-extinction biotech push boundaries like this makes for some of the wildest headlines in science right now.",
+    "raw_text": "Here's the wild part if you love sci-fi-level science: Colossal Biosciences just welcomed two more gene-edited pups named Baer and Ghost into its dire wolf project, bringing the pack up to five. So check this out\u2014they used a second gray wolf cell line modified with a 20-locus panel and surrogate domestic dogs to bring Baer and Ghost into the world. I think the gene-editing tech behind this is mind-blowing, especially with plans to grow the pack and eventually work toward fertile females. At the same time, we have to keep it real: ecologists point out these are genetically modified gray wolves rather than true ancient dire wolves, and raising larger packs brings real questions about genetics and space. Still, watching de-extinction biotech push boundaries like this makes for some of the wildest headlines in science right now.",
     "id": "dwp4m7x2z9c1",
     "category": "Science",
     "companies": [
@@ -105,21 +113,23 @@
     ],
     "people": [
       "Ben Lamm",
-      "Rafael Márquez",
+      "Rafael M\u00e1rquez",
       "Stuart Pimm",
       "Christina Larson",
       "Jeffrey Kluger"
     ],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/dwp4m7x2z9c1.png",
+    "image_prompt": "Realistic wildlife photo-style scene: two newly born gene-edited \u201cdire wolf\u201d pups with gray wolf features lying with a domestic surrogate dog in a clean, softly lit vet barn. Behind them, a subtle blurred lab backdrop. Natural fur detail, calm dramatic mood, high-res, no text."
   },
   {
     "date": "2026-11-12",
     "source_file": "AI Research & Models (1).pdf",
     "page": 1,
-    "title": "Samsung's Gemini Smart Glasses Drop Dec 10—Are Phones Next?",
+    "title": "Samsung's Gemini Smart Glasses Drop Dec 10\u2014Are Phones Next?",
     "summary": "Samsung announced that its Gemini-powered Samsung Intelligent Eyewear, developed alongside Gentle Monster and Warby Parker, will launch in the U.S. on December 10. Weighing around 41 grams and running on a Snapdragon AR1 Gen 1 chip with a 12MP HDR camera and open-ear audio, the glasses offer hands-free landmark identification, menu translation, and content summaries.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge for wearable tech—Samsung is launching Gemini-powered smart glasses in the U.S. on December 10, teaming up with Gentle Monster and Warby Parker so they actually look like stylish eyewear. So check this out: weighing roughly 41 grams with a Snapdragon AR1 Gen 1 chip, a 12MP HDR camera, and open-ear audio, they can spot landmarks, translate menus on the fly, and summarize whiteboards hands-free. I am really curious to see if fashion collabs plus Gemini voice and camera smarts finally make smart glasses feel natural in everyday life. We've seen plenty of wearable hype cycles come and go, so I cannot wait to see how these hold up once real users put them through daily errands. Would you actually wear AI glasses out in public every day?",
+    "raw_text": "Honestly, this is huge for wearable tech\u2014Samsung is launching Gemini-powered smart glasses in the U.S. on December 10, teaming up with Gentle Monster and Warby Parker so they actually look like stylish eyewear. So check this out: weighing roughly 41 grams with a Snapdragon AR1 Gen 1 chip, a 12MP HDR camera, and open-ear audio, they can spot landmarks, translate menus on the fly, and summarize whiteboards hands-free. I am really curious to see if fashion collabs plus Gemini voice and camera smarts finally make smart glasses feel natural in everyday life. We've seen plenty of wearable hype cycles come and go, so I cannot wait to see how these hold up once real users put them through daily errands. Would you actually wear AI glasses out in public every day?",
     "id": "sge3n9q6t2w8",
     "category": "Hardware",
     "companies": [
@@ -131,7 +141,9 @@
       "Meta"
     ],
     "people": [],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/sge3n9q6t2w8.png",
+    "image_prompt": "Realistic high-quality news photo: a modern adult wearing sleek Samsung Gemini smart glasses with subtle AR HUD glow, standing on a city sidewalk near landmark signs (no text). Warm daylight, 41g lightweight feel, open-ear audio visible, confident tech mood, shallow depth of field."
   },
   {
     "date": "2026-12-02",
@@ -140,7 +152,7 @@
     "title": "50 Million Boxes Unloaded! Boston Dynamics Stretch Hits Huge Milestone",
     "summary": "Boston Dynamics announced that its Stretch autonomous warehouse robots have unloaded more than 50 million boxes, equivalent to roughly 100,000 elephants in weight, while rolling out a second-generation model with reliability upgrades. Deployed across logistics and retail operators including DHL, Gap Inc., Maersk, Puma, and Arvato, Stretch handles up to about 1,000 cases per hour with 50-pound payloads.",
     "engagement": "High",
-    "raw_text": "So check this out—Boston Dynamics just hit a massive milestone with its Stretch warehouse robots unloading over 50 million boxes! Here's the wild part: that equals roughly 100,000 elephants in weight, with individual units capable of unloading around 1,000 boxes an hour and lifting 50-pound loads. We are seeing companies like DHL, Gap, Maersk, and Puma use these robots on real logistics lines right as a second-generation Stretch rolls out with better reliability. Honestly, unloading containers is grueling work, so seeing practical warehouse robots scale to tens of millions of cases shows how fast physical automation is moving. It is not flashy like a sci-fi android in your living room, but to me, this is what real-world robotics momentum looks like.",
+    "raw_text": "So check this out\u2014Boston Dynamics just hit a massive milestone with its Stretch warehouse robots unloading over 50 million boxes! Here's the wild part: that equals roughly 100,000 elephants in weight, with individual units capable of unloading around 1,000 boxes an hour and lifting 50-pound loads. We are seeing companies like DHL, Gap, Maersk, and Puma use these robots on real logistics lines right as a second-generation Stretch rolls out with better reliability. Honestly, unloading containers is grueling work, so seeing practical warehouse robots scale to tens of millions of cases shows how fast physical automation is moving. It is not flashy like a sci-fi android in your living room, but to me, this is what real-world robotics momentum looks like.",
     "id": "bds6k1v8r4j5",
     "category": "Robotics",
     "companies": [
@@ -152,7 +164,9 @@
       "Arvato"
     ],
     "people": [],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/bds6k1v8r4j5.png",
+    "image_prompt": "Realistic high-quality newsroom-style photo: Boston Dynamics Stretch autonomous warehouse robot unloading stacked cases onto a conveyor in a modern logistics facility. Dynamic motion blur, bright industrial lighting, DHL/Gap-like warehouse racks, workers in background, sleek second-gen design, optimistic milestone mood, ultra-detailed, no text."
   },
   {
     "date": "2026-12-01",
@@ -161,7 +175,7 @@
     "title": "Amazon Drops Ergo: A 1.1T Open-Weight Coding Model at re:Invent",
     "summary": "At AWS re:Invent, Amazon's Frontier Model Research team introduced Amazon Ergo, a 1.1-trillion-parameter mixture-of-experts open-weight model built for coding and agentic workflows with 55 billion active parameters per token. Priced around $1 per million input tokens and $3 per million output tokens, Ergo runs at over 400 output tokens per second on AWS Trainium3 accelerators.",
     "engagement": "Medium",
-    "raw_text": "So check this out for anyone building with code or AI agents—Amazon just launched Ergo at AWS re:Invent, and it is a 1.1-trillion-parameter open-weight mixture-of-experts model! Here's the wild part: only 55 billion parameters are active per token, and on AWS Trainium3 hardware it hits over 400 output tokens per second at roughly $1 per million input tokens and $3 per million output tokens. I think it is a big deal that AWS is stepping into open-weight models with a heavy hitter aimed straight at coding and agent tasks. Of course, benchmark claims always need real-world developer testing to prove how they hold up against top rivals, so I am watching how builders actually adopt it. Still, cheaper, faster open-weight models give devs way more room to experiment.",
+    "raw_text": "So check this out for anyone building with code or AI agents\u2014Amazon just launched Ergo at AWS re:Invent, and it is a 1.1-trillion-parameter open-weight mixture-of-experts model! Here's the wild part: only 55 billion parameters are active per token, and on AWS Trainium3 hardware it hits over 400 output tokens per second at roughly $1 per million input tokens and $3 per million output tokens. I think it is a big deal that AWS is stepping into open-weight models with a heavy hitter aimed straight at coding and agent tasks. Of course, benchmark claims always need real-world developer testing to prove how they hold up against top rivals, so I am watching how builders actually adopt it. Still, cheaper, faster open-weight models give devs way more room to experiment.",
     "id": "amz2p8l5c9x3",
     "category": "AI",
     "companies": [
@@ -169,7 +183,9 @@
       "AWS"
     ],
     "people": [],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/amz2p8l5c9x3.png",
+    "image_prompt": "Futuristic AWS re:Invent keynote hall with glowing servers and holographic code streams forming a giant \u201cE\u201d silhouette, warm stage lights, tech journalists, subtle Amazon cloud motif, dynamic depth of field, cinematic realism, high detail, no text."
   },
   {
     "date": "2026-12-01",
@@ -178,7 +194,7 @@
     "title": "AWS Unveils Trainium3SR Chip to Cut AI Inference Bottlenecks",
     "summary": "At AWS re:Invent, Amazon announced Trainium3SR, an SRAM-based AI inference accelerator designed to hold entire models within on-chip memory rather than relying on external DRAM. By reducing external memory bottlenecks, the chip aims to speed up inference responses for large models like Ergo and compete against specialized inference chipmakers such as Cerebras.",
     "engagement": "Medium",
-    "raw_text": "Here's the wild part if you geek out over AI hardware: AWS just announced Trainium3SR at re:Invent, a new inference chip built around on-chip SRAM instead of leaning on external DRAM. So check this out—fitting whole models into memory right on the chip helps slash latency and speed up responses for big models like Ergo, putting AWS right in the mix against inference rivals like Cerebras. I love watching the chip race get weirder and more specialized because latency is often the biggest bottleneck in real apps. We'll have to see how real-world deployment numbers and pricing shake out once enterprise teams start running it at scale. Either way, custom silicon is clearly where cloud giants are placing huge bets.",
+    "raw_text": "Here's the wild part if you geek out over AI hardware: AWS just announced Trainium3SR at re:Invent, a new inference chip built around on-chip SRAM instead of leaning on external DRAM. So check this out\u2014fitting whole models into memory right on the chip helps slash latency and speed up responses for big models like Ergo, putting AWS right in the mix against inference rivals like Cerebras. I love watching the chip race get weirder and more specialized because latency is often the biggest bottleneck in real apps. We'll have to see how real-world deployment numbers and pricing shake out once enterprise teams start running it at scale. Either way, custom silicon is clearly where cloud giants are placing huge bets.",
     "id": "t3s7h4g9n1m2",
     "category": "Hardware",
     "companies": [
@@ -187,16 +203,18 @@
       "Cerebras"
     ],
     "people": [],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/t3s7h4g9n1m2.png",
+    "image_prompt": "Futuristic newsroom scene at AWS re:Invent: an illuminated semi-transparent chip hologram labeled by glow shapes (no text), intricate SRAM-like circuitry, cool blue lighting, subtle city/arena backdrop, photoreal, high contrast, sharp focus, dynamic perspective, news photo aesthetic."
   },
   {
     "date": "2026-12-02",
     "source_file": "AI Research & Models (1).pdf",
     "page": 3,
-    "title": "ChatGPT and Codex Now Share One Token Pool—Watch Your Limits!",
+    "title": "ChatGPT and Codex Now Share One Token Pool\u2014Watch Your Limits!",
     "summary": "OpenAI announced that starting in December 2026, ChatGPT and Codex usage on Plus, Pro, and Business plans will draw from a combined token allowance rather than separate quotas. Under the token-measured system, heavy coding tasks via Codex count against the same budget as GPT queries, while Instant Chat (GPT-Live) remains exempt.",
     "engagement": "High",
-    "raw_text": "So check this out if you pay for ChatGPT and use Codex—OpenAI is merging their usage limits into a single shared token pool starting this month! Here's the wild part: instead of separate buckets for ChatGPT and Codex on Plus, Pro, and Business plans, everything is metered by tokens from one combined allowance, though Instant Chat or GPT-Live gets a pass. Honestly, this is huge for power users because running heavy coding jobs can now eat into your regular chat budget, even if tying cost to actual compute makes sense from OpenAI's side. I always pay close attention when subscription rules shift from simple message caps to token budgets, because workflow habits change fast. Are you going to change how you split your coding and chat tasks with this update?",
+    "raw_text": "So check this out if you pay for ChatGPT and use Codex\u2014OpenAI is merging their usage limits into a single shared token pool starting this month! Here's the wild part: instead of separate buckets for ChatGPT and Codex on Plus, Pro, and Business plans, everything is metered by tokens from one combined allowance, though Instant Chat or GPT-Live gets a pass. Honestly, this is huge for power users because running heavy coding jobs can now eat into your regular chat budget, even if tying cost to actual compute makes sense from OpenAI's side. I always pay close attention when subscription rules shift from simple message caps to token budgets, because workflow habits change fast. Are you going to change how you split your coding and chat tasks with this update?",
     "id": "oai5r2t8y6u4",
     "category": "AI",
     "companies": [
@@ -205,16 +223,18 @@
     "people": [
       "Thibault Sottiaux"
     ],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/oai5r2t8y6u4.png",
+    "image_prompt": "Futuristic newsroom scene: split-screen of glowing chat bubbles and code brackets merging into a single shared stream of light tokens over a central gauge. Subtle warning glow, dynamic lighting, realistic style, high detail, shallow depth of field, cinematic mood, no text."
   },
   {
     "date": "2026-12-02",
     "source_file": "Daily Tech News Compilation (4).pdf",
     "page": 17,
     "title": "UK Supreme Court Scraps Apple's $502M Patent Bill to Optis",
-    "summary": "The UK Supreme Court unanimously overturned a Court of Appeal ruling that had ordered Apple to pay $502 million to Optis Cellular Technology over a global 4G standard-essential patent license. The court found legal errors in the appeals valuation, including its use of an Optis-Google agreement and statutory limitation treatment, and sent the case back to a different High Court judge for a new valuation while keeping the 2013–2027 royalty window.",
+    "summary": "The UK Supreme Court unanimously overturned a Court of Appeal ruling that had ordered Apple to pay $502 million to Optis Cellular Technology over a global 4G standard-essential patent license. The court found legal errors in the appeals valuation, including its use of an Optis-Google agreement and statutory limitation treatment, and sent the case back to a different High Court judge for a new valuation while keeping the 2013\u20132027 royalty window.",
     "engagement": "Medium",
-    "raw_text": "So check this out—Apple just scored a massive legal win in the UK Supreme Court, overturning a $502 million patent payout order to Optis over 4G standard-essential patents! Here's the wild part: the justices found errors in how the lower court handled comparable licensing deals and time limits, sending the valuation back for a fresh look while leaving the 2013-to-2027 royalty period in place. I find patent battles like this super important behind the scenes because FRAND licensing rates set benchmarks that ripple across the whole smartphone industry. It is not over yet since a new valuation is coming, so I will keep watching how this plays out. For a multi-hundred-million-dollar ruling, this is a major twist in tech patent law.",
+    "raw_text": "So check this out\u2014Apple just scored a massive legal win in the UK Supreme Court, overturning a $502 million patent payout order to Optis over 4G standard-essential patents! Here's the wild part: the justices found errors in how the lower court handled comparable licensing deals and time limits, sending the valuation back for a fresh look while leaving the 2013-to-2027 royalty period in place. I find patent battles like this super important behind the scenes because FRAND licensing rates set benchmarks that ripple across the whole smartphone industry. It is not over yet since a new valuation is coming, so I will keep watching how this plays out. For a multi-hundred-million-dollar ruling, this is a major twist in tech patent law.",
     "id": "apl6w9e3k7z2",
     "category": "Policy",
     "companies": [
@@ -229,16 +249,18 @@
     "people": [
       "Lord Leggatt"
     ],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/apl6w9e3k7z2.png",
+    "image_prompt": "Realistic news photo style: a solemn UK Supreme Court exterior under overcast skies, wet stone reflections, blurred pedestrians, dramatic legal atmosphere. In the foreground, subtle silhouettes of smartphones and circuit lines hinting at patent tech, cinematic lighting, sharp high-detail, no text."
   },
   {
     "date": "2026-12-01",
     "source_file": "Daily Tech News Compilation (4).pdf",
     "page": 15,
     "title": "Visa Buys BioCatch for $2.4B to Fight AI-Driven Fraud",
-    "summary": "Visa completed its $2.4 billion all-cash acquisition of behavioral biometrics company BioCatch, integrating the platform into its Value-Added Services business. BioCatch analyzes thousands of behavioral and device signals—including keystrokes, touch patterns, and AI agent activity—across more than 400 financial institutions and 20 billion monthly sessions.",
+    "summary": "Visa completed its $2.4 billion all-cash acquisition of behavioral biometrics company BioCatch, integrating the platform into its Value-Added Services business. BioCatch analyzes thousands of behavioral and device signals\u2014including keystrokes, touch patterns, and AI agent activity\u2014across more than 400 financial institutions and 20 billion monthly sessions.",
     "engagement": "Low",
-    "raw_text": "So check this out on the fintech side—Visa has officially wrapped up its $2.4 billion all-cash acquisition of BioCatch, pulling behavioral fraud detection right into its Value-Added Services lineup. Here's the wild part: BioCatch watches over 3,000 behavioral and device signals, from typing rhythms to AI agent activity, across 20 billion monthly sessions. As someone who tracks how scammers adapt alongside AI, I think spotting weird behavior before a payment clears makes a lot of sense when passwords and static checks fall short. This is definitely more of a behind-the-scenes financial infrastructure deal than a shiny consumer gadget, and integration costs will be worth watching. Still, it shows how seriously payment giants are taking AI-era account security.",
+    "raw_text": "So check this out on the fintech side\u2014Visa has officially wrapped up its $2.4 billion all-cash acquisition of BioCatch, pulling behavioral fraud detection right into its Value-Added Services lineup. Here's the wild part: BioCatch watches over 3,000 behavioral and device signals, from typing rhythms to AI agent activity, across 20 billion monthly sessions. As someone who tracks how scammers adapt alongside AI, I think spotting weird behavior before a payment clears makes a lot of sense when passwords and static checks fall short. This is definitely more of a behind-the-scenes financial infrastructure deal than a shiny consumer gadget, and integration costs will be worth watching. Still, it shows how seriously payment giants are taking AI-era account security.",
     "id": "vsb8q4m1p9n7",
     "category": "Business",
     "companies": [
@@ -249,6 +271,8 @@
     "people": [
       "Gadi Mazor"
     ],
-    "created_at": "2026-12-03T02:38:00+05:30"
+    "created_at": "2026-12-03T02:38:00+05:30",
+    "image_url": "images/03_12_26/vsb8q4m1p9n7.png",
+    "image_prompt": "Realistic news photo: a sleek fintech office with Visa-branded glass, a glowing biometric interface showing abstract behavioral signals (keystrokes, touch waves, AI activity), analysts in background, cool blue lighting, corporate mood, high detail, shallow depth of field, no text."
   }
 ]
