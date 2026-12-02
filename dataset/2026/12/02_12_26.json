@@ -1,0 +1,102 @@
+[
+  {
+    "date": "2026-12-02",
+    "source_file": "Daily Tech News Compilation (4).pdf",
+    "page": 5,
+    "title": "Bell and Nokia Put Live AI Network Tech on Commercial 5G!",
+    "summary": "Canadian telecom operator Bell and Finnish vendor Nokia announced they are deploying AI-powered network software directly onto Bell's live commercial 5G network rather than keeping it in lab trials. Existing subscribers do not need new devices or plan changes as the companies target fault prediction, traffic optimization, and energy savings.",
+    "engagement": "Medium",
+    "raw_text": "So check this out—Bell and Nokia are rolling out AI-powered network software right onto a live commercial 5G network! Here's the wild part: it is moving out of isolated lab trials and handling real subscriber traffic without forcing customers to switch phones or plans. I like seeing AI show up in behind-the-scenes telecom infrastructure to spot faults early and save power, though we still have not seen hard performance numbers or full rollout maps yet. Still, when major carriers start letting AI manage live network traffic, it is a solid signal of where telecom is headed. Would you trust AI quietly tuning your 5G connection in the background?",
+    "id": "bn5g9x3m7v2q",
+    "category": "Hardware",
+    "companies": [
+      "Bell",
+      "Nokia"
+    ],
+    "people": [
+      "Swapnil Palash"
+    ],
+    "created_at": "2026-12-03T02:40:00+05:30"
+  },
+  {
+    "date": "2026-12-02",
+    "source_file": "Daily Tech News Compilation (4).pdf",
+    "page": 5,
+    "title": "Google Changes Gmail and Drive Rules for AI Agents by Feb 2027!",
+    "summary": "Starting February 1, 2027, AI agents connecting to Gmail, Google Drive, and other Google Workspace tools must use Google's dedicated agent interfaces instead of traditional application APIs, following a November 24 announcement. The shift gives Workspace admins tighter controls over what agents send while requiring developers to adapt to new endpoints and potential volume-based costs.",
+    "engagement": "Medium",
+    "raw_text": "Here's the wild part if you build AI agents that touch Gmail or Google Drive—Google is requiring agents to move to dedicated agent interfaces starting February 1, 2027! So check this out: instead of leaning on standard app APIs and broad human permissions, companies get tighter admin controls over what AI assistants actually send out. Honestly, for anyone building automation workflows, this is a big heads-up because you will likely have to rework integrations and watch out for new API pricing before the deadline hits. Security and governance are obviously huge in enterprise software, even if extra rules mean more work for builders. Are you already planning around stricter agent permissions in your workflows?",
+    "id": "gws4k8p2n6t1",
+    "category": "AI",
+    "companies": [
+      "Google"
+    ],
+    "people": [
+      "Vikram Rathnam"
+    ],
+    "created_at": "2026-12-03T02:40:00+05:30"
+  },
+  {
+    "date": "2026-12-02",
+    "source_file": "Daily Tech News Compilation (4).pdf",
+    "page": 15,
+    "title": "Twitch CEO Dan Clancy Steps Down After Nearly Four Years!",
+    "summary": "Dan Clancy announced he is stepping down as CEO of Amazon-owned livestreaming platform Twitch after joining as president in 2019 and becoming CEO in 2023. No replacement has been announced yet, and Clancy plans to stay on until a successor is named before continuing in the Twitch community as a streamer.",
+    "engagement": "High",
+    "raw_text": "So check this out—Twitch CEO Dan Clancy is stepping down after nearly four years leading the platform! Here's the wild part: he came on as president back in 2019 and took the CEO spot in 2023, and now he says he is leaving Twitch in a healthier spot while planning to stick around as a streamer himself. Honestly, this is huge for the streaming world because creator payouts and video-hosting costs are always a major talking point. I am super curious to see who Amazon picks next and whether anything shifts for creators and viewers. Would you watch Dan Clancy's streams once he steps back from the CEO chair?",
+    "id": "twc7r5j9w3b8",
+    "category": "Business",
+    "companies": [
+      "Twitch",
+      "Amazon"
+    ],
+    "people": [
+      "Dan Clancy",
+      "Emmett Shear",
+      "Aisha Malik",
+      "Jay Peters"
+    ],
+    "created_at": "2026-12-03T02:40:00+05:30"
+  },
+  {
+    "date": "2026-12-02",
+    "source_file": "Daily Tech News Compilation (4).pdf",
+    "page": 17,
+    "title": "UK AI Cyber Trial Uncovers 1,300+ Flaws Across 18 Departments!",
+    "summary": "The UK Department for Culture, Media and Sport disclosed that an internal AI cyber-defense testing trial found more than 1,300 security flaws across 18 British government departments. The findings highlight how public-sector cyber teams are deploying automated AI vulnerability scanning to catch weaknesses before outside attackers can exploit them.",
+    "engagement": "Medium",
+    "raw_text": "So check this out—an AI cyber testing trial in the UK just turned up over 1,300 security flaws across 18 government departments! Here's the wild part: instead of waiting for hackers to find weak spots, teams ran automated AI vulnerability checks across public systems to spot issues early. I love seeing security teams put AI to work on defensive scanning because legacy software is a headache everywhere. Of course, finding bugs is step one—actually patching them across big organizations is where the real work begins. Still, it shows how fast AI security tooling is moving into government defense.",
+    "id": "ukc2z6h8l4y5",
+    "category": "Science",
+    "companies": [
+      "UK Department for Culture, Media and Sport",
+      "Reuters",
+      "Devdiscourse"
+    ],
+    "people": [],
+    "created_at": "2026-12-03T02:40:00+05:30"
+  },
+  {
+    "date": "2026-12-02",
+    "source_file": "Daily Tech News Compilation (4).pdf",
+    "page": 14,
+    "title": "Jio and Accenture Put $480M Into Autonomous Enterprise AI!",
+    "summary": "Reliance Jio Platforms and Accenture announced a 50/50 joint venture backed by $480 million in initial funding ($240 million each) to build autonomous software for continuous business operations. Led by incoming CEO Senthil Ramani, it plans to test tools across Reliance's telecom, retail, and energy units before expanding to U.S. and European clients between mid and late 2027.",
+    "engagement": "Low",
+    "raw_text": "So check this out—Reliance Jio and Accenture just teamed up on a 50/50 joint venture with $480 million in initial capital to build autonomous enterprise AI software! Here's the wild part: they plan to test and refine these systems inside Reliance's huge telecom, retail, and energy operations first, then take them to global clients starting around mid to late 2027. While there are still plenty of details like the legal name and revenue targets to come, using massive real-world operations as a proving ground is a classic enterprise playbook. It is definitely more of a big corporate move than a consumer app launch, yet it shows how serious large-scale agentic automation is getting.",
+    "id": "jio3m9q2s7d4",
+    "category": "Business",
+    "companies": [
+      "Reliance Jio Platforms",
+      "Accenture",
+      "Meta",
+      "Anthropic",
+      "TechCrunch"
+    ],
+    "people": [
+      "Senthil Ramani",
+      "Yash Thakker"
+    ],
+    "created_at": "2026-12-03T02:40:00+05:30"
+  }
+]
