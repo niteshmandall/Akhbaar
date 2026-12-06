@@ -6,7 +6,7 @@
     "title": "Even Pangram's CEO Admits AI Detectors Aren't Infallible on Mixed Writing",
     "summary": "Pangram CEO Max Spero cautioned users on X not to treat the company's AI writing detector as infallible, noting that mixed human-AI text and multi-turn prompts remain key weaknesses. The warning followed a public clash with Eric S. Raymond and renewed scrutiny over false positives and style biases against writers.",
     "engagement": "High",
-    "raw_text": "So check this out, if you've ever had your writing flagged by an AI detector and felt like you were taking crazy pills, you might feel pretty vindicated right now. Pangram CEO Max Spero just came out on X and straight-up told people not to treat their AI detector as infallible. Here's the wild part: he says purely human text has a tiny false-positive rate around 1 in 10,000, and single-prompt AI outputs have under a 2% error rate, which sounds impressive on paper. But once you start doing multi-turn chats or blending human edits with AI help—what he calls mixed text—accuracy takes a hit. Honestly, this is huge because schools, editors, and platforms have been treating these scores like gospel, even when they misread real writers or penalize certain writing styles. We see this debate blow up constantly across creator communities, and having the founder admit the blind spots out loud is a massive reality check. What do you think—should platforms stop relying on AI detectors altogether?",
+    "raw_text": "So check this out, if you've ever had your writing flagged by an AI detector and felt like you were taking crazy pills, you might feel pretty vindicated right now. Pangram CEO Max Spero just came out on X and straight-up told people not to treat their AI detector as infallible. Here's the wild part: he says purely human text has a tiny false-positive rate around 1 in 10,000, and single-prompt AI outputs have under a 2% error rate, which sounds impressive on paper. But once you start doing multi-turn chats or blending human edits with AI help\u2014what he calls mixed text\u2014accuracy takes a hit. Honestly, this is huge because schools, editors, and platforms have been treating these scores like gospel, even when they misread real writers or penalize certain writing styles. We see this debate blow up constantly across creator communities, and having the founder admit the blind spots out loud is a massive reality check. What do you think\u2014should platforms stop relying on AI detectors altogether?",
     "id": "p9x4m2k7v1",
     "category": "AI",
     "companies": [
@@ -22,7 +22,9 @@
       "Mary Rasenberger",
       "Marcus Olang'"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/p9x4m2k7v1.png",
+    "image_prompt": "Photorealistic newsroom scene: Max Spero, CEO of Pangram, speaking at a podium with a neutral press backdrop, subtle holographic AI-detector UI floating behind him (no readable text), journalists and laptops in foreground, tense, cautious mood, cool blue lighting, shallow depth of field, high detail."
   },
   {
     "date": "2026-12-05",
@@ -31,7 +33,7 @@
     "title": "FBI Warns China-Linked Hackers Used AI Agents to Hit US Agencies",
     "summary": "A December 5 FBI advisory and media reports revealed that suspected China-linked hackers used an AI-driven framework called ARTEX to automate intrusions across US government agencies, including networks tied to the CIA and FBI, as well as global energy, telecom, and manufacturing targets. Automated agents allowed rapid, low-human-touch attacks across multiple organizations starting around October 2026.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge, and kind of terrifying if you follow cybersecurity. According to an FBI advisory and major reports, hackers suspected of ties to China have been using an AI framework called ARTEX to automate cyber intrusions against US government agencies—including sensitive networks linked to the CIA and FBI—alongside energy, manufacturing, and telecom targets. So check this out: instead of humans manually typing every single step at human speed, specialized AI agents can turn high-level goals into rapid-fire attacks across lots of targets at once. Here's the wild part: defenders are warning that traditional security playbooks built around slow, manual incident response get overwhelmed fast when autonomous agents probe and pivot non-stop. We've talked for years about AI making cyberattacks faster, and now we're seeing real-world reports of it happening at scale. I'm really curious how fast defense teams can adapt to fight AI with AI.",
+    "raw_text": "Honestly, this is huge, and kind of terrifying if you follow cybersecurity. According to an FBI advisory and major reports, hackers suspected of ties to China have been using an AI framework called ARTEX to automate cyber intrusions against US government agencies\u2014including sensitive networks linked to the CIA and FBI\u2014alongside energy, manufacturing, and telecom targets. So check this out: instead of humans manually typing every single step at human speed, specialized AI agents can turn high-level goals into rapid-fire attacks across lots of targets at once. Here's the wild part: defenders are warning that traditional security playbooks built around slow, manual incident response get overwhelmed fast when autonomous agents probe and pivot non-stop. We've talked for years about AI making cyberattacks faster, and now we're seeing real-world reports of it happening at scale. I'm really curious how fast defense teams can adapt to fight AI with AI.",
     "id": "a7r3t9x2q8",
     "category": "Cybersecurity",
     "companies": [
@@ -44,7 +46,9 @@
     "people": [
       "Donald Trump"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/a7r3t9x2q8.png",
+    "image_prompt": "Photorealistic newsroom-style scene: dim cyber-security control room with glowing network maps, red/orange alert lights, AI-like abstract circuitry overlay, silhouettes of analysts, and shadowy hacker figures behind translucent glass. Subtle US flags and world map hints, tense mood, ultra-real, high detail, no text."
   },
   {
     "date": "2026-12-07",
@@ -53,7 +57,7 @@
     "title": "CISA Drops Urgent Dec. 7 Secret-Rotation Order on Azure Flaw",
     "summary": "CISA added an exploited Microsoft Azure API Management Classic vulnerability (CVE-2026-139934) to its Known Exploited Vulnerabilities catalog with a December 7, 2026 remediation deadline and BOD 26-04 triage rules. Even with a platform fix rolled out by Microsoft, organizations must rotate exposed credentials and audit downstream access or shut down affected instances.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you manage cloud infrastructure or care about enterprise security. CISA put an exploited Microsoft Azure API Management Classic flaw—CVE-2026-139934—on its Known Exploited Vulnerabilities list with a tight December 7 deadline and Binding Operational Directive 26-04 triage requirements. Here's the wild part: the bug let unauthenticated attackers make unauthorized administrative moves, including secrets-management actions, and it's already been linked to attacks on energy companies in Norway. Even though Microsoft pushed a cloud-side fix, CISA is telling teams to rotate any potentially exposed secrets and audit downstream systems right away, or pull the plug on vulnerable instances. Honestly, this is a classic reminder that patching the front door doesn't automatically undo stolen keys that might already be floating around. We're going to see a lot more of these rapid-fire rotation mandates as attackers get faster. How is your team handling secret rotation right now?",
+    "raw_text": "So check this out if you manage cloud infrastructure or care about enterprise security. CISA put an exploited Microsoft Azure API Management Classic flaw\u2014CVE-2026-139934\u2014on its Known Exploited Vulnerabilities list with a tight December 7 deadline and Binding Operational Directive 26-04 triage requirements. Here's the wild part: the bug let unauthenticated attackers make unauthorized administrative moves, including secrets-management actions, and it's already been linked to attacks on energy companies in Norway. Even though Microsoft pushed a cloud-side fix, CISA is telling teams to rotate any potentially exposed secrets and audit downstream systems right away, or pull the plug on vulnerable instances. Honestly, this is a classic reminder that patching the front door doesn't automatically undo stolen keys that might already be floating around. We're going to see a lot more of these rapid-fire rotation mandates as attackers get faster. How is your team handling secret rotation right now?",
     "id": "c4v8n2m6z3",
     "category": "Cybersecurity",
     "companies": [
@@ -66,7 +70,9 @@
     "people": [
       "Peter Foy"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/c4v8n2m6z3.png",
+    "image_prompt": "Photorealistic newsroom scene: cybersecurity analyst in dim blue-lit war room monitoring glowing cloud-network map labeled \u201cAzure\u201d (no text). Split-screen shows red warning icon over cloud API nodes, a rotating shield/keys visual, and a ticking calendar motif. Realistic, high contrast, dramatic, 4K."
   },
   {
     "date": "2026-12-06",
@@ -75,7 +81,7 @@
     "title": "Microsoft Browsers Ship Post-Quantum TLS as P-256 Faces Sunset",
     "summary": "Microsoft announced that its browsers now ship post-quantum cryptography algorithms to handle key client-side TLS handshake work, while noting server-side updates remain critical for full end-to-end protection. Meanwhile, browsers including Chrome and Mozilla are moving away from P-256 certificate authority keys, with Chrome set to stop trusting them on March 15, 2027.",
     "engagement": "Medium",
-    "raw_text": "Honestly, this is huge for the future of internet security, even if most people never see what's happening under the hood. Microsoft says its browsers now ship post-quantum cryptography algorithms to take care of much of the client-side handshake work for quantum-resistant TLS connections. So check this out: the worry isn't just some sci-fi quantum computer breaking encryption tomorrow—it's 'harvest now, decrypt later,' where data grabbed today gets cracked down the road. Here's the wild part: Microsoft points out servers still need to catch up for true end-to-end post-quantum TLS, and browsers like Chrome and Mozilla are phasing out P-256 certificate authority keys, with Chrome planning to drop trust on March 15, 2027. We're watching a massive plumbing upgrade happen across the web in real time. Do you think server operators will migrate in time before the deadlines hit?",
+    "raw_text": "Honestly, this is huge for the future of internet security, even if most people never see what's happening under the hood. Microsoft says its browsers now ship post-quantum cryptography algorithms to take care of much of the client-side handshake work for quantum-resistant TLS connections. So check this out: the worry isn't just some sci-fi quantum computer breaking encryption tomorrow\u2014it's 'harvest now, decrypt later,' where data grabbed today gets cracked down the road. Here's the wild part: Microsoft points out servers still need to catch up for true end-to-end post-quantum TLS, and browsers like Chrome and Mozilla are phasing out P-256 certificate authority keys, with Chrome planning to drop trust on March 15, 2027. We're watching a massive plumbing upgrade happen across the web in real time. Do you think server operators will migrate in time before the deadlines hit?",
     "id": "m5s9p2q7w4",
     "category": "Cybersecurity",
     "companies": [
@@ -88,16 +94,18 @@
     "people": [
       "Ruban Karthick V"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/m5s9p2q7w4.png",
+    "image_prompt": "Realistic high-tech newsroom photo: a split scene of a glowing browser window and secure lock icon made of abstract circuitry; one side shows quantum wave patterns, the other shows an aging P-256 key fading away. Cool blue lighting, sharp focus, cinematic, no text."
   },
   {
     "date": "2026-12-03",
     "source_file": "Daily Tech News Discovery.pdf",
     "page": 6,
     "title": "US Banks Caught Sending Hashed SSNs to X and Reddit Before Submit",
-    "summary": "Researchers at Melurna found that online account forms at eight US banks and credit unions sent hashed personal data—including Social Security numbers—to X, Reddit, and Acoustic before users clicked submit, which TechCrunch independently reproduced at CIT Bank. While Reddit cited policy bans and hashing, follow-up testing showed an unsalted SHA-256 hash of all one billion 9-digit numbers can be brute-forced in 44 seconds on a modest cloud setup.",
+    "summary": "Researchers at Melurna found that online account forms at eight US banks and credit unions sent hashed personal data\u2014including Social Security numbers\u2014to X, Reddit, and Acoustic before users clicked submit, which TechCrunch independently reproduced at CIT Bank. While Reddit cited policy bans and hashing, follow-up testing showed an unsalted SHA-256 hash of all one billion 9-digit numbers can be brute-forced in 44 seconds on a modest cloud setup.",
     "engagement": "High",
-    "raw_text": "So check this out—this privacy story is straight-up infuriating if you've ever filled out a bank application online. Researchers found that account application pages at eight US banks and credit unions were sending hashed personal info, including Social Security numbers, to ad platforms like X and Reddit before applicants even hit submit! Here's the wild part: people assume 'hashing' makes your data safe and anonymous, right? Wrong. In a test on a two-core cloud machine, all one billion possible nine-digit numbers were brute-forced against an unsalted SHA-256 hash in just 44 seconds. Honestly, this is huge because it exposes how risky ad-tracking pixels can be when paired with sensitive financial forms, even when companies claim data is hashed. We see privacy gaps like this pop up again and again, and it makes you double-check every form you fill out. Would you trust a bank again if you found out your info leaked before clicking submit?",
+    "raw_text": "So check this out\u2014this privacy story is straight-up infuriating if you've ever filled out a bank application online. Researchers found that account application pages at eight US banks and credit unions were sending hashed personal info, including Social Security numbers, to ad platforms like X and Reddit before applicants even hit submit! Here's the wild part: people assume 'hashing' makes your data safe and anonymous, right? Wrong. In a test on a two-core cloud machine, all one billion possible nine-digit numbers were brute-forced against an unsalted SHA-256 hash in just 44 seconds. Honestly, this is huge because it exposes how risky ad-tracking pixels can be when paired with sensitive financial forms, even when companies claim data is hashed. We see privacy gaps like this pop up again and again, and it makes you double-check every form you fill out. Would you trust a bank again if you found out your info leaked before clicking submit?",
     "id": "b8k3s7h2n9",
     "category": "Privacy",
     "companies": [
@@ -114,7 +122,9 @@
       "Subham Chatterjee",
       "Ruban Karthick V"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/b8k3s7h2n9.png",
+    "image_prompt": "Cinematic photojournalism: investigative newsroom desk with laptop screen showing blurred security icons, warning glow, abstract data streams flowing from bank form outlines into silhouetted social media logos. Moody blue lighting, cyber-hash patterns in the air, concerned researcher in background, realistic high-detail, no text."
   },
   {
     "date": "2026-12-06",
@@ -123,7 +133,7 @@
     "title": "Walmart Opens Agentic Shopping Gateways as AI Checkouts Lag",
     "summary": "Walmart outlined how Agent Profiles and its MCP-based Agent Gateway let external AI agents like Meta's Muse shop within strict spending caps and card isolation, building on a 129% year-over-year jump in US Sparky shopping agent usage in Q3 FY27. However, holiday data and testing showed agent-driven checkouts remained well under 1% of Black Friday to Cyber Monday transactions amid stalled checkouts and missed deals.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge for retail—and kind of hilarious if you tried letting an AI shop for you this holiday season. Walmart is leaning into agentic shopping with Agent Profiles and an MCP-based Agent Gateway so outside AI agents, including Meta's Muse, can browse and buy within strict spending limits and card isolation. So check this out: Walmart says US usage of its Sparky shopping agent jumped 129% year over year in Q3 FY27, contrasting sharply with Amazon blocking third-party agents like Muse. Here's the wild part: despite all the hype, agent-led purchases were reportedly way under 1% of Black Friday through Cyber Monday transactions, and tests showed agents hitting stalled checkouts and missed deals. We're clearly early in letting AI spend our money, even as giants fight over who controls the checkout flow. Would you actually give an AI agent a spending limit to shop for you?",
+    "raw_text": "Honestly, this is huge for retail\u2014and kind of hilarious if you tried letting an AI shop for you this holiday season. Walmart is leaning into agentic shopping with Agent Profiles and an MCP-based Agent Gateway so outside AI agents, including Meta's Muse, can browse and buy within strict spending limits and card isolation. So check this out: Walmart says US usage of its Sparky shopping agent jumped 129% year over year in Q3 FY27, contrasting sharply with Amazon blocking third-party agents like Muse. Here's the wild part: despite all the hype, agent-led purchases were reportedly way under 1% of Black Friday through Cyber Monday transactions, and tests showed agents hitting stalled checkouts and missed deals. We're clearly early in letting AI spend our money, even as giants fight over who controls the checkout flow. Would you actually give an AI agent a spending limit to shop for you?",
     "id": "w6m4c9p1j5",
     "category": "AI",
     "companies": [
@@ -137,7 +147,9 @@
       "John Furner",
       "Jason Aten"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/w6m4c9p1j5.png",
+    "image_prompt": "Photorealistic newsroom-style scene: Walmart store entrance with warm holiday lights, a subtle glowing AI \u201cgateway\u201d portal above checkout lanes, shoppers and staff in realistic motion blur, cashier systems slightly dim, futuristic agent icons as silhouettes, balanced composition, credible tech-media mood, high detail, no text."
   },
   {
     "date": "2026-12-03",
@@ -146,7 +158,7 @@
     "title": "Salesforce Gives AI Agents Dedicated Identities and Shared Memory",
     "summary": "Salesforce unveiled Agent Memory on Data 360 immediately and scheduled Agent Identity and Scoped Access for December 8, 2026 to separate autonomous agents from human employee logins. Giving agents their own credentials, permissions, and audit trails reduces the blast radius if an agent is hijacked or misconfigured.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you follow enterprise software and AI security. Salesforce just rolled out Agent Memory on Data 360 and set a December 8 launch for Agent Identity and Scoped Access so AI agents stop piggybacking on human employees' logins. Here's the wild part: think about what happens when an AI agent uses a worker's personal credentials—if a prompt injection or bug tricks that agent, it could potentially touch everything that person has access to. By giving agents separate identities, scoped permissions, and audit trails, Salesforce is trying to lock down autonomous workflows before they spiral. Honestly, this is a very practical step as companies move from chat assistants to agents that actually take action in business tools. I think non-human identity management is going to be massive over the next couple of years. How do you feel about giving AI bots their own official accounts?",
+    "raw_text": "So check this out if you follow enterprise software and AI security. Salesforce just rolled out Agent Memory on Data 360 and set a December 8 launch for Agent Identity and Scoped Access so AI agents stop piggybacking on human employees' logins. Here's the wild part: think about what happens when an AI agent uses a worker's personal credentials\u2014if a prompt injection or bug tricks that agent, it could potentially touch everything that person has access to. By giving agents separate identities, scoped permissions, and audit trails, Salesforce is trying to lock down autonomous workflows before they spiral. Honestly, this is a very practical step as companies move from chat assistants to agents that actually take action in business tools. I think non-human identity management is going to be massive over the next couple of years. How do you feel about giving AI bots their own official accounts?",
     "id": "s3f7d2g9l4",
     "category": "AI",
     "companies": [
@@ -154,7 +166,9 @@
       "AI Agent Store"
     ],
     "people": [],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/s3f7d2g9l4.png",
+    "image_prompt": "Realistic news photo style: a futuristic data center with glowing AI circuitry, holographic \u201cagent\u201d avatars with distinct identity badges hovering near secure login portals, connected to a shared memory network. Moody blue lighting, shallow depth of field, high detail, no text."
   },
   {
     "date": "2026-12-06",
@@ -163,7 +177,7 @@
     "title": "Motional Goes Driverless on Uber in Vegas as Bird Exits EMEA",
     "summary": "Motional's CEO detailed how moving from CNNs to Transformer models enabled its December 2 launch of fully driverless robotaxi rides on Uber in Las Vegas, putting Motional alongside Zoox inside ride-hailing apps there while leaning on Hyundai's manufacturing scale. Meanwhile, Bird confirmed an EMEA exit by December 15 after Bolt passed on its permits, and Tesla noted a SpaceX merger isn't finalized alongside partial China FSD Supervised approval around $9,600.",
     "engagement": "High",
-    "raw_text": "So check this out—Las Vegas just became the ultimate proving ground for driverless robotaxis! Motional's CEO shared how switching from CNNs to Transformer models helped launch fully driverless rides on Uber in Vegas on December 2, putting Motional and Zoox in the same ride-hailing apps there. Here's the wild part: Motional is leaning on majority-owner Hyundai's manufacturing muscle to scale vehicle supply for 2027, while in the wider mobility shakeup, Bird is exiting EMEA by December 15 after Bolt didn't take its permits. Honestly, this is huge because we're seeing legacy automaker scale collide head-on with custom robotaxi fleets, right alongside Tesla's updates on China FSD Supervised pricing and SpaceX merger talk. We're watching autonomy move from demos to real street-level competition. Would you hop in a driverless robotaxi in Vegas right now?",
+    "raw_text": "So check this out\u2014Las Vegas just became the ultimate proving ground for driverless robotaxis! Motional's CEO shared how switching from CNNs to Transformer models helped launch fully driverless rides on Uber in Vegas on December 2, putting Motional and Zoox in the same ride-hailing apps there. Here's the wild part: Motional is leaning on majority-owner Hyundai's manufacturing muscle to scale vehicle supply for 2027, while in the wider mobility shakeup, Bird is exiting EMEA by December 15 after Bolt didn't take its permits. Honestly, this is huge because we're seeing legacy automaker scale collide head-on with custom robotaxi fleets, right alongside Tesla's updates on China FSD Supervised pricing and SpaceX merger talk. We're watching autonomy move from demos to real street-level competition. Would you hop in a driverless robotaxi in Vegas right now?",
     "id": "m2o8t4u6r1",
     "category": "Mobility",
     "companies": [
@@ -179,7 +193,9 @@
     "people": [
       "Kirsten Korosec"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/m2o8t4u6r1.png",
+    "image_prompt": "High-quality news photo style: sleek Motional driverless robotaxi inside neon-lit Las Vegas street at night, Uber branding blurred, passengers\u2019 silhouettes, motion blur, Las Vegas skyline bokeh. Background: robotic safety cues, distant drone-like bird silhouette. Cinematic, realistic lighting, ultra-detailed, no text."
   },
   {
     "date": "2026-12-06",
@@ -188,7 +204,7 @@
     "title": "Micron Warns Memory Shortages Will Worsen Through 2028",
     "summary": "Micron CEO Sanjay Mehrotra warned at a UBS conference that memory shortages will intensify across 2027 and 2028 as chipmakers shift wafer capacity toward high-bandwidth memory for AI data centers, with Micron signing customer agreements extending to 2031 and beyond. Separately, SFA Semicon announced plans for a new Philippines packaging plant, and Mercury Research data showed Intel regaining desktop CPU share in Q3 2026.",
     "engagement": "Medium",
-    "raw_text": "Honestly, this is huge for anyone building PCs, buying gadgets, or watching AI infrastructure. Micron CEO Sanjay Mehrotra pushed back on hopes that memory tightness will ease soon, warning that shortages are set to worsen through 2027 and 2028. So check this out: because suppliers are dedicating wafer capacity to high-bandwidth memory for AI data centers, memory supply stays tight—and Micron already has customer deals stretching to 2031 and beyond. Here's the wild part: in the broader chip mix, SFA Semicon is planning a new packaging plant in the Philippines, while Q3 data showed Intel clawing back desktop CPU market share from AMD. We've seen AI demand squeeze supply chains before, and memory looks like a multi-year bottleneck. Are you worried about memory prices or availability hitting your next upgrade?",
+    "raw_text": "Honestly, this is huge for anyone building PCs, buying gadgets, or watching AI infrastructure. Micron CEO Sanjay Mehrotra pushed back on hopes that memory tightness will ease soon, warning that shortages are set to worsen through 2027 and 2028. So check this out: because suppliers are dedicating wafer capacity to high-bandwidth memory for AI data centers, memory supply stays tight\u2014and Micron already has customer deals stretching to 2031 and beyond. Here's the wild part: in the broader chip mix, SFA Semicon is planning a new packaging plant in the Philippines, while Q3 data showed Intel clawing back desktop CPU market share from AMD. We've seen AI demand squeeze supply chains before, and memory looks like a multi-year bottleneck. Are you worried about memory prices or availability hitting your next upgrade?",
     "id": "n7c5h3b9y2",
     "category": "Hardware",
     "companies": [
@@ -204,7 +220,9 @@
       "Sanjay Mehrotra",
       "Harsh Chauhan"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/n7c5h3b9y2.png",
+    "image_prompt": "Realistic news photo, late-night newsroom style: Micron CEO on stage at a UBS conference, soft spotlight, audience blurred; in background, semi-transparent wafer & HBM memory modules, data-center server racks glow, Philippines factory silhouette. Moody blue/teal tones, high detail, shallow depth of field, no text."
   },
   {
     "date": "2026-12-06",
@@ -213,7 +231,7 @@
     "title": "Nasdaq Shifts to 23-Hour Trading as Apps Copy Wrapped Recaps",
     "summary": "Nasdaq, NYSE Arca, and three other US exchanges moved to a 23-hour, five-day trading schedule on December 6, 2026 to better align liquidity with global hours amid tech volatility, though broker access varies. The same day's updates also featured the OPPO Find X10 series debut in Nepal with a 200MP Hasselblad camera and a wave of year-end Wrapped-style recaps across music, dating, and Waymo.",
     "engagement": "High",
-    "raw_text": "So check this out—Wall Street almost never sleeps now, and every app wants a piece of Spotify Wrapped's crown! Five US exchanges, including Nasdaq and NYSE Arca, shifted to a 23-hour, five-day trading schedule on December 6 to keep pace with global hours and overnight tech swings, though your broker's access may vary. Here's the wild part: on the exact same day, we saw OPPO's Find X10 series debut in Nepal with a 200MP Hasselblad camera, and apps from Apple Music and Amazon Music to Tinder and even Waymo rolled out year-end Wrapped-style recaps. Honestly, this is a fun snapshot of tech culture—high-stakes global market shifts on one side and hyper-personalized year-end bragging rights on the other. We love seeing what our data says about our habits at the end of the year. Which year-end recap are you actually looking forward to checking?",
+    "raw_text": "So check this out\u2014Wall Street almost never sleeps now, and every app wants a piece of Spotify Wrapped's crown! Five US exchanges, including Nasdaq and NYSE Arca, shifted to a 23-hour, five-day trading schedule on December 6 to keep pace with global hours and overnight tech swings, though your broker's access may vary. Here's the wild part: on the exact same day, we saw OPPO's Find X10 series debut in Nepal with a 200MP Hasselblad camera, and apps from Apple Music and Amazon Music to Tinder and even Waymo rolled out year-end Wrapped-style recaps. Honestly, this is a fun snapshot of tech culture\u2014high-stakes global market shifts on one side and hyper-personalized year-end bragging rights on the other. We love seeing what our data says about our habits at the end of the year. Which year-end recap are you actually looking forward to checking?",
     "id": "e4d9f1g7t6",
     "category": "Business",
     "companies": [
@@ -229,7 +247,9 @@
     "people": [
       "Lauren Forristal"
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/e4d9f1g7t6.png",
+    "image_prompt": "Realistic news photo: Wall Street at dusk with Nasdaq-style trading boards blurred, warm city lights, a holographic 23-hour clock overlay in the sky (no text). Glowing smartphone screens showing abstract recap tiles. Calm but tech-volatile mood, crisp lighting, shallow depth of field, high detail."
   },
   {
     "date": "2026-12-06",
@@ -238,7 +258,7 @@
     "title": "India Launches 46 Quantum Teaching Labs and Hits 1,000km Link",
     "summary": "India's Science Minister Dr. Jitendra Singh announced 46 quantum teaching labs across 17 states and reported 1,000 kilometers of quantum-secured communication achieved in roughly three years, ahead of schedule. The December 6 quantum roundup also noted Quantum Art scaling three-gate global-interaction Clifford synthesis and YIG microdisk magnon conversion efficiency reaching up to 25%.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you like following how fast countries are racing to build quantum talent and networks. In India, Science Minister Dr. Jitendra Singh announced 46 quantum teaching labs across 17 states and said the country hit 1,000 kilometers of quantum-secured communication in about three years—ahead of its original four-to-five-year estimate. Here's the wild part: alongside that national push, researchers shared updates on scaling Clifford gate synthesis and hitting up to 25% external conversion efficiency with whispering-gallery magnon modes in YIG microdisks. Honestly, this is exciting because quantum education and real-world networking milestones are moving from lab talk to actual infrastructure. We're seeing serious global investment in building the next generation of quantum engineers. What part of quantum tech do you think will impact everyday life first?",
+    "raw_text": "So check this out if you like following how fast countries are racing to build quantum talent and networks. In India, Science Minister Dr. Jitendra Singh announced 46 quantum teaching labs across 17 states and said the country hit 1,000 kilometers of quantum-secured communication in about three years\u2014ahead of its original four-to-five-year estimate. Here's the wild part: alongside that national push, researchers shared updates on scaling Clifford gate synthesis and hitting up to 25% external conversion efficiency with whispering-gallery magnon modes in YIG microdisks. Honestly, this is exciting because quantum education and real-world networking milestones are moving from lab talk to actual infrastructure. We're seeing serious global investment in building the next generation of quantum engineers. What part of quantum tech do you think will impact everyday life first?",
     "id": "q1z8x5c3v7",
     "category": "Science",
     "companies": [
@@ -251,6 +271,8 @@
       "Jitendra Singh",
       "Muhammad Rohail T."
     ],
-    "created_at": "2026-12-07T01:56:00+05:30"
+    "created_at": "2026-12-07T01:56:00+05:30",
+    "image_url": "images/07_12_26/q1z8x5c3v7.png",
+    "image_prompt": "Futuristic yet realistic news photo: Indian science minister at a holographic quantum interface, glowing lab networks spanning a map across 17 states, distant fiber-like light trails forming a 1000km arc, quantum circuitry overlays, subtle city skyline backdrop, cinematic lighting, high detail, no text."
   }
 ]
