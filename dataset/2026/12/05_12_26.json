@@ -4,7 +4,7 @@
     "source_file": "Daily Tech and AI Briefing (2).pdf",
     "page": 6,
     "title": "This Edge AI Chip Boots in 65 Milliseconds and Slashes Power 50x!",
-    "summary": "Tohoku University and Aisin unveiled a 16nm FinFET AI system-on-chip with 32MB of on-die nonvolatile STT-MRAM that eliminates external DRAM and SSD weight transfers. The chip reaches OS kernel startup in 65.7 milliseconds—about 39 times faster than conventional designs—while cutting Tiny YOLOv3 object detection energy consumption to 50.7 millijoules per frame.",
+    "summary": "Tohoku University and Aisin unveiled a 16nm FinFET AI system-on-chip with 32MB of on-die nonvolatile STT-MRAM that eliminates external DRAM and SSD weight transfers. The chip reaches OS kernel startup in 65.7 milliseconds\u2014about 39 times faster than conventional designs\u2014while cutting Tiny YOLOv3 object detection energy consumption to 50.7 millijoules per frame.",
     "engagement": "High",
     "raw_text": "So check this out, if you care about edge AI, robotics, or smart cameras, this hardware breakthrough is wild. Researchers at Tohoku University and automotive giant Aisin just revealed a 16-nanometer AI chip with 32 megabytes of nonvolatile STT-MRAM baked right onto the die. Normally, when an edge device wakes up, it has to pull model weights from an SSD into volatile DRAM, which slows everything down and wastes power. By keeping everything on-die and eliminating those external transfers, this chip boots the OS kernel in 65.7 milliseconds! That is roughly 39 times faster than conventional edge setups. Here's the wild part: it runs Tiny YOLOv3 object detection at 50.7 millijoules per frame, which is one-fiftieth the energy of traditional methods, while compressing model weights from 17.7MB down to 9.36MB with almost zero accuracy loss. I mean, imagine cameras or autonomous vehicles that stay completely powered off between frames and wake up almost instantaneously. Honestly, this is huge for real-world, power-constrained hardware.",
     "id": "TTAI84K2P9M1",
@@ -18,7 +18,9 @@
     "people": [
       "Tetsuo Endoh"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/TTAI84K2P9M1.png",
+    "image_prompt": "Photorealistic tech newsroom scene: 16nm FinFET AI SoC on a transparent wafer, shimmering microtraces, compact form factor, subtle heat-map glow indicating 50x power reduction, background robotics lab blur, crisp lighting, modern cinematic mood, ultra-detailed, news-ready. No text."
   },
   {
     "date": "2026-11-02",
@@ -27,7 +29,7 @@
     "title": "Quantum Error Correction Just Got Up to 100x Faster With Neural Triage",
     "summary": "Physicists from the Chinese Academy of Sciences and the Eastern Institute of Technology introduced Neural Triage Decoding, an adaptive graph neural network framework for ultra-high-rate quantum LDPC codes. Tested on ~1,000-qubit code blocks, it reduces decoding latency by 10x to 100x and achieves over 99.97% convergence at roughly 30 milliseconds under a 0.015 error rate.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you follow quantum computing, because error correction has always been one of the toughest hurdles to clear. A team from the Chinese Academy of Sciences and the Eastern Institute of Technology just published work on Neural Triage Decoding for ultra-high-rate quantum LDPC codes. Instead of treating every error syndrome the same way, their NeuralMP graph neural network uses an adaptive triage system that routes compute based on syndrome consistency—handling straightforward errors quickly and spending extra iterations on trickier clusters. On code blocks with around 1,000 physical data qubits, they report a 10x to 100x drop in decoding latency, hitting over 99.97% convergence at around 30 milliseconds. Now, here's the wild part: we still need to see how this scales when you jump to systems with many thousands of qubits. Still, cutting decoding overhead this dramatically is a solid step forward for fault-tolerant quantum architectures.",
+    "raw_text": "So check this out if you follow quantum computing, because error correction has always been one of the toughest hurdles to clear. A team from the Chinese Academy of Sciences and the Eastern Institute of Technology just published work on Neural Triage Decoding for ultra-high-rate quantum LDPC codes. Instead of treating every error syndrome the same way, their NeuralMP graph neural network uses an adaptive triage system that routes compute based on syndrome consistency\u2014handling straightforward errors quickly and spending extra iterations on trickier clusters. On code blocks with around 1,000 physical data qubits, they report a 10x to 100x drop in decoding latency, hitting over 99.97% convergence at around 30 milliseconds. Now, here's the wild part: we still need to see how this scales when you jump to systems with many thousands of qubits. Still, cutting decoding overhead this dramatically is a solid step forward for fault-tolerant quantum architectures.",
     "id": "NTD91Q7L3X8C",
     "category": "Science",
     "companies": [
@@ -41,7 +43,9 @@
       "Tao Xiang",
       "Chen Zhao"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/NTD91Q7L3X8C.png",
+    "image_prompt": "Futuristic newsroom-style lab scene: Chinese physicists and subtle neon holograms of quantum LDPC code graphs flowing through a glowing superconducting chip; adaptive neural \u201ctriage\u201d pathways highlighting error regions; motion blur for speed, cool blue/teal lighting, high realism, sharp focus, cinematic depth of field."
   },
   {
     "date": "2026-11-02",
@@ -60,7 +64,9 @@
       "Abhishek",
       "P. Arumugam"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/QDM45R8N2V6B.png",
+    "image_prompt": "Photorealistic research lab scene at IIT Roorkee: scientists reviewing a holographic quantum circuit, 9-qubit schematic glowing in blue, abstract energy landscape minima in green, subtle quantum particles, cinematic lighting, high-detail, realistic depth of field, news-style, no text."
   },
   {
     "date": "2026-11-02",
@@ -69,7 +75,7 @@
     "title": "AI Voice Agents Across 5M+ Daily Calls Cut Costs Up to 4x in India",
     "summary": "SquadStack's 2026 productivity study of over 5 million daily outbound calls in India reports that its Arth speech AI agents reached up to 90% lead connectivity and a 93% POC success rate. Across verticals like logistics, travel, insurance, and quick commerce, the agents delivered 2x to 3.3x (and up to 4x) lower cost per outcome while supporting nine Indian languages and code-switching.",
     "engagement": "High",
-    "raw_text": "So check this out, because voice AI in customer outreach is moving fast, and the numbers in SquadStack's 2026 India study are eye-popping. Looking at over 5 million daily outbound calls across sectors like logistics, e-commerce, and insurance, their Arth speech model handles nine Indian languages plus mid-sentence code-switching like Hinglish and Taminglish. They report up to 90% lead connectivity versus a 40% to 60% human norm, a 93% POC success rate, and 2x to 3.3x lower cost per outcome—even hitting 4x lower cost-per-hire at Delhivery. Here's the wild part: it's first-party vendor data rather than an independent audit, and human callers still hold their own on complex advisory calls. Honestly, this is huge for high-volume calling workflows, though it also raises big questions about call center jobs and customer experience.",
+    "raw_text": "So check this out, because voice AI in customer outreach is moving fast, and the numbers in SquadStack's 2026 India study are eye-popping. Looking at over 5 million daily outbound calls across sectors like logistics, e-commerce, and insurance, their Arth speech model handles nine Indian languages plus mid-sentence code-switching like Hinglish and Taminglish. They report up to 90% lead connectivity versus a 40% to 60% human norm, a 93% POC success rate, and 2x to 3.3x lower cost per outcome\u2014even hitting 4x lower cost-per-hire at Delhivery. Here's the wild part: it's first-party vendor data rather than an independent audit, and human callers still hold their own on complex advisory calls. Honestly, this is huge for high-volume calling workflows, though it also raises big questions about call center jobs and customer experience.",
     "id": "SQD73V5M1K9P",
     "category": "AI",
     "companies": [
@@ -82,7 +88,9 @@
     "people": [
       "Apurv Agrawal"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/SQD73V5M1K9P.png",
+    "image_prompt": "Photorealistic newsroom-style scene in India: subtle city backdrop, call-center staff wearing headsets, glowing AI hologram icons linking phones and leads, diverse agents collaborating, warm documentary lighting, corporate realism, high detail, shallow depth of field, no text, news cover aesthetic."
   },
   {
     "date": "2026-11-02",
@@ -100,7 +108,9 @@
     "people": [
       "Kevin Huang"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/ENV62W9T4J7R.png",
+    "image_prompt": "Photorealistic night scene at Envision\u2019s Galaxy AI data center in Ulanqab, Inner Mongolia: glowing 800V DC substations, solid-state transformer racks, battery storage units, and high-voltage cables; distant AI server halls with blue light; technicians in reflective jackets; dramatic cold desert sky, crisp detail, realistic lighting."
   },
   {
     "date": "2026-11-02",
@@ -126,7 +136,9 @@
       "Patrick Rundell",
       "Srini Ananth"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/SAL19H6C8Y2F.png",
+    "image_prompt": "Futuristic yet realistic newsroom-style scene: a sleek optical networking chassis with glowing fiber connections and prism-like silicon photonics chips on a lab bench; UK startup vibe; investors blurred in background; bright natural light, high detail, cinematic, professional, no text."
   },
   {
     "date": "2026-11-02",
@@ -135,7 +147,7 @@
     "title": "Mitsubishi Heavy Spends $490M on US Gas Turbines Amid 35 GW Backlog",
     "summary": "Mitsubishi Heavy Industries and Mitsubishi Power Americas are investing $490 million to expand their Savannah, Georgia facility by 450,000 square feet to meet surging data center power demand. The expansion comes as MHI's large-frame gas turbine backlog reaches 35 GW, with current orders scheduled for delivery between 2028 and 2030.",
     "engagement": "Low",
-    "raw_text": "So check this out for a reality check on AI growth: Mitsubishi Heavy Industries is putting $490 million into expanding its gas turbine plant in Savannah, Georgia. They're adding 450,000 square feet—nearly doubling the floor space—to help tackle a massive 35-gigawatt global order backlog for large-frame gas turbines driven heavily by AI data center demand. Here's the wild part: current turbine orders are already stretching out to 2028 through 2030 deliveries, and management is being selective about taking on new projects. It's not a flashy consumer gadget story, obviously, but when a heavy turbine factory expansion takes years to deliver, it reminds us that physical power equipment sets a hard speed limit on AI buildouts.",
+    "raw_text": "So check this out for a reality check on AI growth: Mitsubishi Heavy Industries is putting $490 million into expanding its gas turbine plant in Savannah, Georgia. They're adding 450,000 square feet\u2014nearly doubling the floor space\u2014to help tackle a massive 35-gigawatt global order backlog for large-frame gas turbines driven heavily by AI data center demand. Here's the wild part: current turbine orders are already stretching out to 2028 through 2030 deliveries, and management is being selective about taking on new projects. It's not a flashy consumer gadget story, obviously, but when a heavy turbine factory expansion takes years to deliver, it reminds us that physical power equipment sets a hard speed limit on AI buildouts.",
     "id": "MHI58B3Z7D4N",
     "category": "Business",
     "companies": [
@@ -146,7 +158,9 @@
       "Brian Kemp",
       "Hiroshi Nishio"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/MHI58B3Z7D4N.png",
+    "image_prompt": "Photorealistic aerial view of Mitsubishi Heavy\u2019s expanded Savannah, Georgia industrial campus at dusk, towering gas turbine modules, cranes, and construction staging; modern power-generation facility with clean lighting, workers silhouettes, realistic scale, news photography style, high detail, natural colors, no text."
   },
   {
     "date": "2026-11-02",
@@ -165,7 +179,9 @@
       "Rampal Singh",
       "Raghu Kidambi"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/HCL27G4Q9M6W.png",
+    "image_prompt": "Realistic newsroom-style photo of a modern data center: warm tech lighting, sleek server racks and a subtle mainframe silhouette, floating holographic AI \u201cagents\u201d around one rack, a technician in focus overseeing via tablet, calm enterprise governance mood, ultra-high detail, natural colors, shallow depth of field."
   },
   {
     "date": "2026-11-02",
@@ -174,7 +190,7 @@
     "title": "iQIYI Opens China's First AI Film Studio in Shanghai",
     "summary": "iQIYI launched what it calls China's first AI Film Studio at its Shanghai Creative Center, pairing a 110-square-meter live-action stage with its NadouPro AI post-production pipeline. Using synchronized capture and roughly 30 AI models, the studio lets creators edit sets, lighting, costumes, and props after filming.",
     "engagement": "High",
-    "raw_text": "So check this out, because filmmaking and post-production are getting a major shake-up! iQIYI just opened what it calls China's first AI Film Studio in Shanghai, combining a 110-square-meter live-action stage with its NadouPro post-production system. Instead of replacing actors with fake avatars, they shoot real performances, audio, and continuity data on set and use NadouPro—with around 30 AI models and hundreds of production agents—to tweak sets, lighting, costumes, and props in post. Their first internet feature, Cop in Trouble, started production in late October. Here's the wild part: it's built to cut production friction for smaller crews and newer directors while keeping real human acting at the center. Honestly, this is huge for indie and mid-budget production workflows.",
+    "raw_text": "So check this out, because filmmaking and post-production are getting a major shake-up! iQIYI just opened what it calls China's first AI Film Studio in Shanghai, combining a 110-square-meter live-action stage with its NadouPro post-production system. Instead of replacing actors with fake avatars, they shoot real performances, audio, and continuity data on set and use NadouPro\u2014with around 30 AI models and hundreds of production agents\u2014to tweak sets, lighting, costumes, and props in post. Their first internet feature, Cop in Trouble, started production in late October. Here's the wild part: it's built to cut production friction for smaller crews and newer directors while keeping real human acting at the center. Honestly, this is huge for indie and mid-budget production workflows.",
     "id": "IQI94P2L7X5K",
     "category": "AI",
     "companies": [
@@ -183,7 +199,9 @@
     "people": [
       "Liang Zhu"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/IQI94P2L7X5K.png",
+    "image_prompt": "Realistic news photo, Shanghai Creative Center interior: modern 110-sq-m live-action stage with soft studio lights, green screen and set props; creators in casual workwear adjusting cameras and costume pieces; sleek AI post-production wall and glowing tech monitors suggesting NadouPro pipeline; bright, cinematic, high-detail, natural skin tones, shallow depth of field, no text."
   },
   {
     "date": "2026-11-02",
@@ -192,7 +210,7 @@
     "title": "Saudi Aramco Closes $2.6B Deal for 49% of AI Firm Humain",
     "summary": "Saudi Aramco closed a deal to acquire a 49% stake in national AI company Humain from Saudi Arabia's Public Investment Fund for roughly $2.6 billion (SAR 9.9 billion) in cash plus AI and compute assets. PIF keeps a 51% majority stake as Humain targets 3 GW of AI data center capacity by 2030.",
     "engagement": "Medium",
-    "raw_text": "So check this out for another massive sovereign AI move: Saudi Aramco has officially closed a deal for 49% of Saudi Arabia's national AI company, Humain. Aramco is putting in about $2.6 billion in cash alongside industrial AI and compute assets, while the Public Investment Fund keeps a 51% majority share as they push toward 3 gigawatts of AI data center capacity by 2030. Here's the wild part: Aramco says it has already realized $11.3 billion in technology value since 2023—largely driven by AI—though total valuation and specific chip export details weren't spelled out in the closing release. Pairing massive energy and industrial scale with sovereign capital shows just how fiercely countries are building out domestic AI compute.",
+    "raw_text": "So check this out for another massive sovereign AI move: Saudi Aramco has officially closed a deal for 49% of Saudi Arabia's national AI company, Humain. Aramco is putting in about $2.6 billion in cash alongside industrial AI and compute assets, while the Public Investment Fund keeps a 51% majority share as they push toward 3 gigawatts of AI data center capacity by 2030. Here's the wild part: Aramco says it has already realized $11.3 billion in technology value since 2023\u2014largely driven by AI\u2014though total valuation and specific chip export details weren't spelled out in the closing release. Pairing massive energy and industrial scale with sovereign capital shows just how fiercely countries are building out domestic AI compute.",
     "id": "ARM36K8T1V9J",
     "category": "Business",
     "companies": [
@@ -204,7 +222,9 @@
       "Amin Nasser",
       "Yazeed Al-Humied"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/ARM36K8T1V9J.png",
+    "image_prompt": "Cinematic news photo: modern Saudi energy complex at dusk with subtle AI server racks glow in foreground, businessmen in suits reviewing holographic charts, blend of oil infrastructure and computing, realistic lighting, high detail, shallow depth of field, neutral mood. No text."
   },
   {
     "date": "2026-11-02",
@@ -213,7 +233,7 @@
     "title": "GenRobot AI Raises $100M Series A+ to Scale Human Robotics Data",
     "summary": "Robotics data startup GenRobot AI disclosed a $100 million Series A+ round backed by strategic players including SAIC Motor, Baidu, and Galaxy General Robotics. The company uses hardware capture rigs and its Matrix platform to turn human physical demonstrations into structured training and evaluation data for robots.",
     "engagement": "High",
-    "raw_text": "So check this out, because if robots are ever going to nail everyday chores and factory tasks, they need massive amounts of real-world physical data! GenRobot AI just revealed a $100 million Series A+ round backed by heavyweights like SAIC Motor, Baidu, and Galaxy General Robotics. They build hardware rigs that capture visual data along with human body and hand movements across homes, factories, and logistics, then process it through their Matrix platform into training datasets for robots. Here's the wild part: internet text and video only get you so far when a machine has to physically manipulate objects without breaking them. Honestly, this is huge for embodied AI—capturing real human motion at scale is one of the toughest ingredients in robotics.",
+    "raw_text": "So check this out, because if robots are ever going to nail everyday chores and factory tasks, they need massive amounts of real-world physical data! GenRobot AI just revealed a $100 million Series A+ round backed by heavyweights like SAIC Motor, Baidu, and Galaxy General Robotics. They build hardware rigs that capture visual data along with human body and hand movements across homes, factories, and logistics, then process it through their Matrix platform into training datasets for robots. Here's the wild part: internet text and video only get you so far when a machine has to physically manipulate objects without breaking them. Honestly, this is huge for embodied AI\u2014capturing real human motion at scale is one of the toughest ingredients in robotics.",
     "id": "GEN81M5N3R7Z",
     "category": "AI",
     "companies": [
@@ -226,7 +246,9 @@
       "GL Ventures"
     ],
     "people": [],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/GEN81M5N3R7Z.png",
+    "image_prompt": "Realistic newsroom photo style: sleek robotics lab with humanoid robot arm, hardware capture rigs with sensors and cameras, engineers in safety vests guiding a human demo, glowing Matrix-like data screens in background, cinematic lighting, shallow depth of field, high detail, natural colors, no text."
   },
   {
     "date": "2026-11-02",
@@ -245,6 +267,8 @@
     "people": [
       "Bart Butler"
     ],
-    "created_at": "2026-12-06T13:26:00+05:30"
+    "created_at": "2026-12-06T13:26:00+05:30",
+    "image_url": "images/05_12_26/PRT52D9X6W4L.png",
+    "image_prompt": "Realistic news photo style: modern office, Bart Butler-like tech leader silhouetted by holographic AI interfaces, glowing neural network lines over keyboards, team collaboration in background, dramatic cool lighting, shallow depth of field, cinematic, high detail, no text, no logos."
   }
 ]
