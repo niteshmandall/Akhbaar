@@ -1,0 +1,250 @@
+[
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 6,
+    "title": "This Edge AI Chip Boots in 65 Milliseconds and Slashes Power 50x!",
+    "summary": "Tohoku University and Aisin unveiled a 16nm FinFET AI system-on-chip with 32MB of on-die nonvolatile STT-MRAM that eliminates external DRAM and SSD weight transfers. The chip reaches OS kernel startup in 65.7 milliseconds—about 39 times faster than conventional designs—while cutting Tiny YOLOv3 object detection energy consumption to 50.7 millijoules per frame.",
+    "engagement": "High",
+    "raw_text": "So check this out, if you care about edge AI, robotics, or smart cameras, this hardware breakthrough is wild. Researchers at Tohoku University and automotive giant Aisin just revealed a 16-nanometer AI chip with 32 megabytes of nonvolatile STT-MRAM baked right onto the die. Normally, when an edge device wakes up, it has to pull model weights from an SSD into volatile DRAM, which slows everything down and wastes power. By keeping everything on-die and eliminating those external transfers, this chip boots the OS kernel in 65.7 milliseconds! That is roughly 39 times faster than conventional edge setups. Here's the wild part: it runs Tiny YOLOv3 object detection at 50.7 millijoules per frame, which is one-fiftieth the energy of traditional methods, while compressing model weights from 17.7MB down to 9.36MB with almost zero accuracy loss. I mean, imagine cameras or autonomous vehicles that stay completely powered off between frames and wake up almost instantaneously. Honestly, this is huge for real-world, power-constrained hardware.",
+    "id": "TTAI84K2P9M1",
+    "category": "Hardware",
+    "companies": [
+      "Tohoku University",
+      "Aisin",
+      "NEDO",
+      "Arm"
+    ],
+    "people": [
+      "Tetsuo Endoh"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 6,
+    "title": "Quantum Error Correction Just Got Up to 100x Faster With Neural Triage",
+    "summary": "Physicists from the Chinese Academy of Sciences and the Eastern Institute of Technology introduced Neural Triage Decoding, an adaptive graph neural network framework for ultra-high-rate quantum LDPC codes. Tested on ~1,000-qubit code blocks, it reduces decoding latency by 10x to 100x and achieves over 99.97% convergence at roughly 30 milliseconds under a 0.015 error rate.",
+    "engagement": "Medium",
+    "raw_text": "So check this out if you follow quantum computing, because error correction has always been one of the toughest hurdles to clear. A team from the Chinese Academy of Sciences and the Eastern Institute of Technology just published work on Neural Triage Decoding for ultra-high-rate quantum LDPC codes. Instead of treating every error syndrome the same way, their NeuralMP graph neural network uses an adaptive triage system that routes compute based on syndrome consistency—handling straightforward errors quickly and spending extra iterations on trickier clusters. On code blocks with around 1,000 physical data qubits, they report a 10x to 100x drop in decoding latency, hitting over 99.97% convergence at around 30 milliseconds. Now, here's the wild part: we still need to see how this scales when you jump to systems with many thousands of qubits. Still, cutting decoding overhead this dramatically is a solid step forward for fault-tolerant quantum architectures.",
+    "id": "NTD91Q7L3X8C",
+    "category": "Science",
+    "companies": [
+      "Chinese Academy of Sciences",
+      "Eastern Institute of Technology"
+    ],
+    "people": [
+      "Hong-Ye Hu",
+      "Zhenlai Wang",
+      "Binzhao Luo",
+      "Tao Xiang",
+      "Chen Zhao"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 7,
+    "title": "IIT Roorkee's QDMin Hits 92.1% Success in Quantum Nuclear Search",
+    "summary": "Researchers at IIT Roorkee developed QDMin, a 9-qubit quantum search algorithm that pairs Grover's amplitude amplification with a threshold oracle to locate nuclear deformation potential energy minima. It boosts single-iteration minima-finding success from 25% to 92.1%, though two-dimensional grid fidelity drops to 74.4% in worst-case branches.",
+    "engagement": "Medium",
+    "raw_text": "So check this out for a neat look at quantum algorithms applied to nuclear physics. Researchers at IIT Roorkee put together QDMin, a 9-qubit algorithm designed to find stable ground-state shapes across nuclear deformation landscapes. By combining Grover's search and amplitude amplification with a ground-energy threshold oracle, they jumped the probability of finding true minima from 25% up to 92.1% in a single Grover step. Here's the wild part: while a 1D grid held fidelity above 99.6%, expanding to a 16-point 2D grid brought worst-case branch-preparation fidelity down to 74.4%. That shows both the promise of amplitude amplification and the very real coherence and oracle trade-offs researchers still have to navigate. I find these targeted physics benchmarks super interesting to watch as quantum hardware matures.",
+    "id": "QDM45R8N2V6B",
+    "category": "Science",
+    "companies": [
+      "Indian Institute of Technology Roorkee"
+    ],
+    "people": [
+      "Abhishek",
+      "P. Arumugam"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 9,
+    "title": "AI Voice Agents Across 5M+ Daily Calls Cut Costs Up to 4x in India",
+    "summary": "SquadStack's 2026 productivity study of over 5 million daily outbound calls in India reports that its Arth speech AI agents reached up to 90% lead connectivity and a 93% POC success rate. Across verticals like logistics, travel, insurance, and quick commerce, the agents delivered 2x to 3.3x (and up to 4x) lower cost per outcome while supporting nine Indian languages and code-switching.",
+    "engagement": "High",
+    "raw_text": "So check this out, because voice AI in customer outreach is moving fast, and the numbers in SquadStack's 2026 India study are eye-popping. Looking at over 5 million daily outbound calls across sectors like logistics, e-commerce, and insurance, their Arth speech model handles nine Indian languages plus mid-sentence code-switching like Hinglish and Taminglish. They report up to 90% lead connectivity versus a 40% to 60% human norm, a 93% POC success rate, and 2x to 3.3x lower cost per outcome—even hitting 4x lower cost-per-hire at Delhivery. Here's the wild part: it's first-party vendor data rather than an independent audit, and human callers still hold their own on complex advisory calls. Honestly, this is huge for high-volume calling workflows, though it also raises big questions about call center jobs and customer experience.",
+    "id": "SQD73V5M1K9P",
+    "category": "AI",
+    "companies": [
+      "SquadStack",
+      "Delhivery",
+      "IndiaMART",
+      "redBus",
+      "WheelsEye"
+    ],
+    "people": [
+      "Apurv Agrawal"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 10,
+    "title": "Envision Turns On World's First Commercial 800V DC AI Data Center Grid",
+    "summary": "Envision Energy announced that live AI workloads at its Galaxy AI campus in Ulanqab, Inner Mongolia, are running on a commercial 800V DC power architecture backed by solid-state transformers and battery storage. The system scales from over 2GW toward 3GW to support up to one million AI accelerators in parallel.",
+    "engagement": "Medium",
+    "raw_text": "So check this out if you've wondered how we're going to power massive AI clusters without melting copper and overloading grids. Envision Energy says live AI workloads at its Galaxy AI campus in Ulanqab, Inner Mongolia, are now running on a commercial 800-volt DC power architecture using solid-state transformers and battery storage. Instead of stepping medium-voltage AC down through multiple stages, it converts 10kV AC directly to an 800V DC bus, cutting conversion losses and copper demand while its Dubhe controller manages fast GPU load swings. Here's the wild part: it's designed to scale toward 3 gigawatts to support up to a million AI accelerators, with plans for over 80% direct renewable power. I love seeing these gritty infrastructure shifts because power architecture is quietly becoming the ultimate bottleneck for AI scale.",
+    "id": "ENV62W9T4J7R",
+    "category": "AI",
+    "companies": [
+      "Envision Energy"
+    ],
+    "people": [
+      "Kevin Huang"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 10,
+    "title": "Optical GPU Switching Startup Salience Labs Lands $125M Series B",
+    "summary": "UK silicon photonics developer Salience Labs raised an oversubscribed $125 million Series B round led by Bullhound Capital, with participation from AMD Ventures, Intel Capital, and others. The funding will support high-volume manufacturing and Silicon Valley expansion for its all-optical circuit switching technology.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, because wiring up thousands of AI chips across racks is getting intense, and investors are betting big on light. Salience Labs just closed an oversubscribed $125 million Series B led by Bullhound Capital, with AMD Ventures and Intel Capital jumping in alongside other backers. Their pitch centers on all-optical circuit switching built with silicon photonics and on-chip optical amplification to ease latency and power bottlenecks in multi-rack AI clusters. Here's the wild part: getting both AMD and Intel's venture arms into the same optical interconnect round shows how urgent high-bandwidth chip-to-chip and rack-to-rack networking has become. We're watching copper hit its limits in real time as photonics tries to take the wheel.",
+    "id": "SAL19H6C8Y2F",
+    "category": "Hardware",
+    "companies": [
+      "Salience Labs",
+      "Bullhound Capital",
+      "AMD Ventures",
+      "Intel Capital",
+      "SBI Group",
+      "Hudson River Trading"
+    ],
+    "people": [
+      "Vaysh Kewada",
+      "Callum Stewart",
+      "Patrick Rundell",
+      "Srini Ananth"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 11,
+    "title": "Mitsubishi Heavy Spends $490M on US Gas Turbines Amid 35 GW Backlog",
+    "summary": "Mitsubishi Heavy Industries and Mitsubishi Power Americas are investing $490 million to expand their Savannah, Georgia facility by 450,000 square feet to meet surging data center power demand. The expansion comes as MHI's large-frame gas turbine backlog reaches 35 GW, with current orders scheduled for delivery between 2028 and 2030.",
+    "engagement": "Low",
+    "raw_text": "So check this out for a reality check on AI growth: Mitsubishi Heavy Industries is putting $490 million into expanding its gas turbine plant in Savannah, Georgia. They're adding 450,000 square feet—nearly doubling the floor space—to help tackle a massive 35-gigawatt global order backlog for large-frame gas turbines driven heavily by AI data center demand. Here's the wild part: current turbine orders are already stretching out to 2028 through 2030 deliveries, and management is being selective about taking on new projects. It's not a flashy consumer gadget story, obviously, but when a heavy turbine factory expansion takes years to deliver, it reminds us that physical power equipment sets a hard speed limit on AI buildouts.",
+    "id": "MHI58B3Z7D4N",
+    "category": "Business",
+    "companies": [
+      "Mitsubishi Heavy Industries",
+      "Mitsubishi Power Americas"
+    ],
+    "people": [
+      "Brian Kemp",
+      "Hiroshi Nishio"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 14,
+    "title": "HCLTech Brings Agentic AI Operations to Legacy Mainframes",
+    "summary": "HCLTech launched AI-Powered Operations for mainframe environments, combining specialized mainframe skill agents and conversational AI under human oversight. The offering targets system administration, observability, and proactive issue resolution while maintaining enterprise stability and governance.",
+    "engagement": "Low",
+    "raw_text": "So check this out if you're into enterprise IT and legacy infrastructure: HCLTech just rolled out AI-Powered Operations specifically for mainframes. It pairs specialized mainframe skill agents and conversational AI assistants with human oversight to help teams handle observability, system administration, and proactive troubleshooting on mission-critical systems. Here's the wild part: mainframes power some of the most sensitive financial and operational workloads around, so teams are super cautious about risking uptime or governance. While mainframe agentic ops won't trend like a shiny new consumer app, automating routine diagnostics on decades-old workhorse systems is practical enterprise plumbing where reliability matters most.",
+    "id": "HCL27G4Q9M6W",
+    "category": "Business",
+    "companies": [
+      "HCLTech"
+    ],
+    "people": [
+      "Rampal Singh",
+      "Raghu Kidambi"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 15,
+    "title": "iQIYI Opens China's First AI Film Studio in Shanghai",
+    "summary": "iQIYI launched what it calls China's first AI Film Studio at its Shanghai Creative Center, pairing a 110-square-meter live-action stage with its NadouPro AI post-production pipeline. Using synchronized capture and roughly 30 AI models, the studio lets creators edit sets, lighting, costumes, and props after filming.",
+    "engagement": "High",
+    "raw_text": "So check this out, because filmmaking and post-production are getting a major shake-up! iQIYI just opened what it calls China's first AI Film Studio in Shanghai, combining a 110-square-meter live-action stage with its NadouPro post-production system. Instead of replacing actors with fake avatars, they shoot real performances, audio, and continuity data on set and use NadouPro—with around 30 AI models and hundreds of production agents—to tweak sets, lighting, costumes, and props in post. Their first internet feature, Cop in Trouble, started production in late October. Here's the wild part: it's built to cut production friction for smaller crews and newer directors while keeping real human acting at the center. Honestly, this is huge for indie and mid-budget production workflows.",
+    "id": "IQI94P2L7X5K",
+    "category": "AI",
+    "companies": [
+      "iQIYI"
+    ],
+    "people": [
+      "Liang Zhu"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 17,
+    "title": "Saudi Aramco Closes $2.6B Deal for 49% of AI Firm Humain",
+    "summary": "Saudi Aramco closed a deal to acquire a 49% stake in national AI company Humain from Saudi Arabia's Public Investment Fund for roughly $2.6 billion (SAR 9.9 billion) in cash plus AI and compute assets. PIF keeps a 51% majority stake as Humain targets 3 GW of AI data center capacity by 2030.",
+    "engagement": "Medium",
+    "raw_text": "So check this out for another massive sovereign AI move: Saudi Aramco has officially closed a deal for 49% of Saudi Arabia's national AI company, Humain. Aramco is putting in about $2.6 billion in cash alongside industrial AI and compute assets, while the Public Investment Fund keeps a 51% majority share as they push toward 3 gigawatts of AI data center capacity by 2030. Here's the wild part: Aramco says it has already realized $11.3 billion in technology value since 2023—largely driven by AI—though total valuation and specific chip export details weren't spelled out in the closing release. Pairing massive energy and industrial scale with sovereign capital shows just how fiercely countries are building out domestic AI compute.",
+    "id": "ARM36K8T1V9J",
+    "category": "Business",
+    "companies": [
+      "Saudi Aramco",
+      "Humain",
+      "Public Investment Fund"
+    ],
+    "people": [
+      "Amin Nasser",
+      "Yazeed Al-Humied"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 18,
+    "title": "GenRobot AI Raises $100M Series A+ to Scale Human Robotics Data",
+    "summary": "Robotics data startup GenRobot AI disclosed a $100 million Series A+ round backed by strategic players including SAIC Motor, Baidu, and Galaxy General Robotics. The company uses hardware capture rigs and its Matrix platform to turn human physical demonstrations into structured training and evaluation data for robots.",
+    "engagement": "High",
+    "raw_text": "So check this out, because if robots are ever going to nail everyday chores and factory tasks, they need massive amounts of real-world physical data! GenRobot AI just revealed a $100 million Series A+ round backed by heavyweights like SAIC Motor, Baidu, and Galaxy General Robotics. They build hardware rigs that capture visual data along with human body and hand movements across homes, factories, and logistics, then process it through their Matrix platform into training datasets for robots. Here's the wild part: internet text and video only get you so far when a machine has to physically manipulate objects without breaking them. Honestly, this is huge for embodied AI—capturing real human motion at scale is one of the toughest ingredients in robotics.",
+    "id": "GEN81M5N3R7Z",
+    "category": "AI",
+    "companies": [
+      "GenRobot AI",
+      "SAIC Motor",
+      "Baidu",
+      "Eastworlds",
+      "Shoucheng Holdings",
+      "Galaxy General Robotics",
+      "GL Ventures"
+    ],
+    "people": [],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  },
+  {
+    "date": "2026-11-02",
+    "source_file": "Daily Tech and AI Briefing (2).pdf",
+    "page": 18,
+    "title": "Proton CTO's AI Manifesto Says Hand-Coding Is Dead",
+    "summary": "Proton CTO Bart Butler published a software engineering manifesto arguing that manual hand-coding is no longer a core skill and that engineers should act as team leaders managing AI models and agents. The memo calls for overhauling workflows toward a stage where most human code review eventually ends.",
+    "engagement": "High",
+    "raw_text": "So check this out, because this manifesto is going to spark some serious debate among developers! Proton CTO Bart Butler published an AI software engineering memo saying manual hand-coding is no longer a core engineering skill and framing engineers as team leaders directing LLM agents. He lays out a shift from using AI as a typing assistant to redesigning workflows so that most human code review will eventually go away, leaning on repo context files and stronger specs and tests instead. Here's the wild part: it comes amid reports of internal pressure at Proton and doesn't share hard defect or productivity metrics, while still saying humans own outcomes even as human review shrinks. Honestly, this is huge for sparking arguments about code quality, security, and what 'being a software engineer' actually means next.",
+    "id": "PRT52D9X6W4L",
+    "category": "AI",
+    "companies": [
+      "Proton",
+      "404 Media"
+    ],
+    "people": [
+      "Bart Butler"
+    ],
+    "created_at": "2026-12-06T13:26:00+05:30"
+  }
+]
