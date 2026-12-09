@@ -4,9 +4,9 @@
     "source_file": "Daily Tech News Exclusion Briefing (1).pdf",
     "page": 3,
     "title": "Anthropic Bans Claude From Cracking Encryption as AI Math Skills Soar",
-    "summary": "Effective December 8, 2026, Anthropic updated its Usage Policy and deployed safeguards blocking all users—including vetted security researchers—from using Claude to develop novel attacks on widely deployed cryptography. The restrictions apply across Claude Opus 5.5, Claude Fable 5.2, and Claude Mythos 5.2, following disclosures of cryptographic weaknesses and NSA quantum-readiness warnings.",
+    "summary": "Effective December 8, 2026, Anthropic updated its Usage Policy and deployed safeguards blocking all users\u2014including vetted security researchers\u2014from using Claude to develop novel attacks on widely deployed cryptography. The restrictions apply across Claude Opus 5.5, Claude Fable 5.2, and Claude Mythos 5.2, following disclosures of cryptographic weaknesses and NSA quantum-readiness warnings.",
     "engagement": "High",
-    "raw_text": "So check this out, because AI is officially getting so good at math that Anthropic had to slam the brakes on encryption-cracking! Starting December 8, 2026, Anthropic rolled out new safeguards banning everyone—even vetted security researchers in its Cyber Verification Program—from using Claude to build new attacks on widely used cryptography, including post-quantum replacements and core encryption math. Here's the wild part: this comes right after Anthropic and OpenAI flagged weaknesses in internet cryptography and the NSA warned about harvest-now, decrypt-later threats. Honestly, this is huge for cybersecurity! I love that Anthropic is getting ahead of the curve on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and it affects fewer than 0.006% of Opus sessions, so normal users won't feel it. Still, if AI models can spot deep math flaws in security standards, we have to ask how fast the rest of the tech world can upgrade its defenses. What do you think—is locking down AI models enough, or are we racing against the clock on encryption? Drop your thoughts below!",
+    "raw_text": "So check this out, because AI is officially getting so good at math that Anthropic had to slam the brakes on encryption-cracking! Starting December 8, 2026, Anthropic rolled out new safeguards banning everyone\u2014even vetted security researchers in its Cyber Verification Program\u2014from using Claude to build new attacks on widely used cryptography, including post-quantum replacements and core encryption math. Here's the wild part: this comes right after Anthropic and OpenAI flagged weaknesses in internet cryptography and the NSA warned about harvest-now, decrypt-later threats. Honestly, this is huge for cybersecurity! I love that Anthropic is getting ahead of the curve on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and it affects fewer than 0.006% of Opus sessions, so normal users won't feel it. Still, if AI models can spot deep math flaws in security standards, we have to ask how fast the rest of the tech world can upgrade its defenses. What do you think\u2014is locking down AI models enough, or are we racing against the clock on encryption? Drop your thoughts below!",
     "id": "enc98a4f21",
     "category": "AI",
     "companies": [
@@ -18,7 +18,9 @@
       "Sam McCandlish",
       "Sam Altman"
     ],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/enc98a4f21.png",
+    "image_prompt": "Cinematic newsroom scene: an AI server rack behind frosted glass, glowing circuit lines, a silhouetted analyst at a workstation, and a cracked-shield encryption motif turning to a locked padlock hologram; tense blue lighting, shallow depth of field, ultra-realistic, no text."
   },
   {
     "date": "2026-12-09",
@@ -27,7 +29,7 @@
     "title": "Cloudflare CEO Warns AI Could Threaten Bitcoin Without Quantum Computers",
     "summary": "Amidst a crypto market selloff that saw Bitcoin hit a three-year low of $46,910 and market-wide losses of over $100 billion to about $200 billion, Cloudflare CEO Matthew Prince warned on X that AI might threaten Bitcoin's cryptography without requiring quantum computers. Prince denied online accusations of shorting Bitcoin, while observers noted no active exploit exists and upgrade paths are under discussion.",
     "engagement": "High",
-    "raw_text": "So check this out, because crypto markets just took a massive hit and Cloudflare's CEO threw gasoline on the fire! Bitcoin dropped to a three-year low of $46,910 amid a huge selloff that wiped out roughly $100 billion to over $200 billion across major coins like Bitcoin, Ether, Solana, and Dogecoin. Here's the wild part: Cloudflare CEO Matthew Prince posted on X that breaking Bitcoin's cryptography might not even take a quantum computer! Naturally, crypto Twitter went wild, with some people accusing him of shorting Bitcoin—which he flatly denied—while others pointed out there's no active hack and upgrade paths are being debated. Honestly, this is huge because even without a proven exploit, fear about AI math breakthroughs is already moving billions in market sentiment. I'm skeptical that Bitcoin's security is collapsing overnight, yet we can't ignore how fast AI reasoning is evolving. Are you buying the dip or sitting this crypto storm out? Let's chat in the comments!",
+    "raw_text": "So check this out, because crypto markets just took a massive hit and Cloudflare's CEO threw gasoline on the fire! Bitcoin dropped to a three-year low of $46,910 amid a huge selloff that wiped out roughly $100 billion to over $200 billion across major coins like Bitcoin, Ether, Solana, and Dogecoin. Here's the wild part: Cloudflare CEO Matthew Prince posted on X that breaking Bitcoin's cryptography might not even take a quantum computer! Naturally, crypto Twitter went wild, with some people accusing him of shorting Bitcoin\u2014which he flatly denied\u2014while others pointed out there's no active hack and upgrade paths are being debated. Honestly, this is huge because even without a proven exploit, fear about AI math breakthroughs is already moving billions in market sentiment. I'm skeptical that Bitcoin's security is collapsing overnight, yet we can't ignore how fast AI reasoning is evolving. Are you buying the dip or sitting this crypto storm out? Let's chat in the comments!",
     "id": "btc73d9m58",
     "category": "Business",
     "companies": [
@@ -38,7 +40,9 @@
       "Matthew Prince",
       "Elon Musk"
     ],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/btc73d9m58.png",
+    "image_prompt": "Realistic news photo, moody tech newsroom: Matthew Prince silhouette at a monitor with a blurred cloud/security icon glow, grayscale Bitcoin symbol made of cryptographic circuitry, dark trading screens showing red downtrends, stormy backdrop, dramatic lighting, high detail, shallow depth of field, no text."
   },
   {
     "date": "2026-12-09",
@@ -47,7 +51,7 @@
     "title": "Anthropic and OpenAI Team Up on IETF Standard to Give AI Agents IDs",
     "summary": "Engineers from Anthropic, OpenAI, Defakto, Okta, and Ping Identity jointly submitted the Workload Authorization Grant (WAG) OAuth specification draft to the IETF to issue AI agents distinct, short-lived credentials. Anthropic launched WAG in public beta for Claude Tag and private beta for Claude Managed Agents, with CVS Health already using it for internal MCP servers.",
     "engagement": "Medium",
-    "raw_text": "So check this out, because bitter rivals Anthropic and OpenAI just teamed up on something super practical for AI security! Together with Defakto, Okta, and Ping Identity, they submitted a draft standard called Workload Authorization Grant—or WAG—to the IETF so AI agents get their own short-lived credentials instead of sharing static API keys or overly broad service accounts. Here's the wild part: if one rogue or buggy agent goes off the rails, admins can revoke that specific agent's access without breaking everything else. Anthropic is already testing it in public beta for Claude Tag and private beta for Claude Managed Agents, and CVS Health is even using it internally. Honestly, this is huge for anyone building real-world agent workflows, even if it's more infrastructure plumbing than a flashy consumer gadget. I love seeing competitors align on standards like this! Would you trust autonomous agents with scoped permissions in your own apps? Tell me below!",
+    "raw_text": "So check this out, because bitter rivals Anthropic and OpenAI just teamed up on something super practical for AI security! Together with Defakto, Okta, and Ping Identity, they submitted a draft standard called Workload Authorization Grant\u2014or WAG\u2014to the IETF so AI agents get their own short-lived credentials instead of sharing static API keys or overly broad service accounts. Here's the wild part: if one rogue or buggy agent goes off the rails, admins can revoke that specific agent's access without breaking everything else. Anthropic is already testing it in public beta for Claude Tag and private beta for Claude Managed Agents, and CVS Health is even using it internally. Honestly, this is huge for anyone building real-world agent workflows, even if it's more infrastructure plumbing than a flashy consumer gadget. I love seeing competitors align on standards like this! Would you trust autonomous agents with scoped permissions in your own apps? Tell me below!",
     "id": "wag42k8p19",
     "category": "AI",
     "companies": [
@@ -62,7 +66,9 @@
       "Notion"
     ],
     "people": [],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/wag42k8p19.png",
+    "image_prompt": "Realistic newsroom-style photograph: diverse tech engineers in a modern lab reviewing OAuth diagrams on glass screens, subtle network glow around holographic \u201cagent\u201d icons, IETF-style symbols as abstract seals, cool blue lighting, focused faces, documentary mood, high detail, no text."
   },
   {
     "date": "2026-12-09",
@@ -84,16 +90,18 @@
       "Karthik Narain",
       "Miguel Milano"
     ],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/gmf61v3n84.png",
+    "image_prompt": "Cinematic newsroom photo style: futuristic yet realistic tech hub with Google Cloud and Salesforce-inspired holographic interfaces blending into a central \u201cGemini\u201d core; bidirectional Slack-style chat streams, Tableau chart holograms, CRM cards; engineers in suits observing; cool blue lighting, sharp focus, high detail, no text."
   },
   {
     "date": "2026-12-09",
     "source_file": "Daily Tech News Exclusion Briefing (1).pdf",
     "page": 6,
     "title": "Google Unveils Cute 'Gemini Minis' and Opens Enterprise Agent to Rivals",
-    "summary": "Google launched task-specific Gemini minis with visual personas—starting in private preview for personal use ahead of team minis—while expanding its enterprise Gemini agent globally. The enterprise platform already supports Gemini and Anthropic Claude, adds OpenAI models in preview the week of December 14, and connects to Microsoft 365 via Microsoft Graph API.",
+    "summary": "Google launched task-specific Gemini minis with visual personas\u2014starting in private preview for personal use ahead of team minis\u2014while expanding its enterprise Gemini agent globally. The enterprise platform already supports Gemini and Anthropic Claude, adds OpenAI models in preview the week of December 14, and connects to Microsoft 365 via Microsoft Graph API.",
     "engagement": "High",
-    "raw_text": "So check this out, because Google just dropped cute little task-specific helpers called Gemini minis AND opened up its enterprise agent to rival AI models! First, personal Gemini minis hit private preview with distinct visual personas—reminding TechCrunch of rivals like Dots and Muse—while team minis with their own corporate emails are coming soon. Here's the wild part: Google's enterprise Gemini agent isn't forcing single-model lock-in anymore! It already works with Gemini and Anthropic Claude, adds OpenAI models in preview the week of December 14 with automatic per-task routing, and connects to Microsoft 365 files, mail, calendar, and Teams. Honestly, this is huge because multi-model routing plus a Microsoft 365 bridge on the exact day Microsoft rolled out Claude controls in Copilot shows how fast the AI war is shifting. I'm really curious to test those Gemini minis! Which AI model would you want handling your daily tasks? Drop a comment!",
+    "raw_text": "So check this out, because Google just dropped cute little task-specific helpers called Gemini minis AND opened up its enterprise agent to rival AI models! First, personal Gemini minis hit private preview with distinct visual personas\u2014reminding TechCrunch of rivals like Dots and Muse\u2014while team minis with their own corporate emails are coming soon. Here's the wild part: Google's enterprise Gemini agent isn't forcing single-model lock-in anymore! It already works with Gemini and Anthropic Claude, adds OpenAI models in preview the week of December 14 with automatic per-task routing, and connects to Microsoft 365 files, mail, calendar, and Teams. Honestly, this is huge because multi-model routing plus a Microsoft 365 bridge on the exact day Microsoft rolled out Claude controls in Copilot shows how fast the AI war is shifting. I'm really curious to test those Gemini minis! Which AI model would you want handling your daily tasks? Drop a comment!",
     "id": "gm85z2q730",
     "category": "AI",
     "companies": [
@@ -103,7 +111,9 @@
       "Microsoft"
     ],
     "people": [],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/gm85z2q730.png",
+    "image_prompt": "Modern newsroom scene: Google-style tech silhouettes and glowing \u201cGemini mini\u201d figurines on holographic panels; a friendly AI visual persona display; background servers and sleek dashboards; press-release monitors and diverse executives in soft focus; cool blue lighting, crisp detail, photoreal, high contrast, no text."
   },
   {
     "date": "2026-12-09",
@@ -124,7 +134,9 @@
       "Mohamad Ali",
       "Ruba Borno"
     ],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/iatg29x507.png",
+    "image_prompt": "Realistic news photo style: IBM and AWS collaboration scene\u2014diverse engineers in a sleek data center, holographic AI agent interfaces and quantum security light trails bridging two servers, subtle IBM/AWS-inspired color accents, dramatic cinematic lighting, high detail, shallow depth of field, no text."
   },
   {
     "date": "2026-12-08",
@@ -133,14 +145,16 @@
     "title": "OpenRouter Report Shows AI Agents Drive 25x Surge to 3.13 Quadrillion Tokens",
     "summary": "OpenRouter's State of AI 2026 report, analyzing 209 billion requests, revealed that platform volume grew 25-fold to 3.13 quadrillion tokens in the year through November. Agentic API keys accounted for 79% of November tokens, up from 19% in December 2025, signaling a shift toward autonomous multi-step loops.",
     "engagement": "Medium",
-    "raw_text": "So check this out, because the numbers behind AI token usage just flipped completely! According to OpenRouter's State of AI 2026 report covering 209 billion requests, platform traffic jumped 25-fold to 3.13 quadrillion tokens in the year through November. Here's the wild part: agentic API keys drove 79% of tokens in November, up massively from 19% back in December 2025! That means developers aren't just sending one-off chat prompts anymore—autonomous multi-step agent loops are chewing through the lion's share of inference. Honestly, this is huge if you track where AI engineering is heading, though token stats can feel a bit abstract if you don't build apps. I think it proves agents are moving from hype to real background execution. Are you seeing AI agents do more heavy lifting in your workflow yet? Tell me below!",
+    "raw_text": "So check this out, because the numbers behind AI token usage just flipped completely! According to OpenRouter's State of AI 2026 report covering 209 billion requests, platform traffic jumped 25-fold to 3.13 quadrillion tokens in the year through November. Here's the wild part: agentic API keys drove 79% of tokens in November, up massively from 19% back in December 2025! That means developers aren't just sending one-off chat prompts anymore\u2014autonomous multi-step agent loops are chewing through the lion's share of inference. Honestly, this is huge if you track where AI engineering is heading, though token stats can feel a bit abstract if you don't build apps. I think it proves agents are moving from hype to real background execution. Are you seeing AI agents do more heavy lifting in your workflow yet? Tell me below!",
     "id": "or94t7w612",
     "category": "AI",
     "companies": [
       "OpenRouter"
     ],
     "people": [],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/or94t7w612.png",
+    "image_prompt": "Futuristic newsroom backdrop with glowing server racks and floating data streams forming a 25x surge wave; subtle agent-like hologram icons looping between terminals; bright token particles scaling to a vast horizon, cool blue/teal palette, realistic cinematic lighting, high detail, no text."
   },
   {
     "date": "2026-12-09",
@@ -149,7 +163,7 @@
     "title": "Nvidia Hit by Governance Critique and Senate Scrutiny Over Mellanox Deal",
     "summary": "Nvidia faced governance criticism and congressional scrutiny on December 9, 2026, following CEO Jensen Huang's reinstatement. Franklin Templeton CEO Jenny Johnson criticized CEO HR policy accountability, while Bloomberg reported Nvidia gave China nonpublic 2020 Mellanox assurances not to move engineers to the U.S., prompting Senator Elissa Slotkin to urge an immediate pause on top AI chip sales to China.",
     "engagement": "High",
-    "raw_text": "So check this out, because Nvidia is facing some serious heat from both Wall Street governance voices and the U.S. Senate! Following CEO Jensen Huang's recent reinstatement, Franklin Templeton CEO Jenny Johnson—whose firm manages $1.8 trillion—said at a London conference that CEOs have to follow HR policies just like everyone else. Here's the wild part: Bloomberg also reported that Nvidia's general counsel told lawmakers about a nonpublic 2020 assurance tied to China's approval of the Mellanox deal not to relocate Mellanox engineers to the U.S., leading Senator Elissa Slotkin to call for an immediate pause on advanced AI chip sales to China. Honestly, this is huge because Nvidia has been untouchable on hype, and now board accountability and geopolitical strings are front and center. We'll see if it actually moves chip numbers, since analysts note China isn't the biggest revenue piece right now. What's your take on this drama? Sound off below!",
+    "raw_text": "So check this out, because Nvidia is facing some serious heat from both Wall Street governance voices and the U.S. Senate! Following CEO Jensen Huang's recent reinstatement, Franklin Templeton CEO Jenny Johnson\u2014whose firm manages $1.8 trillion\u2014said at a London conference that CEOs have to follow HR policies just like everyone else. Here's the wild part: Bloomberg also reported that Nvidia's general counsel told lawmakers about a nonpublic 2020 assurance tied to China's approval of the Mellanox deal not to relocate Mellanox engineers to the U.S., leading Senator Elissa Slotkin to call for an immediate pause on advanced AI chip sales to China. Honestly, this is huge because Nvidia has been untouchable on hype, and now board accountability and geopolitical strings are front and center. We'll see if it actually moves chip numbers, since analysts note China isn't the biggest revenue piece right now. What's your take on this drama? Sound off below!",
     "id": "nvda57b1c4",
     "category": "Business",
     "companies": [
@@ -165,7 +179,9 @@
       "Jenny Johnson",
       "Elissa Slotkin"
     ],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/nvda57b1c4.png",
+    "image_prompt": "Realistic high-quality news photo: split-scene of sleek Nvidia GPU circuitry under cold blue light, and a tense boardroom with executives silhouettes; a Bloomberg-style newsroom backdrop, subtle Senate hearing room cues, dramatic shadows, somber corporate mood, high detail, shallow depth of field."
   },
   {
     "date": "2026-12-09",
@@ -174,7 +190,7 @@
     "title": "Chamath Palihapitiya Backs 6-Gigawatt Arizona AI Data Center Push Amid Warnings",
     "summary": "Chamath Palihapitiya and Arizona Land Consulting founder Anita Verma-Lallian are backing an effort to scale Arizona AI data center capacity to 6 gigawatts by 2031, up from 225 megawatts today. While backers point to infrastructure investment and Nvidia support, critics and power experts warned about cooling in desert heat, strained water tables, permitting delays, and costs.",
     "engagement": "Medium",
-    "raw_text": "So check this out, because Chamath Palihapitiya and Anita Verma-Lallian are aiming to turn Arizona into a massive 6-gigawatt AI data center hub by 2031! Right now, Arizona has 225 megawatts in this push, and Verma-Lallian expects to put several hundred million more into power and shell infrastructure at Desert Whisper alone, with Nvidia expressing support. Here's the wild part: critics and grid experts are flashing big warning signs over cooling giant AI clusters in blistering Arizona heat, water table stress, permitting delays, and steep power costs. Honestly, this is huge because AI isn't just software—it runs on electricity, land, and cooling, and desert bottlenecks are real. I'm fascinated by the scale of these megaprojects, even if power and water debates get technical fast. Do you think we can build gigawatt-scale AI hubs without straining local grids and water? Let me know!",
+    "raw_text": "So check this out, because Chamath Palihapitiya and Anita Verma-Lallian are aiming to turn Arizona into a massive 6-gigawatt AI data center hub by 2031! Right now, Arizona has 225 megawatts in this push, and Verma-Lallian expects to put several hundred million more into power and shell infrastructure at Desert Whisper alone, with Nvidia expressing support. Here's the wild part: critics and grid experts are flashing big warning signs over cooling giant AI clusters in blistering Arizona heat, water table stress, permitting delays, and steep power costs. Honestly, this is huge because AI isn't just software\u2014it runs on electricity, land, and cooling, and desert bottlenecks are real. I'm fascinated by the scale of these megaprojects, even if power and water debates get technical fast. Do you think we can build gigawatt-scale AI hubs without straining local grids and water? Let me know!",
     "id": "az68r4y925",
     "category": "Hardware",
     "companies": [
@@ -187,7 +203,9 @@
       "Anita Verma-Lallian",
       "Greg LeRoy"
     ],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/az68r4y925.png",
+    "image_prompt": "Photoreal news photo: Arizona desert with glowing data center silhouettes and cooling towers near a futuristic fenced campus, workers in safety vests, utility lines and cranes, dramatic afternoon heat haze, stormy sky, contrasting foreground dry earth vs gleaming infrastructure, realistic lighting, high detail."
   },
   {
     "date": "2026-12-09",
@@ -210,7 +228,9 @@
       "Sashi Reddi",
       "Sirish Reddi"
     ],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/vox31l6e79.png",
+    "image_prompt": "Realistic news photo style: a modern Indian tech office conference scene, CEO handshake between two diverse teams, subtle holographic AI voice waveforms over Mumbai skyline, warm corporate lighting, cinematic depth of field, high detail, credible journalistic mood, no text."
   },
   {
     "date": "2026-12-09",
@@ -219,7 +239,7 @@
     "title": "Rivian Unveils Lidar D2 Robotaxi for Uber and Unlocks $250M Investment",
     "summary": "At Autonomy Day on December 9, 2026, Rivian unveiled the lidar-equipped D2 robotaxi based on its R2 SUV for Uber, targeting an initial 10,000-vehicle rollout in San Francisco and Miami in 2028. Rivian's Point to Point software unlocked another $250 million from Uber, though a TechCrunch demo ride showed cautious hesitation at intersections.",
     "engagement": "High",
-    "raw_text": "So check this out, because Rivian just unveiled its lidar-packed D2 robotaxi for Uber and unlocked another $250 million from Uber! Built on the R2 SUV platform, the D2 is slated for an initial 10,000-car rollout in San Francisco and Miami starting in 2028, powered by Rivian's Point to Point driving tech. Here's the wild part: Rivian talked up super-cautious safety behavior—like full stop-sign stops—but in a TechCrunch demo ride, the vehicle stalled into near-paralysis at a three-way stop and a flashing-red intersection until a driver tapped the gas! Honestly, this is huge for the robotaxi race against Tesla and others! I love seeing real lidar hardware and honest demo reporting, because cautious doesn't help if a car freezes at a busy intersection. Would you ride in a Rivian-Uber robotaxi in 2028? Drop your thoughts below!",
+    "raw_text": "So check this out, because Rivian just unveiled its lidar-packed D2 robotaxi for Uber and unlocked another $250 million from Uber! Built on the R2 SUV platform, the D2 is slated for an initial 10,000-car rollout in San Francisco and Miami starting in 2028, powered by Rivian's Point to Point driving tech. Here's the wild part: Rivian talked up super-cautious safety behavior\u2014like full stop-sign stops\u2014but in a TechCrunch demo ride, the vehicle stalled into near-paralysis at a three-way stop and a flashing-red intersection until a driver tapped the gas! Honestly, this is huge for the robotaxi race against Tesla and others! I love seeing real lidar hardware and honest demo reporting, because cautious doesn't help if a car freezes at a busy intersection. Would you ride in a Rivian-Uber robotaxi in 2028? Drop your thoughts below!",
     "id": "riv83s5u46",
     "category": "Hardware",
     "companies": [
@@ -228,6 +248,8 @@
       "Tesla"
     ],
     "people": [],
-    "created_at": "2026-12-10T00:17:00+05:30"
+    "created_at": "2026-12-10T00:17:00+05:30",
+    "image_url": "images/10_12_26/riv83s5u46.png",
+    "image_prompt": "Realistic news photo: futuristic Rivian lidar-equipped D2 robotaxi beside an urban street corner at dusk, subtle Uber/Rivian design cues, lidar sensors and cameras visible, soft neon reflections, cautious autonomous car in motion near an intersection, San Francisco/Miami vibe, sharp HDR, cinematic lighting, no text."
   }
 ]
