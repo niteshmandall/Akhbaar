@@ -21,7 +21,9 @@
       "Nitish Garg",
       "Yash Thakker"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/mjv920261209a1.png",
+    "image_prompt": "Realistic news photo-style scene: sleek modern tech office, luminous holographic UI panels hinting \u201clive previews,\u201d a subtle 4K upscale glow, futuristic keyboard/typing motion blur, confident developers, cool blue lighting, shallow depth of field, ultra-detailed, natural skin, cinematic, no text, high resolution."
   },
   {
     "date": "2026-12-11",
@@ -45,7 +47,9 @@
       "Natalie Lung",
       "Aisha Malik"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/oai20261211gptlive9b.png",
+    "image_prompt": "Realistic newsroom photo-style scene: a glowing holographic interface in the foreground showing \u201clive\u201d icons (no text), a subtle sunset-tech backdrop, reporters and analysts in soft blur behind a laptop, futuristic earbud and smartphone silhouettes, tense breaking-news mood, cinematic lighting, high detail, natural colors."
   },
   {
     "date": "2026-12-11",
@@ -54,7 +58,7 @@
     "title": "Photoshop Inside Claude & Copilot? Claude Duet Goes Global!",
     "summary": "Anthropic made its Claude Duet agent generally available without a waitlist across more than 150 countries for Pro, Max, Ultra, and Team plans. At the same time, Adobe integrated Photoshop editing tools directly inside Claude and Microsoft Copilot so users can edit visuals without leaving their chat interfaces.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge for anyone who lives inside AI chats and creative apps all day. Anthropic just opened up Claude Duet globally with no waitlist across more than 150 countries for Pro, Max, Ultra, and Team users. And right alongside that, Adobe actually built Photoshop editing tools directly into both Claude and Microsoft Copilot. So check this out: instead of bouncing back and forth between a chatbot, exporting files, and opening heavy desktop software, we can do Photoshop edits right inside the assistant window we are already using. Here's the wild part—when big model makers and legacy software giants team up like this, it shows how fast AI assistants are turning into true work hubs rather than just places to ask questions. I really want to see how deep those Photoshop controls go in everyday workflows, because if they save even half the time of app-switching, creators and teams are going to jump on it fast.",
+    "raw_text": "Honestly, this is huge for anyone who lives inside AI chats and creative apps all day. Anthropic just opened up Claude Duet globally with no waitlist across more than 150 countries for Pro, Max, Ultra, and Team users. And right alongside that, Adobe actually built Photoshop editing tools directly into both Claude and Microsoft Copilot. So check this out: instead of bouncing back and forth between a chatbot, exporting files, and opening heavy desktop software, we can do Photoshop edits right inside the assistant window we are already using. Here's the wild part\u2014when big model makers and legacy software giants team up like this, it shows how fast AI assistants are turning into true work hubs rather than just places to ask questions. I really want to see how deep those Photoshop controls go in everyday workflows, because if they save even half the time of app-switching, creators and teams are going to jump on it fast.",
     "id": "anthadobe20261211c3",
     "category": "AI",
     "companies": [
@@ -63,14 +67,16 @@
       "Microsoft"
     ],
     "people": [],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/anthadobe20261211c3.png",
+    "image_prompt": "Realistic tech news scene: global network of glowing nodes over a world map, split-screen of a chat interface blending with Photoshop-style image editing tools, subtle Claude/Copilot-like avatars, diverse professionals at desks, futuristic newsroom lighting, crisp details, cinematic depth of field, no text."
   },
   {
     "date": "2026-12-10",
     "source_file": "Filtered Daily Tech News Briefing (3).pdf",
     "page": 4,
     "title": "WhatsApp AI Ban Drama: Instinct Launches Own App Before Cutoff!",
-    "summary": " ahead of Meta's December 14, 2026 restriction on third-party personal AI assistants on WhatsApp, startup Instinct launched a standalone Android app, early-access iOS build, and U.S. RCS messaging while rival Twin also faced a 30-day removal notice. Both remain on WhatsApp in Europe, Brazil, and Turkey under regulatory rules, even as the UK CMA investigates Meta's policy and Meta expands its Muse assistant.",
+    "summary": "ahead of Meta's December 14, 2026 restriction on third-party personal AI assistants on WhatsApp, startup Instinct launched a standalone Android app, early-access iOS build, and U.S. RCS messaging while rival Twin also faced a 30-day removal notice. Both remain on WhatsApp in Europe, Brazil, and Turkey under regulatory rules, even as the UK CMA investigates Meta's policy and Meta expands its Muse assistant.",
     "engagement": "High",
     "raw_text": "So check this out, there is serious drama brewing around WhatsApp and AI assistants right before Meta's December 14 ban kicks in for third-party personal agents. Startup Instinct just rushed out a standalone Android app, an early iOS test version, and U.S. RCS support so users do not get cut off, while competitor Twin also got a 30-day removal notice. Here's the wild part: they can stay on WhatsApp in places like Europe, Brazil, and Turkey because regulators stepped in there, and the UK watchdog just opened an investigation into Meta's move while Meta's own Muse assistant keeps growing fast. Honestly, this is huge because it shows how risky it is to build an AI business on top of someone else's chat app when the platform owner wants to favor its own bot. I am watching this closely because if regulators push back hard, messaging apps could look very different for AI tools.",
     "id": "instinct20261210wa4d",
@@ -89,7 +95,9 @@
       "Noah Shinn",
       "Ivan Mehta"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/instinct20261210wa4d.png",
+    "image_prompt": "Cinematic newsroom-style photo: a smartphone with WhatsApp-like chat bubbles blurred in background, overlay glow of a new AI assistant app icon, launch countdown vibe, split-scene with subtle silhouettes of UK regulators and a Meta-style assistant icon. Moody blue lighting, sharp focus, realistic, high detail, no text."
   },
   {
     "date": "2026-12-11",
@@ -98,7 +106,7 @@
     "title": "Gemini in Chrome Now Auto-Runs Saved Skills & Topic Plugins!",
     "summary": "Google updated Gemini in Chrome to automatically apply users' saved AI skills to matching webpages and tasks, introduced topic-based plugins starting with productivity, travel planning and booking, and business, and expanded AI-content detection. The rollout aims to reduce manual prompting by turning browser context directly into agentic actions.",
     "engagement": "High",
-    "raw_text": "Here's the wild part about browsing the web right now: Google just upgraded Gemini in Chrome so it can automatically trigger your saved AI skills on relevant pages and tasks without you having to spell everything out from scratch. They are also rolling out topic plugins—starting with productivity, travel planning and booking, and business—plus stronger AI-content detection. So check this out: instead of copying links, pasting context, and prompting every single time you compare flights or research a topic, your browser assistant spots what you are doing and brings the right tool to the table. Honestly, this is huge because Chrome already sits right where we do half our work and shopping, so making those skills automatic feels like a big step toward real everyday help. I am curious whether automatic triggers feel super smooth or a little pushy at first, so I definitely want to test how well it reads context.",
+    "raw_text": "Here's the wild part about browsing the web right now: Google just upgraded Gemini in Chrome so it can automatically trigger your saved AI skills on relevant pages and tasks without you having to spell everything out from scratch. They are also rolling out topic plugins\u2014starting with productivity, travel planning and booking, and business\u2014plus stronger AI-content detection. So check this out: instead of copying links, pasting context, and prompting every single time you compare flights or research a topic, your browser assistant spots what you are doing and brings the right tool to the table. Honestly, this is huge because Chrome already sits right where we do half our work and shopping, so making those skills automatic feels like a big step toward real everyday help. I am curious whether automatic triggers feel super smooth or a little pushy at first, so I definitely want to test how well it reads context.",
     "id": "gemchrome20261211e5",
     "category": "AI",
     "companies": [
@@ -109,7 +117,9 @@
     "people": [
       "Alexis Dufresne"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/gemchrome20261211e5.png",
+    "image_prompt": "Photorealistic newsroom tech scene: a laptop with Chrome-like browser glow, Gemini-style AI hologram overlaying webpage tiles, subtle animated task icons matching content. Split-screen UI hints of \u201cskills\u201d and \u201ctopic plugins\u201d as colorful nodes. Bright modern lighting, clean corporate mood, high detail, no text."
   },
   {
     "date": "2026-12-10",
@@ -118,7 +128,7 @@
     "title": "Amazon Teases 2027 Mobile AI Gadgets & Drops India AI Tools!",
     "summary": "At Smbhav 2026 in India, Amazon unveiled Seller Assistant Workflows, Alexa for Shopping for Indian consumers, and an Indian Railways freight integration. Separately, Amazon Devices & Services SVP Panos Panay told Bloomberg the company plans multiple new devices ahead, including a push into mobile AI gadgets in 2027.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge if you care about smart gadgets and where AI hardware is heading next year. Panos Panay, who leads Amazon's devices and services, told Bloomberg that Amazon has a whole wave of new devices coming and specifically pointed to a push into mobile AI gadgets in 2027. Right alongside that hardware tease, Amazon showed off big AI commerce moves at Smbhav 2026 in India, including Seller Assistant Workflows, Alexa for Shopping for Indian shoppers, and a rail freight integration. So check this out: we are seeing Amazon push practical AI shopping and logistics tools in a massive market while signaling a fresh mobile hardware run to take on rivals like Apple and Google. Here's the wild part—mobile AI devices have been super hit-or-miss for other companies trying to crack them, so I cannot wait to see what form factor Amazon actually ends up building.",
+    "raw_text": "Honestly, this is huge if you care about smart gadgets and where AI hardware is heading next year. Panos Panay, who leads Amazon's devices and services, told Bloomberg that Amazon has a whole wave of new devices coming and specifically pointed to a push into mobile AI gadgets in 2027. Right alongside that hardware tease, Amazon showed off big AI commerce moves at Smbhav 2026 in India, including Seller Assistant Workflows, Alexa for Shopping for Indian shoppers, and a rail freight integration. So check this out: we are seeing Amazon push practical AI shopping and logistics tools in a massive market while signaling a fresh mobile hardware run to take on rivals like Apple and Google. Here's the wild part\u2014mobile AI devices have been super hit-or-miss for other companies trying to crack them, so I cannot wait to see what form factor Amazon actually ends up building.",
     "id": "amzn20261210mob6f",
     "category": "Hardware",
     "companies": [
@@ -132,7 +142,9 @@
       "Panos Panay",
       "Mark Gurman"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/amzn20261210mob6f.png",
+    "image_prompt": "Realistic high-tech news photo: Amazon event stage in India, glowing holographic UI over a marketplace, Indian Railways freight container silhouette, subtle Alexa-like smart device on podium, futuristic smartphone AI concept. Bright, cinematic lighting, shallow depth of field, high detail, no text."
   },
   {
     "date": "2026-12-10",
@@ -158,7 +170,9 @@
       "Joel Khalili",
       "John Koetsier"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/bflmimic20261210g7.png",
+    "image_prompt": "Realistic high-tech news photo: Black Forest-themed robotics lab in Zurich, sleek humanoid robot with dexterous hands beside engineers; subtle FLUX-like light trails, subtle \u201cvideo-action model\u201d vibe; cinematic lighting, sharp detail, shallow depth of field, modern factory background, no text."
   },
   {
     "date": "2026-12-11",
@@ -167,7 +181,7 @@
     "title": "Xiaomi Launches AI Glasses Pro for 2,799 Yuan!",
     "summary": "Xiaomi launched its AI Glasses Pro in China at a retail price of 2,799 yuan, expanding its smart eyewear lineup. Listed on Xiaomi's official China store and covered on December 11, 2026, the glasses target lightweight, always-available wearable access to multimodal AI.",
     "engagement": "High",
-    "raw_text": "Here's the wild part about smart glasses right now: Xiaomi just launched its AI Glasses Pro in China for 2,799 yuan, jumping right into the race for everyday wearable AI. So check this out—instead of pulling your phone out of your pocket every time you want quick visual or voice help, smart glasses sit right on your face ready to go. Honestly, this is huge because wearable AI has felt like the next big battleground after phones and earbuds, especially as companies try to keep frames light and normal-looking while packing in smart features. Since this release is launching in China at 2,799 yuan, we still have to see how comfort, battery life, and real-world usefulness hold up day to day. I love watching how fast smart eyewear is evolving, and I really hope we get hands-on impressions soon to see if it feels genuinely practical.",
+    "raw_text": "Here's the wild part about smart glasses right now: Xiaomi just launched its AI Glasses Pro in China for 2,799 yuan, jumping right into the race for everyday wearable AI. So check this out\u2014instead of pulling your phone out of your pocket every time you want quick visual or voice help, smart glasses sit right on your face ready to go. Honestly, this is huge because wearable AI has felt like the next big battleground after phones and earbuds, especially as companies try to keep frames light and normal-looking while packing in smart features. Since this release is launching in China at 2,799 yuan, we still have to see how comfort, battery life, and real-world usefulness hold up day to day. I love watching how fast smart eyewear is evolving, and I really hope we get hands-on impressions soon to see if it feels genuinely practical.",
     "id": "xiaomi20261211gl8h",
     "category": "Hardware",
     "companies": [
@@ -176,7 +190,9 @@
       "Google"
     ],
     "people": [],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/xiaomi20261211gl8h.png",
+    "image_prompt": "Realistic studio news photo: Xiaomi AI Glasses Pro on a sleek minimalist stand, modern metallic frames with subtle LED accents, soft diffused lighting, shallow depth of field, tech-themed blurred background (smart devices, cameras) in cool tones, crisp reflections, high detail, professional editorial style, no text, no logos."
   },
   {
     "date": "2026-12-10",
@@ -185,7 +201,7 @@
     "title": "Google Ships Gemini Transcribe & Live 1; Open Weights Drop!",
     "summary": "Developer updates dated December 10, 2026 added Gemini Transcribe 1 and two Gemini Live 1 variants to Google's Gemini API release notes. In the same release window, Tether published two open-weight variants of QVAC TranscribePsy and Zyphra released the open-weight 8-billion-parameter ZAYA1.5-8B-Diffusion model.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you build with speech or experimental AI models: Google added Gemini Transcribe 1 and two Gemini Live 1 variants to its Gemini API release notes. At the same time, Tether dropped two open-weight variants of QVAC TranscribePsy, and Zyphra put out ZAYA1.5-8B-Diffusion, an 8-billion-parameter diffusion model with open weights. Here's the wild part—we are seeing fast specialization across low-latency transcription, live voice pipelines, and non-autoregressive diffusion text models all in one stretch. Now, release notes do not always mean instant wide availability everywhere, and independent head-to-head benchmarks on these new checkpoints are still catching up. Still, for developers experimenting with faster audio or alternative model architectures, having both proprietary APIs and fresh open-weight options to test is pretty cool. I am keeping an eye on developer benchmarks to see which of these actually wins on speed and accuracy.",
+    "raw_text": "So check this out if you build with speech or experimental AI models: Google added Gemini Transcribe 1 and two Gemini Live 1 variants to its Gemini API release notes. At the same time, Tether dropped two open-weight variants of QVAC TranscribePsy, and Zyphra put out ZAYA1.5-8B-Diffusion, an 8-billion-parameter diffusion model with open weights. Here's the wild part\u2014we are seeing fast specialization across low-latency transcription, live voice pipelines, and non-autoregressive diffusion text models all in one stretch. Now, release notes do not always mean instant wide availability everywhere, and independent head-to-head benchmarks on these new checkpoints are still catching up. Still, for developers experimenting with faster audio or alternative model architectures, having both proprietary APIs and fresh open-weight options to test is pretty cool. I am keeping an eye on developer benchmarks to see which of these actually wins on speed and accuracy.",
     "id": "gemvoice20261210i9",
     "category": "AI",
     "companies": [
@@ -195,7 +211,9 @@
       "BenchLM"
     ],
     "people": [],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/gemvoice20261210i9.png",
+    "image_prompt": "Futuristic newsroom scene with sleek server racks and glowing AI waveform holograms, a subtle Gemini-like color gradient, contrast of \u201ctranscribe\u201d audio icons and \u201clive\u201d streaming light trails, plus stacked open-weight model blocks in the background; dramatic lighting, realistic, high-detail, news-photo style, no text."
   },
   {
     "date": "2026-12-10",
@@ -204,7 +222,7 @@
     "title": "Two-Way AI + Doctor Teamwork Beats Either Alone on Brain Scans!",
     "summary": "A peer-reviewed Nature Communications study led by University College London found that two-way collaboration between radiologists and an AI model outperformed either alone across 564 non-contrast brain tumor MRI scans. Feeding clinician predictions and confidence back into the AI lifted model accuracy from 82.4% to 84.2% while cutting radiologist reading time from 45.6 to 30.6 seconds.",
     "engagement": "Medium",
-    "raw_text": "Honestly, this is huge for how we think about AI in healthcare because it is not just human versus machine. A peer-reviewed study in Nature Communications led by researchers at University College London tested two-way teamwork between doctors and AI on 564 brain tumor MRI scans without contrast dye. So check this out: when radiologists used AI overlays, accuracy climbed and average reading time dropped from 45.6 seconds down to 30.6 seconds. Here's the wild part—when doctors fed their own predictions and confidence levels back into the AI, the model's accuracy rose from 82.4% to 84.2%, and both sides got better at calibrating confidence instead of being overconfident when wrong. I really like this takeaway because it shows real value in collaborative loops where doctors and AI check each other's blind spots. Medical tools always need careful clinical validation, so seeing focus on uncertainty and teamwork is genuinely encouraging.",
+    "raw_text": "Honestly, this is huge for how we think about AI in healthcare because it is not just human versus machine. A peer-reviewed study in Nature Communications led by researchers at University College London tested two-way teamwork between doctors and AI on 564 brain tumor MRI scans without contrast dye. So check this out: when radiologists used AI overlays, accuracy climbed and average reading time dropped from 45.6 seconds down to 30.6 seconds. Here's the wild part\u2014when doctors fed their own predictions and confidence levels back into the AI, the model's accuracy rose from 82.4% to 84.2%, and both sides got better at calibrating confidence instead of being overconfident when wrong. I really like this takeaway because it shows real value in collaborative loops where doctors and AI check each other's blind spots. Medical tools always need careful clinical validation, so seeing focus on uncertainty and teamwork is genuinely encouraging.",
     "id": "uclmri20261210j10",
     "category": "Science",
     "companies": [
@@ -217,7 +235,9 @@
     "people": [
       "Dr. James Ruffle"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/uclmri20261210j10.png",
+    "image_prompt": "Photo-real newsroom-style scene: radiologist at workstation with dual monitors showing brain MRI slices and AI confidence heatmap, surgeon-like hands pointing; subtle two-way loop hologram linking clinician and AI. Bright clinical lighting, modern UCL-like lab mood, shallow depth of field, ultra high detail."
   },
   {
     "date": "2026-12-10",
@@ -226,7 +246,7 @@
     "title": "Rhodium Group: US AI Models Pull Ahead as China's Cost Edge Fades",
     "summary": "A December 10, 2026 Rhodium Group report argues that Chinese AI models' historical advantages in open weights, low pricing, and 'good enough' performance are eroding, with no Chinese model in the top 10 of Artificial Analysis's leaderboard. The analysis points to U.S. compute-access limits, tighter anti-distillation measures, and lower AI capex intensity in China.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you follow the global AI race: Rhodium Group just put out a report arguing that the old playbook for Chinese AI models—open weights, super cheap pricing, and good-enough performance—is losing steam. According to the report, no Chinese model made the top 10 on Artificial Analysis's global capability list as of December 10, with MiniMax-M4 debuting at 11th globally and GPT-6 noted for strong intelligence-to-cost efficiency after price cuts. Here's the wild part—Rhodium points to tight compute access, stronger anti-distillation rules, and much smaller AI capital spending in China compared with the U.S. That said, overall leaderboard scores do not tell the whole story for every specialized task, and markets shift fast. Still, watching how compute limits and pricing power reshape competition between U.S. and Chinese labs is a major storyline to track.",
+    "raw_text": "So check this out if you follow the global AI race: Rhodium Group just put out a report arguing that the old playbook for Chinese AI models\u2014open weights, super cheap pricing, and good-enough performance\u2014is losing steam. According to the report, no Chinese model made the top 10 on Artificial Analysis's global capability list as of December 10, with MiniMax-M4 debuting at 11th globally and GPT-6 noted for strong intelligence-to-cost efficiency after price cuts. Here's the wild part\u2014Rhodium points to tight compute access, stronger anti-distillation rules, and much smaller AI capital spending in China compared with the U.S. That said, overall leaderboard scores do not tell the whole story for every specialized task, and markets shift fast. Still, watching how compute limits and pricing power reshape competition between U.S. and Chinese labs is a major storyline to track.",
     "id": "rhodium20261210k11",
     "category": "AI",
     "companies": [
@@ -246,7 +266,9 @@
       "Alex Lu",
       "Unis Ahmad Dar"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/rhodium20261210k11.png",
+    "image_prompt": "Realistic editorial photo: split-screen tech scene. Left: dim China skyline fading into circuitry, low-cost servers humming, blurred \u201cgood enough\u201d holograms dissipating. Right: bright U.S. data center with racks, flowing AI signal beams, crisp holographic models advancing. Moody, high-contrast, newsworthy, ultra-detailed, no text."
   },
   {
     "date": "2026-12-11",
@@ -269,6 +291,8 @@
     "people": [
       "Michael Acton"
     ],
-    "created_at": "2026-12-11T15:51:00+05:30"
+    "created_at": "2026-12-11T15:51:00+05:30",
+    "image_url": "images/11_12_26/nvdachip20261211l12.png",
+    "image_prompt": "Cinematic newsroom photo style: a sleek data-center aisle with rows of glowing Nvidia-style GPUs, subtle SEC/ledger silhouettes in the shadows, and a blurred Asian stock chart crashing on a monitor; tense blue-gray mood, sharp focus, realistic lighting, high detail, no text."
   }
 ]
