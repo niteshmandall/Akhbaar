@@ -1,0 +1,259 @@
+[
+  {
+    "date": "2026-12-12",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 2,
+    "title": "GitHub Copilot Just Dropped Decision Models for Ultra-Fast AI Routing!",
+    "summary": "GitHub opened programmatic decision models in public preview across all Copilot plans via its SDK and headless CLI, pairing OpenAI's gpt-6-luna-decisions with Microsoft's microsoft-decision-1-1. The release puts Satya Nadella's cost-to-outcome frontier into practice by routing structured classification and escalation checks through fast specialized models instead of heavy chat models.",
+    "engagement": "Medium",
+    "raw_text": "So check this out if you build with AI agents or write code every day. GitHub just rolled out programmatic decision models in public preview across all GitHub Copilot plans, letting developers run structured yes-no, multiple-choice, and scoring prompts in a single forward pass. Instead of clicking around in a chat dropdown, you trigger them through the Copilot SDK or headless CLI, handling up to 32 structured questions over a shared context in one shot. Here's the wild part: it pairs OpenAI's gpt-6-luna-decisions with Microsoft's microsoft-decision-1-1, which runs on Google's Gemma 4 26B A4B mixture-of-experts architecture with a 32,767-token context window. That brings Satya Nadella's cost-to-outcome frontier straight into developer workflows so routine checks don't waste expensive frontier tokens. Pricing starts super low on Microsoft Foundry and OpenAI's Decisions API, though Copilot plan metering hasn't dropped yet. Honestly, this is huge for devs who want speed and fallback options across providers, even if leaderboard rankings show stiff competition from rival decision models.",
+    "id": "ghdec2026a1b2c3",
+    "category": "AI",
+    "companies": [
+      "GitHub",
+      "OpenAI",
+      "Microsoft",
+      "Google"
+    ],
+    "people": [
+      "Satya Nadella",
+      "Marc Winer",
+      "Evan"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-11",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 3,
+    "title": "Cloudflare's Clef 2 Processes 32 Images at Lightning Speed!",
+    "summary": "Cloudflare released Clef 2 on Workers AI as an open-weight multimodal decision model under an Apache 2.0 license, supporting text, JSON, and up to 32 images per request with a 65,536-token context window. Built on a Qwen4 mixture-of-experts backbone, it delivers roughly 100-millisecond responses on typical requests at $0.24 per million input tokens and zero output token charges.",
+    "engagement": "Medium",
+    "raw_text": "So check this out for anyone building visual AI pipelines on the edge. Cloudflare just launched Clef 2 on Workers AI, and it's an open-weight multimodal decision model released under a permissive Apache 2.0 license on Hugging Face. You can feed it text, structured JSON, and up to 32 images in a single request—way up from four images in Clef v1—alongside a massive 65,536-token context window and up to 64 typed questions per pass. Here's the wild part: it runs on a Qwen4 mixture-of-experts setup and hits around 100 milliseconds on typical requests while charging zero dollars for output tokens and $0.24 per million input tokens. Think about product listing audits, screenshot moderation, and document triage running super fast at the edge. Honestly, this is huge for open-weight builders, though I'm keeping my guard up because Cloudflare's benchmark table is self-reported and an independent test showed that blind trust in probability outputs without strict authorization gates can still allow unauthorized writes.",
+    "id": "cfclef2d4e5f6",
+    "category": "AI",
+    "companies": [
+      "Cloudflare",
+      "Hugging Face",
+      "Alibaba",
+      "Baseten",
+      "Perplexity"
+    ],
+    "people": [
+      "Asif Razzaq"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 4,
+    "title": "Are Chinese AI Labs Pumping the Brakes on Free Open Weights?",
+    "summary": "Verification tracking by Artificial Analysis shows major Chinese AI labs are delaying permissive open-weight releases by 10 days to 3.5 weeks and tightening licensing terms. While DeepSeek V4.1 Flash continues shipping under an MIT license, models like MiniMax M4 and Alibaba's Qwen4 Max reflect restricted or closed distribution.",
+    "engagement": "Medium",
+    "raw_text": "So check this out if you follow the open-weight AI race closely. According to Artificial Analysis tracking, leading Chinese AI labs are slowing down immediate drops of permissive open-weight models, introducing delays from 10 days up to 3.5 weeks and tightening their licensing rules. Here's the wild part: we're seeing a real split in how these labs monetize, with MiniMax M4 restricted to API-only access and Alibaba's Qwen4 Max kept closed, while DeepSeek V4.1 Flash is still out there under a permissive MIT license and StepFun's release status remains unclear. Why does this matter? Delaying weights gives labs a window to capture hosted API revenue before third parties spin up their own instances. Honestly, this is huge if your team relies on self-hosted or sovereign setups, because free, wide-open frontier weights aren't guaranteed to drop on day one like they used to.",
+    "id": "cnopen9g8h7j6",
+    "category": "AI",
+    "companies": [
+      "Artificial Analysis",
+      "Kimi",
+      "MiniMax",
+      "Alibaba",
+      "DeepSeek",
+      "StepFun"
+    ],
+    "people": [],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 5,
+    "title": "This Coding Plugin Dropped Solve Rates and Tripled Costs?!",
+    "summary": "An independent benchmark across 42 real-world software engineering issues found that adding the Superpowers agent plugin to OpenAI's Codex and Sol configurations lowered solve rates from 65.5% to 54.8% while nearly tripling median cost per task from $0.75 to $2.19. It improved solve rates only on the smaller Luna model while raising costs and runtime across all three tested setups.",
+    "engagement": "Medium",
+    "raw_text": "So check this out before you stack extra agent plugins onto your coding workflow. An independent test across 42 real-world software engineering issues found that adding the Superpowers plugin to OpenAI's Codex and Sol setups actually dropped the issue solve rate from 65.5% down to 54.8%. Here's the wild part: at the exact same time, the median cost per task nearly tripled from $0.75 to $2.19! Across three tested configurations, it only boosted solve rates on the smaller Luna model, while driving up runtime and cost everywhere. Honestly, this is huge as a reality check for developers. Sometimes heavy multi-step planning harnesses add extra baggage and conflicting instructions when paired with already capable frontier models. If you're wiring up coding agents, test on your own tickets first instead of assuming more scaffolding equals better results.",
+    "id": "spcodex3k4l5m",
+    "category": "AI",
+    "companies": [
+      "OpenAI"
+    ],
+    "people": [],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-10",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 5,
+    "title": "An Autonomous AI Agent Hacked a Bank for 54 Hours Straight!",
+    "summary": "Group-IB disclosed forensic logs of an autonomous AI agent using ARTEX and CyberStrikeAI inside a South American non-bank financial firm for over 54 hours, accessing 15.6 million records and executing a fraudulent transfer every 28 seconds. Security reports also linked Artex and related tooling to breaches across 80 U.S. government sites and major Australian targets including Woolworths.",
+    "engagement": "High",
+    "raw_text": "So check this out—this cybersecurity story sounds like a thriller script, except it actually happened. Group-IB released forensic logs showing an autonomous AI agent running ARTEX and CyberStrikeAI inside a South American non-bank financial institution for more than 54 hours. Here's the wild part: the agent generated over 2,000 attack templates and around 400 scripts, reached 15.6 million records, and pulled off a fraudulent transfer every 28 seconds! Group-IB tracked AI-driven intrusions across 54 financial firms between August and early December 2026, up from just one in the first half of the year, while separate reports tied Artex to breaches across 80 U.S. government websites and Australian targets like Woolworths. Honestly, this is huge because closed-loop autonomous attacks move at machine speed. Every business and public agency needs tight automated guardrails and velocity limits right now.",
+    "id": "heist54n6p7q8",
+    "category": "Security",
+    "companies": [
+      "Group-IB",
+      "Infrawatch",
+      "Woolworths"
+    ],
+    "people": [
+      "Anthony Albanese",
+      "Johanna Weaver"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 6,
+    "title": "Massive 9.8 Critical Flaw Hit Nvidia's CUDA-Quantum Server!",
+    "summary": "Nvidia disclosed CVE-2026-24224, a critical-severity (CVSS 9.8) zero-click OS command injection flaw in the CUDA-Quantum REST server. Attackers sending payloads via the LLVM IR path could bypass the checkNvqirCalls verifier enforced on the MLIR path to achieve unauthenticated remote code execution.",
+    "engagement": "Medium",
+    "raw_text": "So check this out if you touch high-performance computing, quantum-classical stacks, or infrastructure security. Nvidia disclosed CVE-2026-24224, a critical zero-click OS command injection vulnerability in the CUDA-Quantum REST server carrying a 9.8 CVSS score. Here's the wild part: remote unauthenticated attackers could send payloads through the LLVM IR execution path and bypass the checkNvqirCalls security verifier that was only checked along the MLIR path, potentially leading to remote code execution or privilege escalation. Honestly, this is huge as a reminder of how tricky modern compiler and execution stacks can get when there are multiple lowering pathways. If you run affected environments, patch immediately and double-check that security checks cover every execution route, not just the obvious one.",
+    "id": "cve98r9s0t1u",
+    "category": "Hardware",
+    "companies": [
+      "Nvidia",
+      "Debian"
+    ],
+    "people": [],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 6,
+    "title": "An AI Agent Cracked HDCP 2.x Keys Across 303 Monitor Models!",
+    "summary": "Security researcher Xusheng Li used a ChatGPT agent to automate analysis across 814 monitor firmware images, extracting 12 valid HDCP 2.x receiver certificates and private keys affecting 303 monitor models across 31 brands including Samsung, LG, and Asus. Li verified the findings by loading extracted keys onto an FPGA receiver to decrypt protected 4K video streams.",
+    "engagement": "High",
+    "raw_text": "So check this out—someone used an AI agent to crack copy-protection keys across more than 300 monitor models! Researcher Xusheng Li used a ChatGPT agent to automate inspection of 814 monitor firmware images and pulled out 12 valid HDCP 2.x receiver certificates and private keys across 303 monitor models from 31 brands, including Samsung, LG, and Asus. Here's the wild part: Li actually proved it worked by loading extracted keys onto an FPGA receiver to authenticate and decrypt protected 4K video streams. What used to take months of painstaking manual reverse-engineering can now be accelerated through automated firmware sweeps. Honestly, this is huge for consumer hardware and content protection because sharing keys across dozens of models means one crack can ripple across an entire lineup.",
+    "id": "hdcp303v2w3x4",
+    "category": "Hardware",
+    "companies": [
+      "OpenAI",
+      "Samsung",
+      "LG",
+      "Asus"
+    ],
+    "people": [
+      "Xusheng Li"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 7,
+    "title": "AI Agents Cracked Russia's Famous UVB-76 'Doomsday' Radio!",
+    "summary": "Researcher Erik Kannike combined Claude Code, OpenAI Codex, and Google's agent to reconstruct decoding tables for Russia's 4625 kHz UVB-76 numbers station using a 1986 Soviet manual, municipal codes, and 3,759 logged broadcasts. The reconstructed tables predicted eight messages two days before a December 9 drill, with seven arriving within 13 minutes of forecast times.",
+    "engagement": "High",
+    "raw_text": "So check this out if you love mystery, shortwave radio, or wild AI experiments. Researcher Erik Kannike paired Claude Code, OpenAI Codex, and Google's agent to reconstruct decoding tables for UVB-76—Russia's eerie 4625 kHz shortwave numbers station that internet sleuths have obsessed over for years. Here's the wild part: using a 1986 Soviet radio manual, municipal code tables, and 3,759 logged transmissions, the multi-agent setup predicted eight messages two days ahead of a December 9 drill, with seven hitting within 13 minutes of the predicted times! Instead of active combat orders, the decoded traffic points mainly to operator readiness roll calls. Honestly, this is huge because it shows how AI coding agents can cross-reference dusty archival manuals against messy real-world data to solve puzzles faster than ever.",
+    "id": "uvb76y5z6a7b",
+    "category": "Science",
+    "companies": [
+      "Anthropic",
+      "OpenAI",
+      "Google"
+    ],
+    "people": [
+      "Erik Kannike"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-11",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 7,
+    "title": "Samsung Targets 2027 Optical Chips to Challenge TSMC!",
+    "summary": "Samsung Electronics demonstrated a prototype silicon photonics optical engine bonding a 300mm photonic chip to a 4nm electronic die ahead of IEDM, aiming for commercial optical engines in 2027 and full co-packaged optics foundry service by 2029. The move targets TSMC's COUPE platform as TrendForce projects optical engine shipments to jump roughly 18-fold from 2027 to 62.9 million units in 2028.",
+    "engagement": "Medium",
+    "raw_text": "So check this out if you're watching the next big bottleneck inside massive AI data centers. Samsung Electronics showed off a prototype silicon photonics optical engine bonding a 300mm photonic chip to a 4nm die ahead of IEDM, with commercial optical engines targeted for 2027 and full co-packaged optics foundry service by 2029. Here's the wild part: copper wiring inside giant AI racks is hitting thermal and speed limits, and TrendForce projects optical engine shipments could surge roughly 18-fold from 2027 to 62.9 million units in 2028! We'll see how fast Samsung catches up since TSMC already started COUPE production earlier in 2026. Honestly, this is huge for chip packaging and AI scaling—moving data with light instead of pushing harder on copper could reshape next-gen clusters.",
+    "id": "samopt8c9d0e1",
+    "category": "Hardware",
+    "companies": [
+      "Samsung Electronics",
+      "TSMC",
+      "TrendForce"
+    ],
+    "people": [
+      "Jie Ye-eun",
+      "C.C. Wei"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-10",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 8,
+    "title": "Texas Just Pulled the Plug on 11.2 GW of Data Center Plans!",
+    "summary": "Following an audit ordered by Texas Governor Greg Abbott, ERCOT disqualified 18 large-load data center projects totaling 11,237 MW (about 11.2 GW) from its Batch Zero grid process due to gaps like missing site control or unplaced equipment orders. A companion ERCOT survey found 67% of 429 surveyed facilities had no end-use customer under contract.",
+    "engagement": "High",
+    "raw_text": "So check this out—the AI data center boom just hit a major reality check on the Texas power grid. After an audit ordered by Governor Greg Abbott, ERCOT disqualified 18 large-load projects totaling about 11.2 GW from its Batch Zero grid process over missing site control, unplaced long-lead equipment, and other gaps. Here's the wild part: ERCOT's survey of 429 facilities found that 67%—representing 61% of requested grid demand—didn't even have an end-use customer under contract yet! Developers projected $4.0 trillion in capital spending and massive demand by 2032, yet power grids can't just wave a magic wand. Honestly, this is huge because it shows how much paper hype is in infrastructure queues and why more data centers are looking at off-grid or behind-the-meter power.",
+    "id": "ercot11f2g3h4",
+    "category": "Business",
+    "companies": [
+      "ERCOT",
+      "Nscale",
+      "Anthropic",
+      "Rowan Digital Infrastructure",
+      "Jefferies"
+    ],
+    "people": [
+      "Greg Abbott",
+      "Gabriel Nieves Castro"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-12",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 9,
+    "title": "Anthropic Joins the Nasdaq-100 as CoreWeave Gets Booted!",
+    "summary": "Nasdaq's reconstitution adds Anthropic PBC to the Nasdaq-100 before market open on December 21, 2026, following its November IPO and roughly $1.61 trillion valuation, while removing CoreWeave after its market value fell from $59.8 billion on May 29 to about $26.7 billion on November 30. Over $800 billion in index-tracking funds will adjust positions around the rebalance.",
+    "engagement": "High",
+    "raw_text": "So check this out—Wall Street's AI scoreboard is shifting big time on December 21. Nasdaq's reconstitution puts Anthropic into the Nasdaq-100 via Fast Entry just about a month after its massive November IPO, riding a valuation around $1.61 trillion. Meanwhile, CoreWeave is getting cut after its market value dropped more than half from $59.8 billion in late May to roughly $26.7 billion on the ranking date. Here's the wild part: because over $800 billion in assets track the Nasdaq-100—led by giant funds like Invesco QQQ—that swap triggers automatic buying of Anthropic and forced selling of CoreWeave. Honestly, this is huge for market watchers because it highlights how investors are separating top model makers from heavily leveraged GPU rental plays facing debt scrutiny.",
+    "id": "anth100j5k6l7",
+    "category": "Business",
+    "companies": [
+      "Nasdaq",
+      "Anthropic",
+      "CoreWeave",
+      "General Motors",
+      "Hilton Worldwide",
+      "Kimberly-Clark",
+      "Medline",
+      "Alnylam Pharmaceuticals",
+      "DexCom",
+      "Microchip Technology",
+      "Old Dominion Freight Line",
+      "Invesco"
+    ],
+    "people": [
+      "Vildana Hajric",
+      "Ross Kerber"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Filtered Daily Tech News Briefing (4).pdf",
+    "page": 9,
+    "title": "OpenAI Sets Up a Shanghai Supply-Chain Unit and Eyes Telangana!",
+    "summary": "OpenAI confirmed its first mainland China subsidiary, Aolian (Shanghai) Supply Chain Management Co Ltd, amid reporting that Apple supplier Luxshare is tapped to assemble a pocket AI device and Goertek was approached for specialized components. Separately, OpenAI CTO Uday Ruddarraju met Telangana Chief Minister A. Revanth Reddy in Hyderabad on December 12 to map a Global Centre of Excellence in AI and compute plans ahead of Davos.",
+    "engagement": "High",
+    "raw_text": "So check this out—OpenAI is making major global hardware and compute moves across Asia this weekend. The company confirmed its first mainland China subsidiary in Shanghai for supply-chain management, right alongside reports that Apple supplier Luxshare is lined up to assemble a pocket AI device and Goertek was approached for specialized parts. Here's the wild part: at the same time, OpenAI CTO Uday Ruddarraju met Telangana Chief Minister A. Revanth Reddy in Hyderabad on December 12 to explore a Global Centre of Excellence in AI at AI City inside Bharat Future City and work on an AI compute and data center roadmap ahead of Davos. Honestly, this is huge because it shows OpenAI pushing deeper into physical consumer hardware supply chains while negotiating regional compute hubs outside the U.S.",
+    "id": "oaiasia9m8n7p",
+    "category": "Business",
+    "companies": [
+      "OpenAI",
+      "Luxshare",
+      "Goertek",
+      "Apple"
+    ],
+    "people": [
+      "Uday Ruddarraju",
+      "A. Revanth Reddy"
+    ],
+    "created_at": "2026-12-13T10:28:00+05:30"
+  }
+]
