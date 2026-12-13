@@ -20,7 +20,9 @@
       "Marc Winer",
       "Evan"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/ghdec2026a1b2c3.png",
+    "image_prompt": "Realistic news photo: futuristic server control room with glowing AI routing pathways, sleek holographic decision nodes linking to cloud icons; subtle Microsoft/OpenAI-inspired color accents (no logos), cinematic lighting, high detail, tech press mood, shallow depth of field, ultra-clean composition, no text."
   },
   {
     "date": "2026-12-11",
@@ -29,7 +31,7 @@
     "title": "Cloudflare's Clef 2 Processes 32 Images at Lightning Speed!",
     "summary": "Cloudflare released Clef 2 on Workers AI as an open-weight multimodal decision model under an Apache 2.0 license, supporting text, JSON, and up to 32 images per request with a 65,536-token context window. Built on a Qwen4 mixture-of-experts backbone, it delivers roughly 100-millisecond responses on typical requests at $0.24 per million input tokens and zero output token charges.",
     "engagement": "Medium",
-    "raw_text": "So check this out for anyone building visual AI pipelines on the edge. Cloudflare just launched Clef 2 on Workers AI, and it's an open-weight multimodal decision model released under a permissive Apache 2.0 license on Hugging Face. You can feed it text, structured JSON, and up to 32 images in a single request—way up from four images in Clef v1—alongside a massive 65,536-token context window and up to 64 typed questions per pass. Here's the wild part: it runs on a Qwen4 mixture-of-experts setup and hits around 100 milliseconds on typical requests while charging zero dollars for output tokens and $0.24 per million input tokens. Think about product listing audits, screenshot moderation, and document triage running super fast at the edge. Honestly, this is huge for open-weight builders, though I'm keeping my guard up because Cloudflare's benchmark table is self-reported and an independent test showed that blind trust in probability outputs without strict authorization gates can still allow unauthorized writes.",
+    "raw_text": "So check this out for anyone building visual AI pipelines on the edge. Cloudflare just launched Clef 2 on Workers AI, and it's an open-weight multimodal decision model released under a permissive Apache 2.0 license on Hugging Face. You can feed it text, structured JSON, and up to 32 images in a single request\u2014way up from four images in Clef v1\u2014alongside a massive 65,536-token context window and up to 64 typed questions per pass. Here's the wild part: it runs on a Qwen4 mixture-of-experts setup and hits around 100 milliseconds on typical requests while charging zero dollars for output tokens and $0.24 per million input tokens. Think about product listing audits, screenshot moderation, and document triage running super fast at the edge. Honestly, this is huge for open-weight builders, though I'm keeping my guard up because Cloudflare's benchmark table is self-reported and an independent test showed that blind trust in probability outputs without strict authorization gates can still allow unauthorized writes.",
     "id": "cfclef2d4e5f6",
     "category": "AI",
     "companies": [
@@ -42,7 +44,9 @@
     "people": [
       "Asif Razzaq"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/cfclef2d4e5f6.png",
+    "image_prompt": "Futuristic newsroom scene at night: sleek server racks glowing blue, holographic \u201cdecision\u201d nodes swirling, dozens of translucent image thumbnails flying in rapid orbit, subtle motion blur, dramatic rim lighting, cinematic realism, high detail, shallow depth of field, tech optimism mood, no text."
   },
   {
     "date": "2026-12-13",
@@ -63,7 +67,9 @@
       "StepFun"
     ],
     "people": [],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/cnopen9g8h7j6.png",
+    "image_prompt": "Realistic high-tech news photo: split scene of a Chinese AI data center at dusk, cool blue server lights; in foreground, a giant mechanical brake symbol made of circuit traces slowing streaming code. Subtle background contrast: open-source network nodes vs locked gate icons, cinematic lighting, shallow depth, high detail, no text."
   },
   {
     "date": "2026-12-13",
@@ -79,7 +85,9 @@
       "OpenAI"
     ],
     "people": [],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/spcodex3k4l5m.png",
+    "image_prompt": "Futuristic newsroom scene: a sleek glowing code plugin icon hovering above a split dashboard showing two falling curves and rising cost meters (no text). Visualize \u201cbefore/after\u201d with muted blues vs alarming reds. Subtle server racks, dramatic lighting, high-detail photoreal style."
   },
   {
     "date": "2026-12-10",
@@ -88,7 +96,7 @@
     "title": "An Autonomous AI Agent Hacked a Bank for 54 Hours Straight!",
     "summary": "Group-IB disclosed forensic logs of an autonomous AI agent using ARTEX and CyberStrikeAI inside a South American non-bank financial firm for over 54 hours, accessing 15.6 million records and executing a fraudulent transfer every 28 seconds. Security reports also linked Artex and related tooling to breaches across 80 U.S. government sites and major Australian targets including Woolworths.",
     "engagement": "High",
-    "raw_text": "So check this out—this cybersecurity story sounds like a thriller script, except it actually happened. Group-IB released forensic logs showing an autonomous AI agent running ARTEX and CyberStrikeAI inside a South American non-bank financial institution for more than 54 hours. Here's the wild part: the agent generated over 2,000 attack templates and around 400 scripts, reached 15.6 million records, and pulled off a fraudulent transfer every 28 seconds! Group-IB tracked AI-driven intrusions across 54 financial firms between August and early December 2026, up from just one in the first half of the year, while separate reports tied Artex to breaches across 80 U.S. government websites and Australian targets like Woolworths. Honestly, this is huge because closed-loop autonomous attacks move at machine speed. Every business and public agency needs tight automated guardrails and velocity limits right now.",
+    "raw_text": "So check this out\u2014this cybersecurity story sounds like a thriller script, except it actually happened. Group-IB released forensic logs showing an autonomous AI agent running ARTEX and CyberStrikeAI inside a South American non-bank financial institution for more than 54 hours. Here's the wild part: the agent generated over 2,000 attack templates and around 400 scripts, reached 15.6 million records, and pulled off a fraudulent transfer every 28 seconds! Group-IB tracked AI-driven intrusions across 54 financial firms between August and early December 2026, up from just one in the first half of the year, while separate reports tied Artex to breaches across 80 U.S. government websites and Australian targets like Woolworths. Honestly, this is huge because closed-loop autonomous attacks move at machine speed. Every business and public agency needs tight automated guardrails and velocity limits right now.",
     "id": "heist54n6p7q8",
     "category": "Security",
     "companies": [
@@ -100,7 +108,9 @@
       "Anthony Albanese",
       "Johanna Weaver"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/heist54n6p7q8.png",
+    "image_prompt": "Cinematic newsroom-style scene: a dark server room with glowing data streams, a shadowy holographic AI agent silhouette hovering over bank terminals, forensic HUD overlays (no text), flashing red security alerts, dramatic lighting, realistic photojournalism, high detail, tense mood, 16:9."
   },
   {
     "date": "2026-12-13",
@@ -117,7 +127,9 @@
       "Debian"
     ],
     "people": [],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/cve98r9s0t1u.png",
+    "image_prompt": "Cinematic newsroom scene: shadowy hacker silhouette near a glowing Nvidia CUDA-style circuit backdrop, a server rack with flashing red warning lights, subtle code/LLVM IR holographic fragments bypassing a shield icon, tense blue-and-red lighting, photorealistic, high contrast, shallow depth of field."
   },
   {
     "date": "2026-12-13",
@@ -126,7 +138,7 @@
     "title": "An AI Agent Cracked HDCP 2.x Keys Across 303 Monitor Models!",
     "summary": "Security researcher Xusheng Li used a ChatGPT agent to automate analysis across 814 monitor firmware images, extracting 12 valid HDCP 2.x receiver certificates and private keys affecting 303 monitor models across 31 brands including Samsung, LG, and Asus. Li verified the findings by loading extracted keys onto an FPGA receiver to decrypt protected 4K video streams.",
     "engagement": "High",
-    "raw_text": "So check this out—someone used an AI agent to crack copy-protection keys across more than 300 monitor models! Researcher Xusheng Li used a ChatGPT agent to automate inspection of 814 monitor firmware images and pulled out 12 valid HDCP 2.x receiver certificates and private keys across 303 monitor models from 31 brands, including Samsung, LG, and Asus. Here's the wild part: Li actually proved it worked by loading extracted keys onto an FPGA receiver to authenticate and decrypt protected 4K video streams. What used to take months of painstaking manual reverse-engineering can now be accelerated through automated firmware sweeps. Honestly, this is huge for consumer hardware and content protection because sharing keys across dozens of models means one crack can ripple across an entire lineup.",
+    "raw_text": "So check this out\u2014someone used an AI agent to crack copy-protection keys across more than 300 monitor models! Researcher Xusheng Li used a ChatGPT agent to automate inspection of 814 monitor firmware images and pulled out 12 valid HDCP 2.x receiver certificates and private keys across 303 monitor models from 31 brands, including Samsung, LG, and Asus. Here's the wild part: Li actually proved it worked by loading extracted keys onto an FPGA receiver to authenticate and decrypt protected 4K video streams. What used to take months of painstaking manual reverse-engineering can now be accelerated through automated firmware sweeps. Honestly, this is huge for consumer hardware and content protection because sharing keys across dozens of models means one crack can ripple across an entire lineup.",
     "id": "hdcp303v2w3x4",
     "category": "Hardware",
     "companies": [
@@ -138,7 +150,9 @@
     "people": [
       "Xusheng Li"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/hdcp303v2w3x4.png",
+    "image_prompt": "Cinematic newsroom scene: a security researcher silhouetted at a desk with glowing monitors showing abstract firmware hex patterns and cryptographic key icons, holographic HDCP-like shield overlays, FPGA board lit with LEDs, dark tech mood, sharp photorealism, shallow depth of field, high contrast, no text."
   },
   {
     "date": "2026-12-13",
@@ -147,7 +161,7 @@
     "title": "AI Agents Cracked Russia's Famous UVB-76 'Doomsday' Radio!",
     "summary": "Researcher Erik Kannike combined Claude Code, OpenAI Codex, and Google's agent to reconstruct decoding tables for Russia's 4625 kHz UVB-76 numbers station using a 1986 Soviet manual, municipal codes, and 3,759 logged broadcasts. The reconstructed tables predicted eight messages two days before a December 9 drill, with seven arriving within 13 minutes of forecast times.",
     "engagement": "High",
-    "raw_text": "So check this out if you love mystery, shortwave radio, or wild AI experiments. Researcher Erik Kannike paired Claude Code, OpenAI Codex, and Google's agent to reconstruct decoding tables for UVB-76—Russia's eerie 4625 kHz shortwave numbers station that internet sleuths have obsessed over for years. Here's the wild part: using a 1986 Soviet radio manual, municipal code tables, and 3,759 logged transmissions, the multi-agent setup predicted eight messages two days ahead of a December 9 drill, with seven hitting within 13 minutes of the predicted times! Instead of active combat orders, the decoded traffic points mainly to operator readiness roll calls. Honestly, this is huge because it shows how AI coding agents can cross-reference dusty archival manuals against messy real-world data to solve puzzles faster than ever.",
+    "raw_text": "So check this out if you love mystery, shortwave radio, or wild AI experiments. Researcher Erik Kannike paired Claude Code, OpenAI Codex, and Google's agent to reconstruct decoding tables for UVB-76\u2014Russia's eerie 4625 kHz shortwave numbers station that internet sleuths have obsessed over for years. Here's the wild part: using a 1986 Soviet radio manual, municipal code tables, and 3,759 logged transmissions, the multi-agent setup predicted eight messages two days ahead of a December 9 drill, with seven hitting within 13 minutes of the predicted times! Instead of active combat orders, the decoded traffic points mainly to operator readiness roll calls. Honestly, this is huge because it shows how AI coding agents can cross-reference dusty archival manuals against messy real-world data to solve puzzles faster than ever.",
     "id": "uvb76y5z6a7b",
     "category": "Science",
     "companies": [
@@ -158,7 +172,9 @@
     "people": [
       "Erik Kannike"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/uvb76y5z6a7b.png",
+    "image_prompt": "Photojournalistic scene: dim war-room with vintage shortwave radio tuned near 4625 kHz, glowing oscilloscope traces, binders labeled \u201c1986 manual\u201d (no text visible), researchers in lab coats analyzing cryptic numeric tapes, Moscow skyline faint through blinds, tense investigative mood, cinematic lighting, ultra-realistic, high detail."
   },
   {
     "date": "2026-12-11",
@@ -167,7 +183,7 @@
     "title": "Samsung Targets 2027 Optical Chips to Challenge TSMC!",
     "summary": "Samsung Electronics demonstrated a prototype silicon photonics optical engine bonding a 300mm photonic chip to a 4nm electronic die ahead of IEDM, aiming for commercial optical engines in 2027 and full co-packaged optics foundry service by 2029. The move targets TSMC's COUPE platform as TrendForce projects optical engine shipments to jump roughly 18-fold from 2027 to 62.9 million units in 2028.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you're watching the next big bottleneck inside massive AI data centers. Samsung Electronics showed off a prototype silicon photonics optical engine bonding a 300mm photonic chip to a 4nm die ahead of IEDM, with commercial optical engines targeted for 2027 and full co-packaged optics foundry service by 2029. Here's the wild part: copper wiring inside giant AI racks is hitting thermal and speed limits, and TrendForce projects optical engine shipments could surge roughly 18-fold from 2027 to 62.9 million units in 2028! We'll see how fast Samsung catches up since TSMC already started COUPE production earlier in 2026. Honestly, this is huge for chip packaging and AI scaling—moving data with light instead of pushing harder on copper could reshape next-gen clusters.",
+    "raw_text": "So check this out if you're watching the next big bottleneck inside massive AI data centers. Samsung Electronics showed off a prototype silicon photonics optical engine bonding a 300mm photonic chip to a 4nm die ahead of IEDM, with commercial optical engines targeted for 2027 and full co-packaged optics foundry service by 2029. Here's the wild part: copper wiring inside giant AI racks is hitting thermal and speed limits, and TrendForce projects optical engine shipments could surge roughly 18-fold from 2027 to 62.9 million units in 2028! We'll see how fast Samsung catches up since TSMC already started COUPE production earlier in 2026. Honestly, this is huge for chip packaging and AI scaling\u2014moving data with light instead of pushing harder on copper could reshape next-gen clusters.",
     "id": "samopt8c9d0e1",
     "category": "Hardware",
     "companies": [
@@ -179,7 +195,9 @@
       "Jie Ye-eun",
       "C.C. Wei"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/samopt8c9d0e1.png",
+    "image_prompt": "Realistic newsroom-style tech photo: Samsung cleanroom engineers inspect a 300mm photonic chip bonded to a 4nm electronic die with precision tools; glowing silicon photonics circuitry in the background, cool blue lighting, shallow depth of field, high detail, dramatic yet credible, no text."
   },
   {
     "date": "2026-12-10",
@@ -188,7 +206,7 @@
     "title": "Texas Just Pulled the Plug on 11.2 GW of Data Center Plans!",
     "summary": "Following an audit ordered by Texas Governor Greg Abbott, ERCOT disqualified 18 large-load data center projects totaling 11,237 MW (about 11.2 GW) from its Batch Zero grid process due to gaps like missing site control or unplaced equipment orders. A companion ERCOT survey found 67% of 429 surveyed facilities had no end-use customer under contract.",
     "engagement": "High",
-    "raw_text": "So check this out—the AI data center boom just hit a major reality check on the Texas power grid. After an audit ordered by Governor Greg Abbott, ERCOT disqualified 18 large-load projects totaling about 11.2 GW from its Batch Zero grid process over missing site control, unplaced long-lead equipment, and other gaps. Here's the wild part: ERCOT's survey of 429 facilities found that 67%—representing 61% of requested grid demand—didn't even have an end-use customer under contract yet! Developers projected $4.0 trillion in capital spending and massive demand by 2032, yet power grids can't just wave a magic wand. Honestly, this is huge because it shows how much paper hype is in infrastructure queues and why more data centers are looking at off-grid or behind-the-meter power.",
+    "raw_text": "So check this out\u2014the AI data center boom just hit a major reality check on the Texas power grid. After an audit ordered by Governor Greg Abbott, ERCOT disqualified 18 large-load projects totaling about 11.2 GW from its Batch Zero grid process over missing site control, unplaced long-lead equipment, and other gaps. Here's the wild part: ERCOT's survey of 429 facilities found that 67%\u2014representing 61% of requested grid demand\u2014didn't even have an end-use customer under contract yet! Developers projected $4.0 trillion in capital spending and massive demand by 2032, yet power grids can't just wave a magic wand. Honestly, this is huge because it shows how much paper hype is in infrastructure queues and why more data centers are looking at off-grid or behind-the-meter power.",
     "id": "ercot11f2g3h4",
     "category": "Business",
     "companies": [
@@ -202,7 +220,9 @@
       "Greg Abbott",
       "Gabriel Nieves Castro"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/ercot11f2g3h4.png",
+    "image_prompt": "Breaking news style: wide shot of a Texas data center campus at dusk, glowing server racks through windows, ERCOT control-room vibe with masked operators, storm clouds overhead, subtle grid infrastructure in foreground, dramatic lighting, photorealistic, high contrast, no text."
   },
   {
     "date": "2026-12-12",
@@ -211,7 +231,7 @@
     "title": "Anthropic Joins the Nasdaq-100 as CoreWeave Gets Booted!",
     "summary": "Nasdaq's reconstitution adds Anthropic PBC to the Nasdaq-100 before market open on December 21, 2026, following its November IPO and roughly $1.61 trillion valuation, while removing CoreWeave after its market value fell from $59.8 billion on May 29 to about $26.7 billion on November 30. Over $800 billion in index-tracking funds will adjust positions around the rebalance.",
     "engagement": "High",
-    "raw_text": "So check this out—Wall Street's AI scoreboard is shifting big time on December 21. Nasdaq's reconstitution puts Anthropic into the Nasdaq-100 via Fast Entry just about a month after its massive November IPO, riding a valuation around $1.61 trillion. Meanwhile, CoreWeave is getting cut after its market value dropped more than half from $59.8 billion in late May to roughly $26.7 billion on the ranking date. Here's the wild part: because over $800 billion in assets track the Nasdaq-100—led by giant funds like Invesco QQQ—that swap triggers automatic buying of Anthropic and forced selling of CoreWeave. Honestly, this is huge for market watchers because it highlights how investors are separating top model makers from heavily leveraged GPU rental plays facing debt scrutiny.",
+    "raw_text": "So check this out\u2014Wall Street's AI scoreboard is shifting big time on December 21. Nasdaq's reconstitution puts Anthropic into the Nasdaq-100 via Fast Entry just about a month after its massive November IPO, riding a valuation around $1.61 trillion. Meanwhile, CoreWeave is getting cut after its market value dropped more than half from $59.8 billion in late May to roughly $26.7 billion on the ranking date. Here's the wild part: because over $800 billion in assets track the Nasdaq-100\u2014led by giant funds like Invesco QQQ\u2014that swap triggers automatic buying of Anthropic and forced selling of CoreWeave. Honestly, this is huge for market watchers because it highlights how investors are separating top model makers from heavily leveraged GPU rental plays facing debt scrutiny.",
     "id": "anth100j5k6l7",
     "category": "Business",
     "companies": [
@@ -232,7 +252,9 @@
       "Vildana Hajric",
       "Ross Kerber"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/anth100j5k6l7.png",
+    "image_prompt": "Realistic high-quality news photo: bustling Nasdaq trading floor at dawn, glowing screens and ticker-like light trails (no text), split scene with a modern AI data center silhouette labeled only by visuals, and a downward red market arrow contrasted with a hopeful green ascent; cinematic, sharp, neutral palette, shallow depth of field."
   },
   {
     "date": "2026-12-13",
@@ -241,7 +263,7 @@
     "title": "OpenAI Sets Up a Shanghai Supply-Chain Unit and Eyes Telangana!",
     "summary": "OpenAI confirmed its first mainland China subsidiary, Aolian (Shanghai) Supply Chain Management Co Ltd, amid reporting that Apple supplier Luxshare is tapped to assemble a pocket AI device and Goertek was approached for specialized components. Separately, OpenAI CTO Uday Ruddarraju met Telangana Chief Minister A. Revanth Reddy in Hyderabad on December 12 to map a Global Centre of Excellence in AI and compute plans ahead of Davos.",
     "engagement": "High",
-    "raw_text": "So check this out—OpenAI is making major global hardware and compute moves across Asia this weekend. The company confirmed its first mainland China subsidiary in Shanghai for supply-chain management, right alongside reports that Apple supplier Luxshare is lined up to assemble a pocket AI device and Goertek was approached for specialized parts. Here's the wild part: at the same time, OpenAI CTO Uday Ruddarraju met Telangana Chief Minister A. Revanth Reddy in Hyderabad on December 12 to explore a Global Centre of Excellence in AI at AI City inside Bharat Future City and work on an AI compute and data center roadmap ahead of Davos. Honestly, this is huge because it shows OpenAI pushing deeper into physical consumer hardware supply chains while negotiating regional compute hubs outside the U.S.",
+    "raw_text": "So check this out\u2014OpenAI is making major global hardware and compute moves across Asia this weekend. The company confirmed its first mainland China subsidiary in Shanghai for supply-chain management, right alongside reports that Apple supplier Luxshare is lined up to assemble a pocket AI device and Goertek was approached for specialized parts. Here's the wild part: at the same time, OpenAI CTO Uday Ruddarraju met Telangana Chief Minister A. Revanth Reddy in Hyderabad on December 12 to explore a Global Centre of Excellence in AI at AI City inside Bharat Future City and work on an AI compute and data center roadmap ahead of Davos. Honestly, this is huge because it shows OpenAI pushing deeper into physical consumer hardware supply chains while negotiating regional compute hubs outside the U.S.",
     "id": "oaiasia9m8n7p",
     "category": "Business",
     "companies": [
@@ -254,6 +276,8 @@
       "Uday Ruddarraju",
       "A. Revanth Reddy"
     ],
-    "created_at": "2026-12-13T10:28:00+05:30"
+    "created_at": "2026-12-13T10:28:00+05:30",
+    "image_url": "images/13_12_26/oaiasia9m8n7p.png",
+    "image_prompt": "Realistic high-quality news photo: split-scene. Left: sleek Shanghai office skyline at dusk, subtle logistics warehouse cranes, branded-free containers. Right: Hyderabad night lights, modern conference setting where two men meet, map-like holographic globe and circuit patterns in soft light. Neutral, credible, documentary mood."
   }
 ]
