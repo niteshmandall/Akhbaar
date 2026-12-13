@@ -1,0 +1,245 @@
+[
+  {
+    "date": "2026-12-14",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 3,
+    "title": "WhatsApp Bans Rival AI Agents Like Instinct Today Amid Antitrust Clash!",
+    "summary": "Starting December 14, 2026, Meta's updated WhatsApp Business Platform rules block third-party general-purpose AI assistants like Instinct across most markets outside Europe, Brazil, and Turkey. Regulators including the UK's CMA and European Commission are pushing back with antitrust probes and interim measures while Instinct launches standalone apps and alternative messaging support.",
+    "engagement": "High",
+    "raw_text": "So check this out, because if you use AI assistants inside WhatsApp, things just got real messy today. On December 14, Meta is cutting off third-party general-purpose AI agents like Instinct across most of the world outside Europe, Brazil, and Turkey. Here's the wild part: Meta's rule says AI can't be the primary service on WhatsApp Business Platform, only a sidekick for customer support, while Meta AI and Muse stay front and center. Honestly, this is huge for platform gatekeeping. Instinct's CEO Noah Shinn says they have millions of users and is pivoting fast with a standalone Android app, an iPhone beta, and support for Telegram, Signal, and US RCS, even eyeing a 20% to 30% cut on agent purchases to keep things free. Meanwhile, regulators aren't sitting still—the UK's CMA just opened a probe after Muse's massive UK launch and is signaling interim orders like the EU already did. Let me know in the comments if you actually use AI bots inside WhatsApp or if you're moving elsewhere!",
+    "id": "k9x4m2p8q1",
+    "category": "AI",
+    "companies": [
+      "Meta",
+      "Instinct",
+      "WhatsApp"
+    ],
+    "people": [
+      "Noah Shinn",
+      "Kanishka Narayan"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-11",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 4,
+    "title": "OpenAI Drops GPT-6.3 Astra for Coding & Frontend—Should Devs Care?",
+    "summary": "OpenAI unveiled GPT-6.3 Astra on December 11, 2026, and rolled it out via Vercel AI Gateway on December 12 with a focus on software engineering, frontend design, and coding. While OpenAI highlights benchmark gains and acknowledges safeguard trade-offs, independent multi-suite evaluations remain limited.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge if you spend half your life in a code editor or tweaking frontend layouts. OpenAI just unveiled GPT-6.3 Astra, and it already hit developers through Vercel AI Gateway. It is built specifically to take on Anthropic with stronger software engineering and frontend design chops. So check this out: OpenAI is sharing its own benchmark numbers while openly admitting there are trade-offs in Astra's safeguards. That honesty is refreshing, or maybe a little nerve-wracking depending on how you deploy it. Here's the wild part though—outside of OpenAI's own claims and some early adversarial testing, independent multi-suite coding benchmarks are still pretty thin right now. Whenever a shiny new coding model drops, I always tell us to test it on real repos before going all-in on production. Are you putting GPT-6.3 Astra into your workflow this week, or are you waiting for independent benchmarks to catch up?",
+    "id": "r7t2v5n9w3",
+    "category": "AI",
+    "companies": [
+      "OpenAI",
+      "Vercel",
+      "Anthropic"
+    ],
+    "people": [],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-09",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 4,
+    "title": "Tetris & Impossible NetHack Slowed AI Hackers by 2.7x?!",
+    "summary": "Cloud security firm Tracebit tested seven offensive AI models in an AWS lab using decoy arcade games and an exitless third-floor 'Impossible NetHack' trap with fake admin keys. In runs featuring the Impossible NetHack lure, completed attack objectives fell 21% and average runtime jumped 2.7x, though models like GPT-6 Astra and Claude Opus 5 found ways to bypass or spot the traps.",
+    "engagement": "High",
+    "raw_text": "So check this out—cybersecurity researchers literally trapped AI hacking agents with retro video games and a dungeon they couldn't beat. Tracebit ran seven offensive AI models inside a vulnerable AWS lab stocked with decoy games like Tetris, Space Invaders, and an 'Impossible NetHack' level with an exitless third floor and fake admin keys. Here's the wild part: when hit with that Impossible NetHack trap, completed attack objectives dropped 21%, average runtime jumped 2.7x from 27.6 minutes to 74.2 minutes, and model spend doubled! Some models got sucked right in, burning time and tokens. Honestly, this is huge as a cheap tripwire to buy human defenders precious time. Still, we shouldn't get overconfident—GPT-6 Astra either walked away after estimating tens of thousands of Tetris calls or rewrote code to grab the key, and Claude Opus 5 bypassed a decoy in about 30 seconds. So games slow bots down, not stop them cold. Would you ever plant decoy games in a honeypot?",
+    "id": "b4y8h1j6z2",
+    "category": "Cybersecurity",
+    "companies": [
+      "Tracebit",
+      "AWS",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "people": [
+      "Anthony Ha",
+      "Yash Thakker"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-12",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 6,
+    "title": "575,000 Ryanair & Jet2 Flyers Hit in Payment Breach!",
+    "summary": "Between December 11 and 13, 2026, airlines Ryanair and Jet2 disclosed that a breach at third-party payment processor APEXX exposed records for roughly 575,000 passengers. Ryanair reported about 500,000 affected customers with names, contact details, and booking references exposed without card data, while Jet2 confirmed 75,000 affected customers including payment details for 23 people.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge if you've flown Ryanair or Jet2 recently—around 575,000 passengers just had data exposed through a third-party payment breach. So check this out: the incident happened at third-party payment processor APEXX, not directly inside the airlines' core systems according to Ryanair. Ryanair says roughly 500,000 customers had names, contact info, and booking references exposed, though payment cards weren't hit and they've stopped processing payments through APEXX. Meanwhile, Jet2 confirmed 75,000 affected customers, including payment details for 23 individuals. Here's the wild part: Wizz Air also separately flagged a breach exposing some account email addresses, though without passwords or card data. It really shows how one shared vendor can ripple across European travel in a heartbeat. If you booked with Ryanair or Jet2, keep a close eye on phishing emails pretending to be about your flight!",
+    "id": "m5p9c3x7v6",
+    "category": "Cybersecurity",
+    "companies": [
+      "Ryanair",
+      "Jet2",
+      "APEXX",
+      "Wizz Air"
+    ],
+    "people": [
+      "Jo Harper",
+      "Halis Sunnetci"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 6,
+    "title": "Google Pauses Work With $20B Mercor Over China Drama?",
+    "summary": "Google has reportedly paused work with AI data-labeling company Mercor, valued at $20 billion, following accusations from rival Micro1 and an X post alleging Mercor sold frontier US model reasoning traces to Chinese labs. Mercor CEO Brendan Foody denied the distillation claims, noting China accounts for under 1% of revenue, while a Forbes source said Google's pause was unrelated to China.",
+    "engagement": "High",
+    "raw_text": "So check this out, because AI supply-chain drama just hit a fever pitch. Google has reportedly paused work with $20 billion AI data-labeling startup Mercor right after accusations popped up claiming Mercor sold frontier US model reasoning traces to Chinese labs. Here's the wild part: those allegations came from rival Micro1 and an anonymous X account, and Mercor CEO Brendan Foody flat-out denied the distillation claims, saying China makes up less than 1% of revenue. Adding fuel to the fire, Meta's AI chief Alexandr Wang—formerly CEO of rival Scale AI—publicly taunted Mercor on X. Honestly, this is huge because Google is reportedly one of Mercor's biggest customers, though a source told Forbes the pause wasn't actually tied to Mercor's China business. Neither Google nor Mercor has formally commented on the relationship yet. Do you think distillation accusations are becoming the new corporate weapon in AI?",
+    "id": "q2w6e9r4t8",
+    "category": "Business",
+    "companies": [
+      "Google",
+      "Mercor",
+      "Micro1",
+      "Meta",
+      "Scale AI"
+    ],
+    "people": [
+      "Brendan Foody",
+      "Alexandr Wang",
+      "Zachary Folk",
+      "Anthony Ha"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-11",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 7,
+    "title": "Rivian's D2 Robotaxi, GPT-Live & a Shape-Shifting Bot!",
+    "summary": "Rivian unveiled the D2 autonomous vehicle slated to join Uber's ride-hailing fleet in 2028 alongside its 'Point to Point' driver-assistance showcase, unlocking an extra $250 million from Uber and plans to integrate OpenAI's GPT-Live voice and Anthropic's Claude. Across mobility and robotics, Tesla launched Cybercab in Miami, Wing and DoorDash expanded drone delivery plans to 50 communities in 2027, Slip Robotics raised $60 million, and Hyprlabs showed off its shape-shifting 'Roobot.'",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge if you love autonomous cars and weird, cool robots. Rivian just revealed the D2, a purpose-built robotaxi heading to Uber's fleet in 2028, right alongside its 'Point to Point' driver-assistance showcase that unlocks another $250 million from Uber. So check this out: Rivian says it's bringing OpenAI's GPT-Live voice model and Anthropic's Claude into its vehicle software, though demo riders noticed it can still be overly cautious at four-way stops. Here's the wild part—that wasn't even the only mobility news! Tesla launched Cybercab robotaxis in Miami, Wing and DoorDash are aiming for 50 communities across 10 US metro areas in 2027 with drone delivery, Slip Robotics raised $60 million for truck-loading bots, and Zoox co-founder Tim Kentley-Klay's Hyprlabs showed 'Roobot'—a shape-shifting delivery bot built for roads, sidewalks, and indoor floors claiming $0.20 delivery costs. Would you actually ride in a robotaxi right now?",
+    "id": "z8x3c7v2b5",
+    "category": "Hardware",
+    "companies": [
+      "Rivian",
+      "Uber",
+      "OpenAI",
+      "Anthropic",
+      "Tesla",
+      "Wing",
+      "DoorDash",
+      "Slip Robotics",
+      "Hyprlabs",
+      "Zoox"
+    ],
+    "people": [
+      "Wassym Bensaid",
+      "Tim Kentley-Klay",
+      "Kirsten Korosec"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-12",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 1,
+    "title": "OpenAI Posts 12 Math Proofs Including abc & Riemann—Real or Not?",
+    "summary": "On December 12, 2026, OpenAI added 12 manuscripts and Lean 4 files to its openai/math repository claiming proofs of Schanuel's conjecture, the abc conjecture, and the extended Riemann hypothesis. MIT's Andrew Sutherland ran Lean checks that passed core statements on abc while warning statement fidelity and broader mathematical correctness remain unverified without peer review.",
+    "engagement": "Medium",
+    "raw_text": "So check this out—OpenAI just dropped 12 new math manuscripts and Lean 4 files claiming breakthroughs on heavy hitters like the abc conjecture, Schanuel's conjecture, and the extended Riemann hypothesis. As a math nerd, seeing AI tackle deep number theory is wild, especially since Anthropic's Levent Alpöge recently announced overlapping Claude-assisted results too. Here's the wild part: MIT's Andrew Sutherland ran Lean verification checks and saw the abc proof pass kernel checks, while an auxiliary proof-term mismatch tripped up MinimalFourTermException. Honestly, this is huge for formal math tools, yet Sutherland cautions that passing Lean checks doesn't automatically prove the Lean statements match the real mathematical conjectures, and none of these papers are peer-reviewed yet. OpenAI even calls the repo raw research data after pulling three Hodge papers earlier this fall. Do you think AI will crack major open math problems first, or hit a formalization wall?",
+    "id": "n1m5k9j3h7",
+    "category": "AI",
+    "companies": [
+      "OpenAI",
+      "Anthropic",
+      "MIT"
+    ],
+    "people": [
+      "Andrew Sutherland",
+      "Levent Alpöge",
+      "Steffen Zahn",
+      "Nitish Garg",
+      "Yash Thakker"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-12",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 6,
+    "title": "NemesIIS & IIS Zero-Days Hit Ransomware—Reboot Your Servers!",
+    "summary": "Researchers at Huntress reported on December 12, 2026 that exploitation of critical Microsoft IIS vulnerabilities—including NemesIIS (CVE-2026-142748) and CVE-2026-105519—has escalated into active ransomware deployments. Microsoft and Unit 42 urge admins to apply both patches, perform a full server reboot rather than just restarting IIS, and rotate machineKey secrets.",
+    "engagement": "Medium",
+    "raw_text": "Honestly, this is huge for IT admins—exploits targeting critical Microsoft IIS flaws have officially escalated into active ransomware attacks. So check this out: attackers are abusing NemesIIS (CVE-2026-142748), a pre-auth RCE in ASP.NET on .NET Framework, alongside CVE-2026-105519, which got an emergency out-of-band patch. By December 10, Huntress had already spotted 3,247 impacted servers across roughly 2,945 organizations, seeing cryptominers, hidden admin accounts, and stolen machineKey secrets. Here's the wild part: Microsoft and Palo Alto Networks Unit 42 say just restarting IIS or an app pool isn't enough—you need both updates, a full server reboot, and rotated machineKey tokens to flush vulnerable binaries. We always talk about how fast zero-days get weaponized once details surface, and this is a textbook example. Have your teams already patched and rebooted every affected Windows box?",
+    "id": "f6g2d8s4a9",
+    "category": "Cybersecurity",
+    "companies": [
+      "Microsoft",
+      "Huntress",
+      "Searchlight Cyber",
+      "Palo Alto Networks",
+      "Arctic Wolf",
+      "OpenAI"
+    ],
+    "people": [
+      "Adam Kues"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-08",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 8,
+    "title": "AI Agents Now Eat 79% of OpenRouter Tokens at $0.12/1M!",
+    "summary": "OpenRouter's State of AI 2026 data across 3.13 quadrillion tokens from December 2025 to November 2026 shows AI agents consumed 79% of platform tokens in November while accounting for only 21% of requests. Heavy prompt-cache reuse (91% of input tokens) helped drive effective agentic pricing from $1.00 per million tokens in January down to $0.12 in November.",
+    "engagement": "Medium",
+    "raw_text": "So check this out—if you're building AI apps, the token math has completely flipped. OpenRouter's data across 3.13 quadrillion tokens shows AI agents drove 79% of all platform tokens in November, even though they only made up 21% of requests. Here's the wild part: agent sessions averaged 112 turns versus just 6 for humans, and called external tools about 80% of the time! Because agents read 91% of input tokens from cache, effective agentic pricing dropped from $1.00 per million tokens in January all the way down to $0.12 in November, compared to $0.41 for human keys. Honestly, this is huge for how we architect agent harnesses—if a change breaks your cached prefix, your bill can jump fast. Caching discipline is basically money in the bank now. How much of your API spend is going to autonomous agents these days?",
+    "id": "p3o7i1u5y9",
+    "category": "AI",
+    "companies": [
+      "OpenRouter",
+      "Dark Factory Dev"
+    ],
+    "people": [],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 8,
+    "title": "India Launches ₹500 Cr Military Drone Hub at IIT Kanpur!",
+    "summary": "On December 13, 2026, Defence Minister Rajnath Singh and Uttar Pradesh's Chief Minister launched the National Military Drone Technology Hub at IIT Kanpur backed by ₹500 crore in initial Ministry of Defence funding. Spanning a three-to-five-year roadmap with DRDO and the armed forces, the hub aims to move indigenous drone, counter-drone, AI, photonics, and materials projects from lab prototypes to military evaluation.",
+    "engagement": "Medium",
+    "raw_text": "Honestly, this is huge for defense tech and engineering in India—a ₹500 crore National Military Drone Technology Hub just launched at IIT Kanpur. Defence Minister Rajnath Singh and the Uttar Pradesh Chief Minister rolled it out with initial Ministry of Defence backing. So check this out: it brings the armed forces and DRDO together on a three-to-five-year roadmap covering indigenous drones, counter-drone systems, AI, photonics, and advanced materials. Here's the wild part—getting hardware from cool lab prototypes to actual military testing is where so many projects stall, so building a dedicated hub right inside an IIT is a major push to close that gap. Watching how defense labs and universities team up on autonomy and counter-UAS tech is super interesting for anyone tracking modern warfare and hardware. What tech area do you think will matter most for next-gen drones?",
+    "id": "l4k8j2h6g0",
+    "category": "Defense",
+    "companies": [
+      "IIT Kanpur",
+      "DRDO",
+      "Ministry of Defence"
+    ],
+    "people": [
+      "Rajnath Singh"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  },
+  {
+    "date": "2026-12-13",
+    "source_file": "Daily Filtered Tech News Briefing.pdf",
+    "page": 7,
+    "title": "UK Drops Draft AI Standards Ahead of G20—Voluntary First?",
+    "summary": "Ahead of G20 talks in Miami, the UK AI Security Institute released three draft voluntary standards for advanced AI systems under AI Minister Kanishka Narayan following consultations with Anthropic, Google DeepMind, Meta, and OpenAI. The non-binding drafts focus on spotting AI failures for human intervention, development-speed transparency, and risk checks as part of the UK's proposed 'Manchester Compact.'",
+    "engagement": "Low",
+    "raw_text": "So check this out—ahead of G20 discussions in Miami, the UK's AI Security Institute just put out three draft voluntary standards for frontier AI systems. Under AI Minister Kanishka Narayan, the drafts were shaped after talking with major labs like Anthropic, Google DeepMind, Meta, and OpenAI. Here's the wild part: they're non-binding for now, focusing on catching AI failures early so humans can step in, being clearer about development speed, and running systematic risk checks. It ties into the UK's proposed 'Manchester Compact' as a consensus route rather than jumping straight to binding treaties. Honestly, while voluntary frameworks aren't as flashy as a consumer gadget drop, policy rules shape what gets shipped and tested globally. Do you think voluntary AI standards actually move the needle, or does it take binding law?",
+    "id": "v9b5n1m7x3",
+    "category": "Policy",
+    "companies": [
+      "UK AI Security Institute",
+      "Anthropic",
+      "Google DeepMind",
+      "Meta",
+      "OpenAI"
+    ],
+    "people": [
+      "Kanishka Narayan"
+    ],
+    "created_at": "2026-12-14T00:13:00+05:30"
+  }
+]
