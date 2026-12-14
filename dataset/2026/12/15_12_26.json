@@ -6,7 +6,7 @@
     "title": "Meta Just Reconstructed Movie Scenes From Brain Scans?!",
     "summary": "Meta unveiled the Brain Perception Decoder, built on its Universal Brain Model, to reconstruct rough video, audio, and text from up to 30 seconds of fMRI brain activity while subjects watch films. While visual and audio details still show errors, the outputs preserve the core semantic meaning of what people saw.",
     "engagement": "High",
-    "raw_text": "So check this out, because this sounds straight out of sci-fi. Meta just introduced something called the Brain Perception Decoder, and it's built on top of their new Universal Brain Model. Basically, researchers had people watch movies while recording up to 30 seconds of fMRI brain activity, and the AI actually reconstructs rough versions of the video, sound, and text from those brain scans. Here's the wild part: the generated clips still have noticeable errors in the visuals, audio, and wording, so it's not reading minds in crystal-clear 4K just yet. However, Meta says the reconstructions keep the overarching semantic meaning of the scene intact. Even better, scaling up the model seems to improve both signal reconstruction and benchmark performance, and one shared architecture can take in different kinds of brain-recording data. Honestly, this is huge for computational neuroscience. If researchers can unify brain-recording datasets like this, we're looking at a massive leap in how we understand human perception. What do you think—exciting breakthrough or a little too creepy?",
+    "raw_text": "So check this out, because this sounds straight out of sci-fi. Meta just introduced something called the Brain Perception Decoder, and it's built on top of their new Universal Brain Model. Basically, researchers had people watch movies while recording up to 30 seconds of fMRI brain activity, and the AI actually reconstructs rough versions of the video, sound, and text from those brain scans. Here's the wild part: the generated clips still have noticeable errors in the visuals, audio, and wording, so it's not reading minds in crystal-clear 4K just yet. However, Meta says the reconstructions keep the overarching semantic meaning of the scene intact. Even better, scaling up the model seems to improve both signal reconstruction and benchmark performance, and one shared architecture can take in different kinds of brain-recording data. Honestly, this is huge for computational neuroscience. If researchers can unify brain-recording datasets like this, we're looking at a massive leap in how we understand human perception. What do you think\u2014exciting breakthrough or a little too creepy?",
     "id": "m7x9p2k4",
     "category": "AI",
     "companies": [
@@ -15,7 +15,9 @@
     "people": [
       "Kelly Pitts"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/m7x9p2k4.png",
+    "image_prompt": "Futuristic newsroom photo style: a scientist in a lab wearing an EEG/fMRI cap watches a holographic screen of reconstructed film frames, waveform audio, and semantic visuals; dim lighting, cool blues/teals, high-tech glow, realistic, sharp, newsworthy, no text."
   },
   {
     "date": "2026-12-14",
@@ -24,7 +26,7 @@
     "title": "Alibaba's Qwen-Image-2.1 Claims a 6.70x Speedup on Multi-Image Edits!",
     "summary": "Alibaba's Qwen-Image Team released technical details for Qwen-Image-2.1, a 7-billion-parameter Diffusion Transformer unifying image generation, multi-reference editing up to 10 images, and native RGBA transparency. Using cached causal attention, it cut a benchmark eight-reference 1024x1024 generation from 250.3 seconds to 37.4 seconds on an Nvidia H800, though commercial use requires a separate license and third-party verification is still limited.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you care about open-weight image models and workflow speed. Alibaba's Qwen-Image Team just dropped technical documentation for Qwen-Image-2.1, a 7-billion-parameter Diffusion Transformer that combines text-to-image generation, editing with up to ten reference images, and native RGBA transparent outputs in a single checkpoint. There's also an 8-step turbo version if you want even faster turnaround. Here's the wild part: using cached causal attention, generating a 1024 by 1024 image with eight reference images on an Nvidia H800 went from 250.3 seconds down to 37.4 seconds—that's a 6.70x speedup in that test. Now, I always tell you to read the fine print. There are no independent third-party reproductions of that exact speedup yet, benchmark rankings vary depending on the leaderboard, and the weights use the Qwen Research License rather than Apache 2.0, meaning commercial deployments need a separate license or cloud APIs. Still, if you're building visual pipelines, this is a serious architecture update to keep on your radar.",
+    "raw_text": "So check this out if you care about open-weight image models and workflow speed. Alibaba's Qwen-Image Team just dropped technical documentation for Qwen-Image-2.1, a 7-billion-parameter Diffusion Transformer that combines text-to-image generation, editing with up to ten reference images, and native RGBA transparent outputs in a single checkpoint. There's also an 8-step turbo version if you want even faster turnaround. Here's the wild part: using cached causal attention, generating a 1024 by 1024 image with eight reference images on an Nvidia H800 went from 250.3 seconds down to 37.4 seconds\u2014that's a 6.70x speedup in that test. Now, I always tell you to read the fine print. There are no independent third-party reproductions of that exact speedup yet, benchmark rankings vary depending on the leaderboard, and the weights use the Qwen Research License rather than Apache 2.0, meaning commercial deployments need a separate license or cloud APIs. Still, if you're building visual pipelines, this is a serious architecture update to keep on your radar.",
     "id": "q8v3n6t1",
     "category": "AI",
     "companies": [
@@ -33,7 +35,9 @@
       "Nvidia"
     ],
     "people": [],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/q8v3n6t1.png",
+    "image_prompt": "Futuristic newsroom scene: a sleek AI chip and holographic pipeline of multi-image editing converging into one vivid 1024\u00d71024 grid, faint RGBA transparency layers (color channels outlined), dynamic motion blur implying \u201cspeedup,\u201d cool blue lighting, photoreal, ultra-detailed, cinematic, no text, no logos."
   },
   {
     "date": "2026-12-14",
@@ -52,7 +56,9 @@
     "people": [
       "Alexis"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/v4c8b2m9.png",
+    "image_prompt": "Realistic newsroom photo: Moroccan tech team in bright modern office, large curved display shows abstract waveforms and language icons (no text), Moroccan flag colors in lighting, servers and cables in foreground, journalists observing, futuristic yet credible atmosphere, high detail, natural skin tones, shallow depth of field."
   },
   {
     "date": "2026-12-14",
@@ -61,7 +67,7 @@
     "title": "Brain Headbands Reveal What Happens When Students Open AI Chatbots!",
     "summary": "Preliminary findings from an ongoing Georgetown University creativity study show high-school freshmen wearing alpha-wave headbands often lose their internal-focus rain audio cue when they open an AI chatbot. Researchers say this points to a shift from inward reflection toward external engagement, though the work is ongoing and not yet peer-reviewed.",
     "engagement": "High",
-    "raw_text": "So check this out, because if you use AI chatbots to brainstorm or study, this hits close to home. Georgetown neuroscientist Adam Green shared early observations from an ongoing creativity study with high-school freshmen wearing alpha-wave brain-tracking headbands. When the students are in an inward, focused state, the headband plays rain audio—and when they open an AI chatbot, that rain sound frequently stops. Here's the wild part: stopping the rain signal points to a measurable shift away from quiet, inward ideation toward external back-and-forth engagement. Now, let's be clear—this is an ongoing study, not a finished peer-reviewed paper, so we can't claim long-term learning damage just from this alone. Still, for teachers, parents, and creators, it gives real brain-wave context to a question we all ask: when we let AI jump in right away, are we cutting short the quiet mental incubation where creative ideas often brew? I'd love to know how you balance brainstorming solo versus using AI.",
+    "raw_text": "So check this out, because if you use AI chatbots to brainstorm or study, this hits close to home. Georgetown neuroscientist Adam Green shared early observations from an ongoing creativity study with high-school freshmen wearing alpha-wave brain-tracking headbands. When the students are in an inward, focused state, the headband plays rain audio\u2014and when they open an AI chatbot, that rain sound frequently stops. Here's the wild part: stopping the rain signal points to a measurable shift away from quiet, inward ideation toward external back-and-forth engagement. Now, let's be clear\u2014this is an ongoing study, not a finished peer-reviewed paper, so we can't claim long-term learning damage just from this alone. Still, for teachers, parents, and creators, it gives real brain-wave context to a question we all ask: when we let AI jump in right away, are we cutting short the quiet mental incubation where creative ideas often brew? I'd love to know how you balance brainstorming solo versus using AI.",
     "id": "g5r2w9y4",
     "category": "Science",
     "companies": [
@@ -70,7 +76,9 @@
     "people": [
       "Adam Green"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/g5r2w9y4.png",
+    "image_prompt": "Realistic photojournalism: Georgetown University lab, high-school freshmen with sleek alpha-wave EEG headbands, focused faces, subtle glowing brain-wave HUD overlays, rain sound cue implied by drifting mist droplets near ears; split composition shows quiet inward posture vs distracted outward attention, dramatic newsroom lighting, high detail, no text."
   },
   {
     "date": "2026-12-14",
@@ -79,7 +87,7 @@
     "title": "South Korea Launches a Free National AI to Rival ChatGPT!",
     "summary": "South Korea's Ministry of Science and ICT unveiled 'AI for All,' a free, government-backed suite of domestic AI assistants launching December 15 across phone calls, SMS, television, and KakaoTalk via SK Telecom, KT, and Kakao. Officials claim roughly 90% of paid foreign AI performance and kicked off a 16-day public trial, though independent benchmarks and methodology details remain under scrutiny.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge if you watch how countries compete in the AI race. South Korea just unveiled 'AI for All,' a free, state-backed suite of homegrown AI assistants launching December 15 as a domestic alternative to foreign tools like ChatGPT. Instead of building just one bot, Seoul partnered with SK Telecom, KT, and Kakao—bringing tools like A., eeumcube, and Dr. TalkTalk into voice calls, TV, and KakaoTalk to help with benefits claims, rail bookings, and certificates. Here's the wild part: Science Minister Bae Kyung-hoon said the domestic systems hit around 90% of paid foreign AI performance and set up a 16-day public trial from December 15 to 30. At the same time, reporting noted the ministry didn't publish the methodology behind that 90% figure, and outside benchmarks put the local models behind top frontier rivals. Even so, baking AI straight into everyday messaging and civic tasks gives it instant reach. Would you use a free government-backed AI assistant?",
+    "raw_text": "Honestly, this is huge if you watch how countries compete in the AI race. South Korea just unveiled 'AI for All,' a free, state-backed suite of homegrown AI assistants launching December 15 as a domestic alternative to foreign tools like ChatGPT. Instead of building just one bot, Seoul partnered with SK Telecom, KT, and Kakao\u2014bringing tools like A., eeumcube, and Dr. TalkTalk into voice calls, TV, and KakaoTalk to help with benefits claims, rail bookings, and certificates. Here's the wild part: Science Minister Bae Kyung-hoon said the domestic systems hit around 90% of paid foreign AI performance and set up a 16-day public trial from December 15 to 30. At the same time, reporting noted the ministry didn't publish the methodology behind that 90% figure, and outside benchmarks put the local models behind top frontier rivals. Even so, baking AI straight into everyday messaging and civic tasks gives it instant reach. Would you use a free government-backed AI assistant?",
     "id": "k3z7x1h6",
     "category": "AI",
     "companies": [
@@ -93,7 +101,9 @@
       "Bae Kyung-hoon",
       "Daniel Carter"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/k3z7x1h6.png",
+    "image_prompt": "Realistic newsroom photo style: South Korea\u2019s modern Seoul skyline at dusk with subtle AI hologram overlays, sleek government building silhouette, and a diverse group of citizens holding smartphones. Warm media lighting, cinematic depth of field, high detail, no text, no logos, newsworthy mood."
   },
   {
     "date": "2026-12-14",
@@ -102,7 +112,7 @@
     "title": "Huawei Puts Open MCP & A2A Interfaces Into Autonomous Networks!",
     "summary": "At GITEX GLOBAL 2026's Smart Campus Forum, Huawei debuted its Stellar AI Autonomous Driving Network Solution with open Model Context Protocol (MCP) and Agent-to-Agent (A2A) interfaces. The architecture combines IP network upgrades and network-element intelligence so external AI agents can interact with network operations.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you follow how AI agents are moving from chat windows straight into real infrastructure. Huawei introduced its Stellar AI Autonomous Driving Network Solution at GITEX GLOBAL 2026's Smart Campus Forum, pairing IP network upgrades and network-element intelligence with open MCP and A2A interfaces. Here's the wild part: exposing Model Context Protocol and Agent-to-Agent hooks inside networking gear means external AI orchestration systems can talk to and automate network functions more directly instead of treating routing and campus infrastructure as a disconnected black box. It's a very clear sign that telecom and enterprise network vendors are building for multi-agent workflows where software agents monitor, configure, and troubleshoot systems automatically. While the release focuses on enterprise and campus networking rather than consumer gadgets, standardizing open agent protocols at the infrastructure layer is a big deal for automated IT operations. Curious—do you trust autonomous agents managing core network infrastructure?",
+    "raw_text": "So check this out if you follow how AI agents are moving from chat windows straight into real infrastructure. Huawei introduced its Stellar AI Autonomous Driving Network Solution at GITEX GLOBAL 2026's Smart Campus Forum, pairing IP network upgrades and network-element intelligence with open MCP and A2A interfaces. Here's the wild part: exposing Model Context Protocol and Agent-to-Agent hooks inside networking gear means external AI orchestration systems can talk to and automate network functions more directly instead of treating routing and campus infrastructure as a disconnected black box. It's a very clear sign that telecom and enterprise network vendors are building for multi-agent workflows where software agents monitor, configure, and troubleshoot systems automatically. While the release focuses on enterprise and campus networking rather than consumer gadgets, standardizing open agent protocols at the infrastructure layer is a big deal for automated IT operations. Curious\u2014do you trust autonomous agents managing core network infrastructure?",
     "id": "h9j4d6s2",
     "category": "Hardware",
     "companies": [
@@ -111,7 +121,9 @@
     "people": [
       "Wang Hui"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/h9j4d6s2.png",
+    "image_prompt": "Photorealistic news photo: a Huawei booth at GITEX Global 2026 Smart Campus Forum, glowing holographic city map and autonomous driving network diagram, engineers in suits observing a central server rack, subtle neural-network light trails, modern tech mood, cinematic lighting, ultra-detailed, realistic, no text."
   },
   {
     "date": "2026-12-14",
@@ -120,7 +132,7 @@
     "title": "Azure Storage Outage Hits 35+ Regions and Grounds 287 IndiGo Flights!",
     "summary": "A Microsoft Azure Storage outage starting December 13 at 17:30 UTC across more than 35 regions on five continents cascaded into dependent services including VMs, SQL Database, Key Vault, and Web Apps. Microsoft blamed a faulty RDAgent host update rather than a cyberattack, while IndiGo cancelled 287 flights, affecting over 51,000 passengers.",
     "engagement": "High",
-    "raw_text": "So check this out, because one bad software update just rippled across five continents and grounded hundreds of flights. Microsoft Azure Storage got hit by a major outage starting December 13 at 17:30 UTC across more than 35 regions, knocking out or affecting VMs, Cosmos DB, SQL Database, Key Vault, Web Apps, and other services. Here's the wild part: this wasn't hackers—Microsoft traced it to a faulty update in its RDAgent host component. And the real-world impact was massive: Indian airline IndiGo had to cancel 287 flights, disrupting travel for more than 51,000 passengers. Honestly, this is huge as a reminder of how fragile modern cloud dependencies can be. Even when you spread workloads across regions, a single host-agent rollout issue can create a huge domino effect when millions of people rely on connected systems. Have you ever had a flight or app break during a major cloud outage?",
+    "raw_text": "So check this out, because one bad software update just rippled across five continents and grounded hundreds of flights. Microsoft Azure Storage got hit by a major outage starting December 13 at 17:30 UTC across more than 35 regions, knocking out or affecting VMs, Cosmos DB, SQL Database, Key Vault, Web Apps, and other services. Here's the wild part: this wasn't hackers\u2014Microsoft traced it to a faulty update in its RDAgent host component. And the real-world impact was massive: Indian airline IndiGo had to cancel 287 flights, disrupting travel for more than 51,000 passengers. Honestly, this is huge as a reminder of how fragile modern cloud dependencies can be. Even when you spread workloads across regions, a single host-agent rollout issue can create a huge domino effect when millions of people rely on connected systems. Have you ever had a flight or app break during a major cloud outage?",
     "id": "a6f9l3p8",
     "category": "Business",
     "companies": [
@@ -128,7 +140,9 @@
       "IndiGo"
     ],
     "people": [],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/a6f9l3p8.png",
+    "image_prompt": "Breaking-news photo style: dramatic global network map with glowing Azure data nodes across five continents, stormy outage dark clouds, subtle red fault icons, silhouettes of datacenter racks and server lights flickering; distant airport tarmac with grounded aircraft and anxious travelers, tense atmosphere, ultra-realistic, high detail."
   },
   {
     "date": "2026-12-14",
@@ -137,7 +151,7 @@
     "title": "Meta Outage Disrupts WhatsApp Cloud API, Ads Manager & Messaging!",
     "summary": "Meta experienced an hours-long disruption early on December 14 affecting WhatsApp, Facebook, Instagram, and Messenger across India and other markets, interrupting media sharing, voice calls, and WhatsApp Cloud API messaging. Meta also confirmed issues with Facebook Ads Manager and Ads Reporting before rolling out a fix for the WhatsApp Cloud API.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge for anyone running a business on WhatsApp or Meta ads right now. Early on December 14, Meta went through an hours-long outage hitting WhatsApp, Facebook, Instagram, and Messenger across India and several other countries. People ran into trouble sending media and documents or making WhatsApp voice calls. Here's the wild part: it wasn't just regular users feeling the pain—Meta confirmed disruptions to WhatsApp Cloud API message sending along with Facebook Ads Manager and Ads Reporting, though ad delivery itself didn't report known issues. Meta later rolled out a fix for the WhatsApp Cloud API disruption, and there was also a brief spike in AWS outage reports tracked by Instatus during that window without an AWS incident post. When a single platform powers both customer chats and ad workflows, even a few hours of downtime can seriously stall daily operations. Did you notice messaging or ad tools glitching today?",
+    "raw_text": "Honestly, this is huge for anyone running a business on WhatsApp or Meta ads right now. Early on December 14, Meta went through an hours-long outage hitting WhatsApp, Facebook, Instagram, and Messenger across India and several other countries. People ran into trouble sending media and documents or making WhatsApp voice calls. Here's the wild part: it wasn't just regular users feeling the pain\u2014Meta confirmed disruptions to WhatsApp Cloud API message sending along with Facebook Ads Manager and Ads Reporting, though ad delivery itself didn't report known issues. Meta later rolled out a fix for the WhatsApp Cloud API disruption, and there was also a brief spike in AWS outage reports tracked by Instatus during that window without an AWS incident post. When a single platform powers both customer chats and ad workflows, even a few hours of downtime can seriously stall daily operations. Did you notice messaging or ad tools glitching today?",
     "id": "t2n7b5x1",
     "category": "Business",
     "companies": [
@@ -150,7 +164,9 @@
       "Instatus"
     ],
     "people": [],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/t2n7b5x1.png",
+    "image_prompt": "Breaking news style illustration: global cloud network with fractured signal lines, subtle red alert glow over stacked app icons (WhatsApp/Facebook/Instagram/Messenger), blurred server racks, India night skyline silhouette in background, dramatic lighting and urgency, photorealistic, high contrast, no text."
   },
   {
     "date": "2026-12-14",
@@ -159,7 +175,7 @@
     "title": "Hackers Exploit Critical Vite Bug to Steal AI Coding Agent Keys!",
     "summary": "Attackers are actively exploiting CVE-2026-140097 (CVSS 9.1), a recently patched improper escaping bug in Vite servers exposed over the network, to plant backdoors on developer machines. The attacks target credentials and tokens for AI coding tools including Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you code with AI agents on your local machine. Attackers are actively exploiting a critical Vite vulnerability—CVE-2026-140097, rated 9.1—to drop backdoors on developer workstations when Vite dev servers are exposed to the network via host settings. Here's the wild part: instead of stopping at classic cloud keys, these attacks specifically hunt for tokens and credentials tied to AI coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. Think about why attackers love those targets—an AI coding agent often has wide read-and-write access to your codebase plus high-limit API access. Even though a patch exists, leaving dev servers exposed or running unpatched versions turns a convenience setup into a prime entry point. If you use AI coding assistants every day, updating your dev tools and checking network bindings is an easy win.",
+    "raw_text": "So check this out if you code with AI agents on your local machine. Attackers are actively exploiting a critical Vite vulnerability\u2014CVE-2026-140097, rated 9.1\u2014to drop backdoors on developer workstations when Vite dev servers are exposed to the network via host settings. Here's the wild part: instead of stopping at classic cloud keys, these attacks specifically hunt for tokens and credentials tied to AI coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. Think about why attackers love those targets\u2014an AI coding agent often has wide read-and-write access to your codebase plus high-limit API access. Even though a patch exists, leaving dev servers exposed or running unpatched versions turns a convenience setup into a prime entry point. If you use AI coding assistants every day, updating your dev tools and checking network bindings is an easy win.",
     "id": "c9m4k8q2",
     "category": "AI",
     "companies": [
@@ -171,7 +187,9 @@
     "people": [
       "Ravie Lakshmanan"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/c9m4k8q2.png",
+    "image_prompt": "Cinematic cybercrime news photo: dim server room, glowing network cables, blurred hacker silhouette, digital glitch overlays, warning light haze, a developer laptop with fractured screen, shadowy code fragments forming an abstract key, ominous blue-red lighting, high detail, realistic."
   },
   {
     "date": "2026-12-14",
@@ -180,7 +198,7 @@
     "title": "Jensen Huang Takes a $1 Salary as Nvidia Faces Governance Storm!",
     "summary": "Nvidia faces mounting governance and legal scrutiny following Jensen Huang's November reinstatement after an 11-day resignation tied to conduct rules and a roughly $189 million stock forfeiture, alongside disclosures cutting his base salary to $1 through fiscal 2028. Nvidia has also delayed its Form 10-Q, flagged internal financial control weaknesses, and faces shareholder litigation.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge—Jensen Huang's base salary at Nvidia was cut to $1 through fiscal 2028 amid a massive wave of governance and legal pressure. Following his reinstatement in late November after an 11-day resignation linked to code-of-conduct and conflict-of-interest issues—where he forfeited roughly $189 million in unvested stock awards—Nvidia disclosed the $1 salary with no cash bonuses or new equity grants through FY28. Here's the wild part: the fallout also includes congressional testimony around alleged chip diversions to China via Singapore-based Megaspeed, a delayed Form 10-Q, material weaknesses in internal financial reporting controls, and shareholder lawsuits. Seeing that level of internal control and legal turbulence around one of the most talked-about tech companies on earth is wild. How do you think all this governance drama affects confidence in big AI hardware leaders?",
+    "raw_text": "Honestly, this is huge\u2014Jensen Huang's base salary at Nvidia was cut to $1 through fiscal 2028 amid a massive wave of governance and legal pressure. Following his reinstatement in late November after an 11-day resignation linked to code-of-conduct and conflict-of-interest issues\u2014where he forfeited roughly $189 million in unvested stock awards\u2014Nvidia disclosed the $1 salary with no cash bonuses or new equity grants through FY28. Here's the wild part: the fallout also includes congressional testimony around alleged chip diversions to China via Singapore-based Megaspeed, a delayed Form 10-Q, material weaknesses in internal financial reporting controls, and shareholder lawsuits. Seeing that level of internal control and legal turbulence around one of the most talked-about tech companies on earth is wild. How do you think all this governance drama affects confidence in big AI hardware leaders?",
     "id": "n1w8v5z7",
     "category": "Business",
     "companies": [
@@ -192,7 +210,9 @@
       "Jensen Huang",
       "Tim Teter"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/n1w8v5z7.png",
+    "image_prompt": "Realistic high-quality news photo: Nvidia CEO Jensen Huang in a corporate lobby, tense expression, suit under cool newsroom lighting; background shows blurred boardroom screens and red governance warning icons as abstract shapes; dramatic shadows, muted tones, sense of legal scrutiny."
   },
   {
     "date": "2026-12-14",
@@ -201,7 +221,7 @@
     "title": "Quantum Startup QuamCore Raises $34M With a 1-Million-Qubit Dream!",
     "summary": "Israeli superconducting quantum computing startup QuamCore raised $34 million in Series A-1 funding led by Aleph to advance superconducting qubit chips, cryogenic control electronics, and 3D packaging toward a 128-qubit milestone by late 2027 and a long-term one-million-qubit cryostat vision. Israel also advanced QuamCore and 11 other bidders in its Project Nexus quantum tender.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you love futuristic hardware bets. QuamCore, a superconducting quantum computing startup out of Israel, just raised $34 million in Series A-1 funding led by Aleph, bringing its reported funding total to around $69 million when combining private money and Israel Innovation Authority support. Here's the wild part: they're working on superconducting qubit chips, cryogenic control electronics, and 3D packaging with a near-term target of a 128-qubit demo by late 2027—and a huge long-term ambition of packing one million qubits inside a single cryostat. On top of that, Israel moved QuamCore along with eleven other bidders, including IBM and D-Wave Quantum, into the next stage of its Project Nexus quantum initiative. Quantum hardware still has tough engineering hurdles ahead, so a million qubits is an ambitious long-term stretch, not tomorrow morning. Still, watching how startups tackle scaling inside a cryostat is fascinating.",
+    "raw_text": "So check this out if you love futuristic hardware bets. QuamCore, a superconducting quantum computing startup out of Israel, just raised $34 million in Series A-1 funding led by Aleph, bringing its reported funding total to around $69 million when combining private money and Israel Innovation Authority support. Here's the wild part: they're working on superconducting qubit chips, cryogenic control electronics, and 3D packaging with a near-term target of a 128-qubit demo by late 2027\u2014and a huge long-term ambition of packing one million qubits inside a single cryostat. On top of that, Israel moved QuamCore along with eleven other bidders, including IBM and D-Wave Quantum, into the next stage of its Project Nexus quantum initiative. Quantum hardware still has tough engineering hurdles ahead, so a million qubits is an ambitious long-term stretch, not tomorrow morning. Still, watching how startups tackle scaling inside a cryostat is fascinating.",
     "id": "u7p3r9d4",
     "category": "Science",
     "companies": [
@@ -222,7 +242,9 @@
       "Mohib Ur Rehman",
       "Ghita Khalfaoui"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/u7p3r9d4.png",
+    "image_prompt": "Photorealistic scene of an Israeli quantum lab: sleek superconducting qubit chip on a cryogenic stage, glowing blue laser lines, intricate cryostat tubing and cryogenic control electronics, modern 3D packaging close-up, engineers in soft focus, futuristic newsroom mood, cinematic lighting, ultra-detailed."
   },
   {
     "date": "2026-12-14",
@@ -231,7 +253,7 @@
     "title": "World Leaders Press OpenAI, Anthropic & Google CEOs on Cyberattacks!",
     "summary": "On the sidelines of the G20 summit in Miami, leaders from Australia, Canada, Germany, and Mexico met on December 13 with Sam Altman, Dario Amodei, and Sundar Pichai to push for defenses against AI-accelerated cyberattacks. Australian Prime Minister Anthony Albanese urged the AI executives to act as a solution rather than an accelerant and called for human oversight.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge—top leaders from Australia, Canada, Germany, and Mexico sat down with the CEOs of OpenAI, Anthropic, and Google around the G20 summit in Miami to press them on AI-driven cyberattacks. After a wave of cyberattacks hit major Australian organizations and a government department in the prior week, Prime Minister Anthony Albanese told the tech chiefs to 'be a solution, not an accelerant' and pushed for human oversight. Here's the wild part: you've got Sam Altman, Dario Amodei, and Sundar Pichai in the room as governments demand stronger cyber defenses, while US officials signaled semiconductor export controls remain firm ahead of a Trump-Xi meeting. That tension between pushing AI forward fast and locking down cyber risks is only getting louder globally. Do you think voluntary commitments from AI labs are enough against AI-powered cyber threats, or will governments force stricter rules?",
+    "raw_text": "Honestly, this is huge\u2014top leaders from Australia, Canada, Germany, and Mexico sat down with the CEOs of OpenAI, Anthropic, and Google around the G20 summit in Miami to press them on AI-driven cyberattacks. After a wave of cyberattacks hit major Australian organizations and a government department in the prior week, Prime Minister Anthony Albanese told the tech chiefs to 'be a solution, not an accelerant' and pushed for human oversight. Here's the wild part: you've got Sam Altman, Dario Amodei, and Sundar Pichai in the room as governments demand stronger cyber defenses, while US officials signaled semiconductor export controls remain firm ahead of a Trump-Xi meeting. That tension between pushing AI forward fast and locking down cyber risks is only getting louder globally. Do you think voluntary commitments from AI labs are enough against AI-powered cyber threats, or will governments force stricter rules?",
     "id": "e2s6g8k5",
     "category": "AI",
     "companies": [
@@ -250,6 +272,8 @@
       "Ben Doherty",
       "Patrick Commins"
     ],
-    "created_at": "2026-12-14T22:31:00+05:30"
+    "created_at": "2026-12-14T22:31:00+05:30",
+    "image_url": "images/15_12_26/e2s6g8k5.png",
+    "image_prompt": "Photorealistic news photo at G20 Miami sidelines: four leaders in suits with Sam Altman, Dario Amodei, and Sundar Pichai seated/standing in a conference area. City skyline, warm evening light, tense security vibe, press cameras, flags blurred, natural skin tones, shallow depth of field, ultra high detail, no text."
   }
 ]
