@@ -1,0 +1,277 @@
+[
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 1,
+    "title": "Top AI Firms Are 8x Ahead—And Agents Now Drive 76% of Output!",
+    "summary": "OpenAI released telemetry showing that top ChatGPT Enterprise customers generated 8.1 times more output tokens per active user than typical corporate accounts in November 2026. Over the same six-month span, agentic tools—ChatGPT Work, Codex, and Dots—rose from 38% to 76% of all enterprise output tokens.",
+    "engagement": "High",
+    "raw_text": "So check this out, because the gap between companies using AI right now is getting wild. OpenAI just dropped new enterprise numbers showing that their top 10 percent of ChatGPT Enterprise customers generated 8.1 times as many output tokens per active user as typical corporate accounts back in November. Honestly, this is huge because back in May that gap was 4.9 times, so it is widening fast. Even crazier, agentic tools like ChatGPT Work, Codex, and Dots jumped from 38 percent to 76 percent of all enterprise output tokens in just six months, passing 50 percent in every single industry they tracked. We are talking about BNY cutting legal review time by 75 percent while frontier teams run software and web agents seven times more regularly. Now, here's the wild part: analysts warn that long-running background agents pump out way more tokens than quick chat prompts, so raw token counts do not automatically equal real financial ROI. Still, if you are not experimenting with AI agents yet, you can already see who is pulling ahead.",
+    "id": "a7x9k2m4p8",
+    "category": "AI",
+    "companies": [
+      "OpenAI",
+      "BNY",
+      "MLQ.ai",
+      "ExplainX"
+    ],
+    "people": [],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 2,
+    "title": "AI Boosts Productivity +6% Without Killing Jobs Yet—Except CS Majors?",
+    "summary": "Anthropic published its December 2026 Undercurrents economic report showing that the most AI-exposed quartile of US industries posted 6 percentage points faster annual labor productivity growth since 2025 without a visible jump in unemployment. At the same time, four-year US college enrollment in computing majors has dropped nearly 20% from its 2024 peak.",
+    "engagement": "Medium",
+    "raw_text": "Honestly, this is huge if you care about where tech jobs and productivity are actually heading. Anthropic just put out its December 2026 Undercurrents report, pairing Claude usage data with US labor numbers, and found that the most AI-exposed US industries grew labor productivity 6 percentage points faster per year since 2025. Yet across the broader economy, unemployment is sitting around 4.0 percent without a sudden jobs shock in the data. Here's the wild part: four-year US college enrollment in computing majors is down nearly 20 percent from its 2024 peak, and only 49 percent of employees expect AI to raise their pay compared to 78 percent of business owners. Inside Claude Code, software sessions even dipped from 56 percent in May to 45 percent in October while document and analysis work grew. We are seeing real productivity gains alongside shifting skill pipelines, though Anthropic notes AI is not the only factor behind the industry gap.",
+    "id": "b3n8q5w1z6",
+    "category": "Business",
+    "companies": [
+      "Anthropic",
+      "US Census Bureau",
+      "Current Population Survey"
+    ],
+    "people": [
+      "Russell Legate-Yang",
+      "Eva Lyubich",
+      "Ryan Heller",
+      "Maxim Massenkoff",
+      "Peter McCrory",
+      "Hobijn"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 2,
+    "title": "Google Studied 60M AI Chats: 90% Are Outside Work!",
+    "summary": "Google released its AI & Economy ATLAS 2.0 study analyzing 60 million interactions across 151 countries and found that nine out of ten Gemini interactions happen outside of work. While workplace prompts span occupations representing over 90% of global employment—including skilled manual trades—just 12% of detailed work activities drive 73% of work AI usage.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, because Google just analyzed 60 million interactions across 151 countries in its ATLAS 2.0 study and the habits are super interesting. First, nine out of ten Gemini interactions actually happen outside of work—people are using AI for everyday life and chores, not just spreadsheets. Here's the wild part: on the work side, conversational AI reaches occupations covering more than 90 percent of global employment, and skilled manual trades like electricians and mechanics account for nearly 10 percent of work queries for diagnostics and planning. Yet actual task coverage is still pretty narrow, with just 12 percent of detailed work activities driving 73 percent of work-related AI use. We also see adults aged 18 to 34 adopting AI at twice the rate of people aged 45 to 64, while mobile users outside OECD countries lean 1.3 times more on multimodal prompts. It shows AI is everywhere at a surface level, even if full job automation is still narrow.",
+    "id": "c6v2r9t4y8",
+    "category": "AI",
+    "companies": [
+      "Google",
+      "Fortune",
+      "Unite.AI"
+    ],
+    "people": [
+      "Zanna Iscenko",
+      "Anu Madgavkar"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 4,
+    "title": "OpenAI Drops GPT-6.3 Astra at 4x Lower Cost Than Rival!",
+    "summary": "OpenAI introduced GPT-6.3 Astra, debuting at number two on Artificial Analysis's intelligence leaderboard—one point behind Anthropic's Claude Fable 5.2 while running at roughly one-quarter the cost. It also led the ATLAS-Finance-AA investment banking benchmark with a 29.3% full pass rate and a 73.6% average rubric score.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge for anyone watching the model price and performance war right now. OpenAI just launched GPT-6.3 Astra and it landed at number two on Artificial Analysis's intelligence leaderboard, sitting just one point behind Anthropic's Claude Fable 5.2 while costing roughly a quarter as much to run. So check this out: cutting inference cost by about four times while staying right near the top is massive when multi-step AI agents burn through tons of tokens. On the new ATLAS-Finance-AA investment banking modeling benchmark, GPT-6.3 Astra took the top spot with a 29.3 percent full pass rate and a 73.6 percent average rubric score across 100 tasks. Here's the wild part, though: a 29.3 percent strict pass rate means autonomous agents still fail more than two-thirds of end-to-end banking tests, and reliability questions are still front and center. We are getting smarter, cheaper models fast, yet full autonomy still has plenty of rough edges.",
+    "id": "d9m4k7j2h5",
+    "category": "AI",
+    "companies": [
+      "OpenAI",
+      "Anthropic",
+      "Artificial Analysis",
+      "Handshake AI",
+      "TMC Insight",
+      "AI Weekly"
+    ],
+    "people": [
+      "Rich Tehrani"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 4,
+    "title": "OpenAI Rules Out Autonomous Recursive AI Self-Improvement!",
+    "summary": "OpenAI formally announced it will not pursue fully autonomous recursive AI self-improvement where systems independently design, train, and deploy successive model generations without human review. The company pledged to invest in interpretability research and benchmarks to ensure humans retain oversight and evaluation capacity.",
+    "engagement": "High",
+    "raw_text": "So check this out, because OpenAI just made a major safety pledge about where frontier AI development stops. They formally ruled out pursuing fully autonomous recursive AI self-improvement—meaning AI systems building, training, and deploying whole new generations of themselves without human review. OpenAI's Head of Alignment Kai Chen and the company warned that leaning too hard on automated self-improvement could erode our ability as humans to judge decisions and steer progress. Honestly, this is huge because it brings OpenAI's stated alignment stance closer to Anthropic CEO Dario Amodei's frontier pacing ideas. Here's the wild part: OpenAI is simultaneously talking up persistent, background-running agentic enterprises in 2027, so people are going to watch closely how strict human approval gates work in practice. We are seeing big promises on human control right as autonomous workflows scale up.",
+    "id": "e2p7s3f9g1",
+    "category": "AI",
+    "companies": [
+      "OpenAI",
+      "Anthropic",
+      "Asian News International",
+      "Economic Times CFO Tech",
+      "The Hindu BusinessLine"
+    ],
+    "people": [
+      "Kai Chen",
+      "Dario Amodei"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 4,
+    "title": "Apple Is Now Assembling Mac minis in Houston, Texas!",
+    "summary": "Apple began final assembly and US shipments of M4 and M4 Pro Mac mini desktops at its Houston, Texas facility, marking the first US assembly of the Mac mini line with deliveries starting next week. The expansion doubles the Houston facility's footprint alongside Apple AI server production as part of its $600 billion US investment plan through 2029.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge if you love compact desktop hardware or follow US manufacturing moves. Apple just kicked off final assembly and US shipments of its M4 and M4 Pro Mac mini desktops out of Houston, Texas, with customer deliveries starting next week. So check this out: this is the first time the Mac mini line has been assembled in the US, and it doubles the size of the Houston site where Apple already started shipping AI servers for its data centers. Apple positions the Mac mini as a go-to desktop for always-on agentic computing as part of its $600 billion US investment pledge through 2029. Here's the wild part: Apple notes that Houston handles final assembly using globally sourced chips, memory, and components, and Mac mini specs and prices stay the same for now. We get to see real desktop hardware rolling off a US line, even while global supply chains stay tightly woven in.",
+    "id": "f5w8x1c4v7",
+    "category": "Hardware",
+    "companies": [
+      "Apple",
+      "CNBC",
+      "Techmeme",
+      "ExplainX"
+    ],
+    "people": [
+      "John Ternus"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 5,
+    "title": "Apple Pulls Watch AI Features Over Privacy Backlash—Plus Selfie Sing!",
+    "summary": "Apple pulled Siri Recap and Live Rewind from the public watchOS 27.3 release on December 14 following privacy reporting on capturing bystanders' speech, early transcription errors, and a New Hampshire Attorney General review, keeping them in beta on Apple Watch Series 12 and Ultra 4. Separately, Apple launched Apple Music Selfie Sing on December 15 and seeded the first macOS Golden Gate 27.4 developer beta.",
+    "engagement": "High",
+    "raw_text": "So check this out, because Apple had a massive rollercoaster day on wearables and software. First, Apple pulled two headline Audio Intelligence features—Siri Recap and Live Rewind—from the public watchOS 27.3 rollout after a 404 Media report showed bystanders' speech getting picked up, testers saw glitches like TikTok audio summarized as conversations, and the New Hampshire Attorney General opened a review. Here's the wild part: they are staying in beta on Apple Watch Series 12 and Ultra 4, proving that hardware enclaves and fast deletion do not automatically settle privacy pushback on always-listening watches. On the lighter side, Apple launched Apple Music Selfie Sing for video karaoke on Apple TV 4K using iPhone 16 Pro and newer models, and dropped the first macOS Golden Gate 27.4 developer beta. We are getting fun new features alongside serious privacy growing pains.",
+    "id": "g8q1z4n6m2",
+    "category": "Mobile",
+    "companies": [
+      "Apple",
+      "404 Media",
+      "MacRumors",
+      "Wareable",
+      "TechRadar",
+      "AI Weekly",
+      "AppleInsider",
+      "MacTech"
+    ],
+    "people": [
+      "Juli Clover",
+      "Becky Scarrott"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 5,
+    "title": "Modal Launches Serverless Windows Sandboxes for AI Agents!",
+    "summary": "Cloud infrastructure startup Modal opened public beta access to Modal Windows Sandboxes, providing a serverless Windows execution layer with Memory Snapshots, custom images, and integrations for Volumes, Secrets, and Outbound Policies. The release targets autonomous coding, software QA, and computer-use agents running Windows-native software.",
+    "engagement": "Medium",
+    "raw_text": "Honestly, this is huge for developers building AI agents that actually have to click around or test inside Windows. Modal just opened a public beta for Modal Windows Sandboxes, bringing a serverless Windows execution layer with Memory Snapshots, custom images, and built-in controls for secrets, volumes, and outbound policies. So check this out: for a long time, AI agent sandboxes have mostly lived in Linux containers, which creates a huge headache when you need to test or run Windows-native apps. Instead of spinning up heavy traditional cloud VMs, Modal is aiming at fast serverless Windows environments for coding agents, software QA, and computer-use workflows. Here's the wild part: as agents move from just writing code to operating full desktop software stacks, infrastructure tools like this become the backbone. We are seeing agent infrastructure catch up to real enterprise software environments.",
+    "id": "h1k5j9l3p7",
+    "category": "AI",
+    "companies": [
+      "Modal",
+      "Futurum Group"
+    ],
+    "people": [],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 6,
+    "title": "SuperQ Debuts ChatQLM 3.0 as AI Meets Quantum Computing!",
+    "summary": "Quantum computing company SuperQ introduced ChatQLM 3.0, a platform that connects AI language models with quantum computing workflows. The launch aligns with quantum machine learning research exploring how AI and data science techniques help quantum systems learn from noisy and limited datasets.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, because quantum computing and AI are crossing paths again with SuperQ's ChatQLM 3.0 launch. SuperQ rolled out ChatQLM 3.0 to integrate AI language models directly into quantum computing workflows, arriving right alongside research on helping quantum systems learn from noisy, limited data. Here's the wild part: quantum hardware is notoriously sensitive to noise and messy real-world inputs, so pairing AI models and data science with quantum workflows is an intriguing direction to watch. Now, early summaries did not lay out detailed technical benchmarks for ChatQLM 3.0 yet, so we should keep expectations grounded and wait for deeper hands-on proof. Still, whenever someone connects conversational AI interfaces to quantum workflows, it sparks curiosity about how accessible quantum experimentation could become. We will keep an eye on real-world results as more details come out.",
+    "id": "j4t8r2y6u9",
+    "category": "Science",
+    "companies": [
+      "SuperQ",
+      "Quantum Zeitgeist",
+      "The Neuron"
+    ],
+    "people": [],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 6,
+    "title": "AI Hacking Tool ARTEX Hit 80+ US Gov Servers in Hours!",
+    "summary": "Security researchers reported that Chinese-speaking attackers used ARTEX, an open-source Go-based multi-agent AI penetration testing framework, to mass-exploit the NemesIIS flaw (CVE-2026-142748) across 80 to 81 US government servers in under 13 hours and reach ransomware deployment within 22 hours. Defenders warned that even patched ASP.NET servers face ViewState forgery risks unless admins reboot and rotate machineKeys, while end-of-support Windows Server 2012 hosts require isolation or rebuilding.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge—and pretty scary—if you follow cybersecurity right now. Researchers say attackers used ARTEX, an open-source Go-based multi-agent AI framework, to exploit the NemesIIS flaw (CVE-2026-142748) in classic ASP.NET across 80 to 81 US government servers in under 13 hours, reaching Sorry ransomware within 22 hours. So check this out: Microsoft patched the flaw on December 8, yet exploitation took off within hours, with broader scans spotting thousands of vulnerable servers and targets including federal, state, and municipal systems. Here's the wild part: defenders warn that simply patching is not always enough—admins also need to reboot and rotate ASP.NET machineKeys against ViewState forgery, and unpatched Windows Server 2012 systems need isolation or rebuilding. Researchers also note logs show reconnaissance and webshell attempts rather than confirmed deep breaches on every listed host. We are seeing AI-driven attack tooling move at blistering speed.",
+    "id": "k7b3n6m9x2",
+    "category": "Security",
+    "companies": [
+      "Microsoft",
+      "OpenAI",
+      "Searchlight Cyber",
+      "SOCRadar",
+      "InfraWatch",
+      "Huntress",
+      "Hudson Rock",
+      "CISO Platform",
+      "CISO Series",
+      "MeteoraWeb",
+      "TechCrunch",
+      "GadgetsNow"
+    ],
+    "people": [
+      "Adam Kues",
+      "Denise Bailey",
+      "Sarah Lane",
+      "Calogero Bono",
+      "Zack Whittaker"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 7,
+    "title": "Kyndryl Launches Offensive Security Service Using Claude Mythos!",
+    "summary": "Kyndryl launched a human-led offensive security and modernization service powered by Anthropic's Claude Mythos to find and fix vulnerabilities across mission-critical applications, infrastructure, and production AI agents. The service runs Claude Mythos in an isolated environment with no direct client network access, human validation for all tests, full audit logging, and post-engagement teardown.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, because AI is being put to work on the defensive side of cyber testing too. Kyndryl just launched an offensive security and modernization service powered by Anthropic's Claude Mythos aimed at spotting weaknesses in critical apps, cloud migrations, and production AI agents. Here's the wild part: Kyndryl built this off its own customer-zero work with Anthropic and keeps Claude Mythos inside an isolated environment with no direct access to client networks. Every authorized test is validated and run by human staff, with full audit logs and the isolated environment wiped after each engagement. That setup is smart because enterprises want AI-speed vulnerability hunting without handing live production keys to an unchecked model. Kyndryl has not shared pricing or revenue numbers yet, so we will see how fast regulated companies adopt it. We are watching AI become a serious helper for security teams.",
+    "id": "m2v6c9z3q8",
+    "category": "Business",
+    "companies": [
+      "Kyndryl",
+      "Anthropic",
+      "PR Newswire",
+      "Investing.com",
+      "TradingView",
+      "AI Parabellum"
+    ],
+    "people": [
+      "Vlad Schepkov"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 15 Tech News Briefing.pdf",
+    "page": 8,
+    "title": "Oracle Resold Microsoft's Returned GPU Cluster in 6.5 Hours at +12%!",
+    "summary": "During Oracle's Q2 FY2027 earnings coverage, co-CEO Clay Magouyrk revealed that after Microsoft chose not to renew a GPU cluster originally leased three years ago for Bing, Oracle resold the capacity at a 12% premium and handed it over in 6.5 hours. Oracle also reported 98% GPU fleet utilization and $42 billion in new cloud infrastructure contracts across more than 3,600 customers.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge if you want proof of how tight GPU supply still is across the cloud world. On Oracle's Q2 FY2027 earnings coverage, co-CEO Clay Magouyrk shared that when Microsoft decided not to renew a GPU cluster it had leased three years ago for Bing, Oracle resold that capacity at a 12 percent markup. So check this out: they reprovisioned and handed it over to a new buyer in just 6.5 hours. Oracle's GPU fleet is running at 98 percent utilization, and they booked $42 billion in new cloud infrastructure contracts across over 3,600 customers, including Google and Meta taking peak capacity. Here's the wild part: even with remaining performance obligations down $26 billion sequentially to $638 billion due to revenue recognition and chip export rule adjustments, Oracle said it replaced most of that backlog quickly. When a returned cluster gets snapped up in hours for more money, GPU demand is still red-hot.",
+    "id": "n5x8w2e7r4",
+    "category": "Business",
+    "companies": [
+      "Oracle",
+      "Microsoft",
+      "Google",
+      "Meta",
+      "Futurum Group",
+      "24/7 Wall St.",
+      "Nasdaq",
+      "AI Weekly",
+      "TechCrunch"
+    ],
+    "people": [
+      "Clay Magouyrk"
+    ],
+    "created_at": "2026-12-15T23:58:00+05:30"
+  }
+]
