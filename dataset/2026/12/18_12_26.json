@@ -1,0 +1,252 @@
+[
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 1,
+    "title": "Google's Secret Cyber AI Found 100 Zero-Days in 48 Hours",
+    "summary": "Google DeepMind released Gemini Titanium, a gated cybersecurity AI model distributed exclusively to vetted defenders through the Fairwind Beacon program. Developed with Wiz and priced at $6 input / $30 output per million tokens, it uncovered over 100 critical zero-day vulnerabilities in 48 hours.",
+    "engagement": "High",
+    "raw_text": "So check this out—Google just dropped an AI model so dangerous they literally won't let the public touch it. It's called Gemini Titanium, and it's DeepMind's first dedicated cybersecurity model. Here's the wild part: it uncovered more than 100 critical zero-day vulnerabilities in just 48 hours. Think about how insane that is for both hackers and defenders. Because of that dual-use risk, you and I can't just log in and use it like Gemini 4. It's locked behind a new vetted tier called Fairwind Beacon, built in collaboration with Wiz, specifically for critical infrastructure defenders. It's trained across seven security domains, including malware reverse engineering and AI red-teaming, and Google says it's beating OpenAI's GPT-6.3 Astra and Anthropic's Claude Fable 5.2 on patching benchmarks. Honestly, this is huge. We're officially entering the era where AI isn't just writing your emails—it's actively hunting flaws in the world's digital infrastructure.",
+    "id": "gt9x4k2m",
+    "category": "AI",
+    "companies": [
+      "Google DeepMind",
+      "Google",
+      "Wiz",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "people": [
+      "Carl Franzen"
+    ],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 2,
+    "title": "This AI Robot Brain Can Now Handle 7-Minute Tasks (And Raised $1.5B)",
+    "summary": "Physical Intelligence unveiled π1, an 8-billion-parameter robot foundation model trained via action-native multi-modal pre-training that expands physical task horizons by roughly 10.6x to 6 minutes and 53 seconds. Concurrently, Reuters and Forbes reported the startup raised approximately $1.5 billion at a $20.6 billion valuation.",
+    "engagement": "High",
+    "raw_text": "Alright, if you thought humanoid robots were still stuck doing clumsy 10-second demos, you need to see this. Physical Intelligence just unveiled π1, an 8-billion-parameter robot foundation model, and on the exact same day reports dropped that they raised around $1.5 billion at a $20.6 billion valuation. Here's the wild part: just eight months ago, their previous model could only sustain a physical task horizon of about 39 seconds. Now, π1 is pushing nearly seven full minutes—a more than 10x leap. Instead of awkwardly bolting a controller onto a vision-language model, they trained this thing from the ground up with robotic actions as a first-class modality, letting it run dual-level reasoning for both high-level planning and 250-millisecond motion control. We're seeing demos of it cooking dinner, soldering wire harnesses, and dialing in espresso. Now, let's stay grounded—it's not ready for your kitchen yet, and there are no open weights—but honestly, this is a massive milestone for embodied AI.",
+    "id": "pi1v8n3q",
+    "category": "AI",
+    "companies": [
+      "Physical Intelligence",
+      "Avenir",
+      "Lux Capital",
+      "Skild AI",
+      "Dexmate",
+      "FANUC"
+    ],
+    "people": [],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 4,
+    "title": "Google's New Full-Duplex AI Can Listen, Watch, and Interrupt You Simultaneously",
+    "summary": "Google introduced Gemini Live 1, supporting 70+ languages and 2,000+ voices under 2.5 cents per minute, alongside Gemini Live Duplex 1, a full-duplex beta model capable of simultaneous listening, viewing, and speaking. Duplex 1 debuted at #1 on the Artificial Analysis Speech-to-Speech Index with an 88.4% score on Full-Duplex-Bench v1.5.",
+    "engagement": "High",
+    "raw_text": "So check this out—awkward AI voice bots that wait two seconds before replying might officially be dead. Google just dropped two new conversational audio models: Gemini Live 1 and Gemini Live Duplex 1. First, Live 1 is built for massive scale, supporting over 70 languages and more than 2,000 preset voices for less than 2.5 cents a minute. If you run a call center, you're probably sweating right now. But Duplex 1 is where it gets really fun. It's a full-duplex model, which means it can listen to you, watch your camera or screen, and talk back at the exact same time—complete with real-time interruptions and natural 'yeah' and 'right' backchanneling. Google says it already debuted at number one on the Artificial Analysis Speech-to-Speech Index. Sure, Duplex 1 is still English-only and in beta, so we'll see how it holds up outside Google's self-reported benchmarks, but honestly, we're getting uncomfortably close to talking to an AI that feels completely human.",
+    "id": "gl2d7p5w",
+    "category": "AI",
+    "companies": [
+      "Google"
+    ],
+    "people": [],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 4,
+    "title": "Anthropic and Arm Team Up to Let AI Agents Control Real-World Robot Fleets",
+    "summary": "Anthropic named Arm a leading co-developer of the Model Hardware Standard (MHS), a model-agnostic specification letting AI agents safely operate physical devices and networked robot fleets. Supported by partners including Universal Robots, Infineon, NXP, AWS, and Oracle, MHS is slated to be open-sourced with further updates in the first half of 2027.",
+    "engagement": "Medium",
+    "raw_text": "Here's a story that isn't flashy on the surface, but it's actually the plumbing for the entire AI hardware future. Anthropic just brought chip giant Arm on board to co-develop the Model Hardware Standard, or MHS. Think of it like a universal translator that lets AI agents discover and safely control physical gear—everything from tiny temperature sensors to full-blown factory robot fleets—without blowing past owner-defined safety limits. Previously, this was just a small research preview with HHMI Janelia, but with Arm stepping in, they're scaling it to networked, multi-vendor hardware. Universal Robots has already demonstrated agents programming their arms with it, while AWS, Oracle, Infineon, and NXP are exploring or adding support. If you've ever worked in robotics integration, you know getting different vendors' machines to talk to each other is a total nightmare. They plan to open-source this with more updates in early 2027, and honestly, it could become the USB-C of physical AI.",
+    "id": "mhs4r9t1",
+    "category": "AI",
+    "companies": [
+      "Anthropic",
+      "Arm",
+      "Infineon",
+      "NXP Semiconductors",
+      "Universal Robots",
+      "AWS",
+      "Oracle"
+    ],
+    "people": [],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-17",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 6,
+    "title": "Readwise Launches a 'Strava for Reading' App to Take On Kindle & Goodreads",
+    "summary": "Readwise publicly launched Readwise Books on iOS and Android, combining an e-book store carrying Big Five publishers with a reader and granular reading-session analytics. Unlike Amazon's closed ecosystem, it includes a public API, an MCP server for AI agents, and publisher-approved AI features starting with HarperCollins.",
+    "engagement": "Medium",
+    "raw_text": "So check this out if you're a book nerd who's tired of Amazon's walled garden. Readwise just officially launched Readwise Books, and they're basically pitching it as 'Strava for reading' to take on both Kindle and Goodreads. Inside one iOS and Android app, you get an e-book store with millions of titles from Big Five publishers, a reader, and crazy-granular tracking for your pace, words read, depth, and immersion. Plus, you can import your existing Kindle and Goodreads libraries. Here's the part I really love as a tech guy: unlike Goodreads, Readwise gives you a public API and an MCP server so your AI agents can actually interact with your reading library. They're even rolling out publisher-approved AI recaps and text Q&A starting with HarperCollins. Getting the rest of the publishers on board won't be easy, but honestly, I'm thrilled to see someone finally bring real data portability to e-books.",
+    "id": "rw8b3c6y",
+    "category": "Mobile",
+    "companies": [
+      "Readwise",
+      "Amazon",
+      "HarperCollins"
+    ],
+    "people": [
+      "Sarah Perez"
+    ],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 6,
+    "title": "Samsung Bets Up to $133 Billion on Texas to Challenge TSMC's Chip Dominance",
+    "summary": "Samsung Electronics announced plans to expand its Texas semiconductor investment from over $37 billion to up to $133 billion by adding three new fabrication plants in Taylor, Texas. The new facilities will produce 2nm-and-below logic chips, HBM base dies, and advanced packaging alongside anchor client Tesla.",
+    "engagement": "High",
+    "raw_text": "Whoa, stop everything and look at this number: $133 billion. Samsung just announced plans to massively expand its Texas semiconductor investment, adding three brand-new fabrication plants in Taylor to bring their total there to five fabs. About $75 billion of that expanded spending ceiling goes directly toward building 2nm-and-below logic chips, HBM base dies, and advanced packaging. This is a direct shot across the bow at TSMC, trying to give U.S. AI chipmakers a one-stop domestic shop. And the timing? Literally two days before the bilateral summit between South Korean President Lee Jae Myung and U.S. President Donald Trump. Now, let's keep our hype in check—'up to $133 billion' is a multi-year ceiling dependent on demand, power, and water, not cash already spent. They've got Tesla locked in as an anchor client, sure, but what really matters is whether Taylor Fab 1 hits solid 2nm yields in 2027. Either way, the U.S. chip war just escalated big time.",
+    "id": "sm133tx9",
+    "category": "Hardware",
+    "companies": [
+      "Samsung Electronics",
+      "TSMC",
+      "Tesla"
+    ],
+    "people": [
+      "Lee Jae Myung",
+      "Donald Trump"
+    ],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 7,
+    "title": "Elon Musk Denies Report That SpaceX Is Building a Custom AI Chip With Broadcom",
+    "summary": "Reuters cited two sources claiming SpaceX is working with Broadcom on an early-stage custom AI chip to be fabricated by TSMC, aiming to reduce Nvidia reliance. CEO Elon Musk quickly denied the report on X, calling it 'not true' shortly after SpaceX finalized a $51.3 billion Nvidia Vera Rubin lease deal.",
+    "engagement": "High",
+    "raw_text": "So we've got a classic Silicon Valley rumor mill situation here—and Elon Musk immediately jumped on X to shut it down. Reuters dropped a report citing two briefed sources saying SpaceX is secretly working with Broadcom on a custom AI chip for Earth-based data centers, with TSMC lined up to manufacture it around 2028 or 2029. The angle? Reducing SpaceX's massive reliance on Nvidia. Well, almost right after the story went live, Musk replied on X simply saying it's 'not true.' No extra details, just a flat denial. Here's the interesting context though: just this month, SpaceX finalized a massive lease deal for up to $51.3 billion in Nvidia Vera Rubin hardware, and Musk previously said they were building exclusively with Nvidia. On the flip side, Broadcom's CEO just teased working with five unnamed frontier AI builders on chips for 2029 and beyond. So who do we believe? Honestly, where there's this much smoke in custom silicon, I'm keeping one eye on it.",
+    "id": "sx5b2n8z",
+    "category": "Hardware",
+    "companies": [
+      "SpaceX",
+      "Broadcom",
+      "TSMC",
+      "Nvidia",
+      "Tesla",
+      "Apollo Global Management"
+    ],
+    "people": [
+      "Elon Musk",
+      "Hock Tan"
+    ],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 7,
+    "title": "Databricks Skyrockets to a Mind-Blowing $236 Billion Valuation",
+    "summary": "Databricks raised over $4 billion in strategic funding led by TPG at a $236 billion valuation, a 24% jump from August 2026. The company surpassed an $8 billion revenue run-rate with over 70% year-over-year growth in Q3, earmarking funds for its Genie AI agent and Unity Ontology layer.",
+    "engagement": "Low",
+    "raw_text": "Let's talk about some absolutely staggering enterprise money for a second. Databricks just raised over $4 billion in a new strategic funding round led by TPG, pushing their valuation to a whopping $236 billion. That is a 24% jump from where they were just back in August. Now, normally I'd tell you to be skeptical of giant private valuations, but look at the underlying numbers: they just crossed an $8 billion revenue run-rate while growing over 70% year-over-year in Q3. That kind of growth at that scale is pretty much unheard of. They're taking that fresh $4 billion war chest and dumping it straight into Genie, their autonomous enterprise AI agent, and Unity Ontology, which connects company data to AI agents across platforms. It might not be as flashy as a consumer gadget, so I know it's a bit dry, but this proves that the real cash flow in AI right now is in governed data infrastructure.",
+    "id": "db236k4l",
+    "category": "Business",
+    "companies": [
+      "Databricks",
+      "TPG",
+      "Clearlake",
+      "J.P. Morgan Asset Management",
+      "T. Rowe Price",
+      "Andreessen Horowitz",
+      "BlackRock",
+      "Coatue"
+    ],
+    "people": [],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 8,
+    "title": "Replit Buys Open-Source Coding Agent Cline—And Shutters Hosted Sign-Ups",
+    "summary": "Replit acquired open-source AI coding agent Cline (reportedly for ~$110 million) in its fourth and largest acquisition of 2026. While the GitHub repository remains Apache 2.0, hosted Cline sign-ups closed December 16, with ClinePass subscriptions and credits expiring January 15, 2027.",
+    "engagement": "Medium",
+    "raw_text": "If you're a developer using Cline, pay close attention—Replit just bought them. This is Replit's fourth and biggest acquisition of 2026, with reports pegging the deal around $110 million for the 17-person team. Cline has racked up over 15 million downloads and 100,000 daily active users, so this is a massive grab for local-model and on-premises coding workflows that enterprise clients demand. Now, here's the catch that has developers talking: the good news is the repo stays Apache 2.0 on GitHub, so it remains open-source and forkable. The bad news? Hosted Cline sign-ups already closed, ClinePass subscriptions and credits expire on January 15, 2027, and user data gets wiped on February 12. They're tossing ClinePass users a coupon for one free month of Replit Pro to soften the blow. Personally, I'm always a little cautious when a hosted platform buys a beloved open-source tool, so we'll be watching closely to see if the release pace survives.",
+    "id": "rp110c7j",
+    "category": "AI",
+    "companies": [
+      "Replit",
+      "Cline",
+      "Samsung",
+      "SAP",
+      "Oracle"
+    ],
+    "people": [],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 8,
+    "title": "Red Alert: Hackers Are Actively Exploiting a Perfect 10/10 Cisco Firewall Flaw",
+    "summary": "Cisco confirmed active exploitation of CVE-2026-131524, a CVSS 10.0 heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD software allowing unauthenticated root remote code execution. CISA added the flaw to its KEV catalog with a mandatory December 19, 2026 federal patching deadline.",
+    "engagement": "Medium",
+    "raw_text": "Alright, IT admins and security folks, drop whatever you're doing and patch your firewalls right now. Cisco just confirmed hackers are actively exploiting a literal 10 out of 10 severity vulnerability—CVE-2026-131524—in Cisco Secure Firewall ASA and FTD software. Here's the terrifying part: an unauthenticated remote attacker can send a single crafted HTTP request to your VPN web server and potentially execute arbitrary code as root. Zero workarounds exist, and it affects 133 ASA versions. CISA already slapped this onto the Known Exploited Vulnerabilities catalog with a brutally tight December 19 deadline for federal agencies. To make matters worse, Cisco also disclosed four more SSL VPN flaws at the exact same time, meaning even if you patched back in September, you're still not off the hook for the new ones. If your organization runs Cisco perimeter firewalls, honestly, cancel your weekend plans and get those upgraded immediately.",
+    "id": "cs10cve6",
+    "category": "Business",
+    "companies": [
+      "Cisco",
+      "CISA",
+      "Rapid7",
+      "Sophos",
+      "watchTowr"
+    ],
+    "people": [],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 9,
+    "title": "4 U.S. States Sue OpenAI, Google, Meta & DeepSeek to Pause 'Uncontrollable' AI",
+    "summary": "Kentucky, New Hampshire, New Mexico, and Rhode Island sued major U.S. and Chinese AI firms—including OpenAI, Alphabet, Meta, Anthropic, SpaceX, Alibaba, and DeepSeek—alleging frontier AI poses 'ultrahazardous' risks. Rather than seeking fines, the lawsuit demands an injunction pausing high-risk AI development until third-party monitoring is established.",
+    "engagement": "High",
+    "raw_text": "Okay, this is genuinely wild—four U.S. states just teamed up to sue basically every major AI giant on the planet, both American and Chinese. Kentucky, New Hampshire, New Mexico, and Rhode Island filed a massive lawsuit naming Alphabet, Google, OpenAI, Anthropic, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI, and Z AI. Their argument? Building 'uncontrollable' frontier AI is an 'ultrahazardous activity' and a public nuisance, literally comparing it to 1940s nuclear technology. And get this—they aren't even asking for money. They want a court injunction to flat-out pause high-risk AI development until independent third-party monitoring is in place, plus mandatory disclosures of safety incidents and near misses. Now, legally speaking, trying to enforce an injunction on Chinese labs like DeepSeek from a state court is going to be a massive jurisdictional headache. Still, this proves state officials are done waiting on Washington, and I think the discovery phase alone could force some crazy internal safety secrets out into the open.",
+    "id": "us4ai9s2",
+    "category": "AI",
+    "companies": [
+      "Alphabet",
+      "Anthropic",
+      "Google",
+      "OpenAI",
+      "Meta",
+      "SpaceX",
+      "Alibaba",
+      "DeepSeek",
+      "Moonshot AI",
+      "Z AI"
+    ],
+    "people": [],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  },
+  {
+    "date": "2026-12-17",
+    "source_file": "December 17 Tech News Briefing.pdf",
+    "page": 10,
+    "title": "U.S. Democrats Push 'AI Bill of Rights' With Token Taxes & Minor Companion Bans",
+    "summary": "U.S. House Democrats introduced a non-binding 10-point 'AI Bill of Rights' framework co-chaired by Rep. Josh Gottheimer. Proposals include taxing AI tokens to bolster Social Security, forcing data centers to pay full utility costs, banning fictional AI companions for minors, and requiring human review for major life decisions.",
+    "engagement": "High",
+    "raw_text": "So politicians are finally starting to target the exact things about AI that actually hit your wallet. U.S. House Democrats just unveiled a 10-point 'AI Bill of Rights' framework under the slogan 'people over machines.' And honestly, some of these proposals are pretty aggressive. They want to put fees on AI tokens to lower payroll taxes and fund Social Security. They want to force AI companies and data centers to pay their full electricity and water bills without sweet tax breaks—and give local towns the power to reject them. On the consumer side, they're pushing to ban fictional-character AI companions for minors, keep AI out of elementary classrooms, and stop AI-driven personalized grocery price gouging. Now, before you celebrate or panic, remember this is non-binding and totally light on exact numbers like the token tax rate. Still, it shows exactly how Washington plans to turn AI regulation into a massive kitchen-table issue heading into the next election cycle.",
+    "id": "dm10br3v",
+    "category": "Business",
+    "companies": [],
+    "people": [
+      "Josh Gottheimer"
+    ],
+    "created_at": "2026-12-17T23:38:00+05:30"
+  }
+]
