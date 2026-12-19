@@ -3,10 +3,10 @@
     "date": "2026-12-19",
     "source_file": "December 19 Tech News Briefing.pdf",
     "page": 5,
-    "title": "A Single Face Photo Beat Hospital Risk Scores at Predicting Death — Creepy or Genius?",
+    "title": "A Single Face Photo Beat Hospital Risk Scores at Predicting Death \u2014 Creepy or Genius?",
     "summary": "Researchers at the University of Copenhagen trained deep neural networks on 27,660 emergency department facial photographs linked to Danish health registries. The model improved early-death risk classification by 34% over the Early Warning Score across 3-day and 30-day mortality windows.",
     "engagement": "Medium",
-    "raw_text": "So check this out, a study from the University of Copenhagen just got highlighted in Nature Communications, and it's making people look twice at their camera roll. Researchers trained AI models on over 27,000 non-standardized emergency-room face photos—originally taken just for ID—and beat standard clinical risk scores on predicting early mortality by 34%. Honestly, this is huge for medical research if it holds up in prospective trials. Here's the wild part: they even ran validation on Wikipedia celebrity photos with known dates, and the signal still showed up. I'm fascinated by what subtle biomarkers AI can catch, but let's be real—the privacy and bias guardrails here have to be airtight before anything like this touches real-world triage.",
+    "raw_text": "So check this out, a study from the University of Copenhagen just got highlighted in Nature Communications, and it's making people look twice at their camera roll. Researchers trained AI models on over 27,000 non-standardized emergency-room face photos\u2014originally taken just for ID\u2014and beat standard clinical risk scores on predicting early mortality by 34%. Honestly, this is huge for medical research if it holds up in prospective trials. Here's the wild part: they even ran validation on Wikipedia celebrity photos with known dates, and the signal still showed up. I'm fascinated by what subtle biomarkers AI can catch, but let's be real\u2014the privacy and bias guardrails here have to be airtight before anything like this touches real-world triage.",
     "id": "ucph34f9x2",
     "category": "Science",
     "companies": [
@@ -17,16 +17,18 @@
     "people": [
       "Indra Heckenbach"
     ],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/ucph34f9x2.png",
+    "image_prompt": "Photorealistic split-scene: left, solemn emergency room portrait close-up of a patient face in soft clinical light; right, abstract translucent neural-network risk visualization overlay fading into a hospital hallway. Moody, ethical-technology tension, high detail, news-quality, no text."
   },
   {
     "date": "2026-12-18",
     "source_file": "December 19 Tech News Briefing.pdf",
     "page": 14,
-    "title": "Adobe Launches an AI Shopping Agent Protocol — Are Bot Blockers Dead?",
+    "title": "Adobe Launches an AI Shopping Agent Protocol \u2014 Are Bot Blockers Dead?",
     "summary": "Adobe introduced an agentic e-commerce protocol, already used by Meta's Muse assistant, alongside the Adobe Commerce Business Agent. The tools let enterprise merchants recognize verified AI shopping agents while controlling browsing and checkout permissions.",
     "engagement": "Medium",
-    "raw_text": "Here's the wild part about online shopping right now: half the internet's anti-bot defenses are blocking the exact AI agents trying to buy stuff for you. So check this out—Adobe just rolled out an agentic commerce protocol and the Commerce Business Agent for brands using Adobe CX Enterprise. Meta's Muse assistant is already using the protocol, and merchants get to decide whether an AI agent can just browse, see tailored deals, or actually check out. Honestly, this is a smart infrastructure move, even if Adobe hasn't shared pricing yet. I can't wait to see how fast checkout flows get when agents stop hitting CAPTCHA walls.",
+    "raw_text": "Here's the wild part about online shopping right now: half the internet's anti-bot defenses are blocking the exact AI agents trying to buy stuff for you. So check this out\u2014Adobe just rolled out an agentic commerce protocol and the Commerce Business Agent for brands using Adobe CX Enterprise. Meta's Muse assistant is already using the protocol, and merchants get to decide whether an AI agent can just browse, see tailored deals, or actually check out. Honestly, this is a smart infrastructure move, even if Adobe hasn't shared pricing yet. I can't wait to see how fast checkout flows get when agents stop hitting CAPTCHA walls.",
     "id": "adb8m4p7n1",
     "category": "Business",
     "companies": [
@@ -34,13 +36,15 @@
       "Meta"
     ],
     "people": [],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/adb8m4p7n1.png",
+    "image_prompt": "Photoreal newsroom-style scene: Adobe-like sleek office desk, holographic AI \u201cagent\u201d icons floating over a shopping cart, subtle lock/permission shields around browser and checkout UI shapes, background of enterprise server room, bright neutral lighting, high-detail, cinematic realism, no text."
   },
   {
     "date": "2026-12-18",
     "source_file": "December 19 Tech News Briefing.pdf",
     "page": 17,
-    "title": "Meta Plans 'Muse for Enterprise' in 2027 — While Capping Employee AI Tokens",
+    "title": "Meta Plans 'Muse for Enterprise' in 2027 \u2014 While Capping Employee AI Tokens",
     "summary": "An internal memo from Meta CPO Chris Cox outlines plans to launch Muse for Enterprise in the first half of 2027 with consulting partners Accenture, Deloitte, and IBM. Separately, Meta plans to introduce monthly AI token usage budgets for its own employees starting in January 2027.",
     "engagement": "Low",
     "raw_text": "So check this out, a leaked memo from Meta's Chris Cox says they're planning Muse for Enterprise for the first half of 2027, teaming up with Accenture, Deloitte, and IBM to chase corporate AI budgets. With Anthropic and OpenAI dominating enterprise API spend and Meta's CapEx eyeing up to $145 billion, they clearly need B2B revenue. Here's the wild part: starting in January 2027, Meta is putting monthly AI token caps on its own employees. It's lower-key for casual viewers than a consumer app launch, sure, yet I think watching hyperscalers meter their own inference tells you everything about 2027 unit economics.",
@@ -59,7 +63,9 @@
       "Chris Cox",
       "Mark Zuckerberg"
     ],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/meta145t6w9.png",
+    "image_prompt": "Realistic editorial photo-style scene: sleek corporate office, muted blues/greys, subtle holographic AI interface floating above desks, glass walls, executives in mid-conversation, faint server racks in background; mood: cautious strategy, credible news photography, high detail, natural lighting, no text."
   },
   {
     "date": "2026-12-18",
@@ -68,7 +74,7 @@
     "title": "Quest Diagnostics Breach Exposed 2.45 Million Patients' Lab Records",
     "summary": "Quest Diagnostics disclosed in an SEC Form 8-K filing that an October 21 intrusion into its Quanum Lab Services Manager portal exposed records for about 2.45 million people. Core lab operations and direct EMR interfaces like Epic and Cerner were not compromised, and notices began mailing on December 18.",
     "engagement": "Low",
-    "raw_text": "Here's another reminder why healthcare security still scares me: Quest Diagnostics confirmed in an SEC filing that an October hack into its Quanum portal exposed personal and lab data for around 2.45 million patients. So check this out—SSN, birth dates, test orders, and insurance info can be in the mix depending on the patient, though Quest says credit cards and bank accounts weren't hit and core systems were restored within days. They're offering Kroll monitoring now. Honestly, breach stories rarely pop like gadget reviews on social feeds, yet middleware portals remain one of our biggest blind spots.",
+    "raw_text": "Here's another reminder why healthcare security still scares me: Quest Diagnostics confirmed in an SEC filing that an October hack into its Quanum portal exposed personal and lab data for around 2.45 million patients. So check this out\u2014SSN, birth dates, test orders, and insurance info can be in the mix depending on the patient, though Quest says credit cards and bank accounts weren't hit and core systems were restored within days. They're offering Kroll monitoring now. Honestly, breach stories rarely pop like gadget reviews on social feeds, yet middleware portals remain one of our biggest blind spots.",
     "id": "qst245l8r3",
     "category": "Business",
     "companies": [
@@ -79,13 +85,15 @@
       "SEC"
     ],
     "people": [],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/qst245l8r3.png",
+    "image_prompt": "Realistic newsroom-style illustration: dark cyber hallway merging into a healthcare lab server room; glowing portal screen abstractly suggests data access; subtle patient silhouettes; muted corporate tones, dramatic lighting, high detail, photoreal, no text, no logos."
   },
   {
     "date": "2026-12-15",
     "source_file": "December 19 Tech News Briefing.pdf",
     "page": 20,
-    "title": "Deloitte Payroll Hack Hit Nearly 390,000 Workers — Including Bank Details",
+    "title": "Deloitte Payroll Hack Hit Nearly 390,000 Workers \u2014 Including Bank Details",
     "summary": "A Texas Attorney General filing revealed that a September 21 intrusion into Deloitte's U.S. payroll systems exposed records for 389,450 individuals, including bank account and routing numbers. Deloitte stated no client systems were impacted and is providing 24 months of identity monitoring.",
     "engagement": "Low",
     "raw_text": "So check this out, even big advisory firms aren't immune to payroll headaches: a Texas filing put the tally on Deloitte's September U.S. payroll breach at 389,450 people. Exposed info includes Social Security numbers, compensation details, and bank routing numbers, though client systems weren't touched and no ransomware group has claimed it. Deloitte is rolling out two years of Experian monitoring while lawyers probe the reporting lag. It's a lower-engagement corporate filing story for most timelines, honestly, but if you work in enterprise IT, internal HR tools deserve way more paranoia.",
@@ -100,7 +108,9 @@
       "Jonathan Gandal",
       "Shweta Kukreti"
     ],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/del389p2k5.png",
+    "image_prompt": "Photorealistic newsroom-style scene: shadowy hacker silhouette reflected in a laptop screen, digital lock icon, blurred rows of payroll spreadsheets, Texas skyline in background, ominous blue/red lighting, high detail, cinematic depth of field, realistic, no text, newsworthy mood."
   },
   {
     "date": "2026-12-19",
@@ -109,7 +119,7 @@
     "title": "Bank of Maharashtra Discloses Cybersecurity Incident Under SEBI Rules",
     "summary": "India's state-owned Bank of Maharashtra filed a regulatory disclosure on December 19 confirming a cybersecurity incident under SEBI LODR Regulation 30. Preliminary findings indicate no material impact on operations while remediation and risk assessments continue.",
     "engagement": "Low",
-    "raw_text": "Here's a quick compliance update from India's banking sector: Bank of Maharashtra filed a SEBI disclosure on December 19 confirming a cybersecurity incident. So check this out—early notes say there's no material hit to operations or business continuity, and technical remediation plus a full risk review are underway. Honestly, this is textbook Low engagement for a general creator feed compared with consumer AI launches, yet regulators and RBI watchers are going to keep a close eye on the forensic follow-up.",
+    "raw_text": "Here's a quick compliance update from India's banking sector: Bank of Maharashtra filed a SEBI disclosure on December 19 confirming a cybersecurity incident. So check this out\u2014early notes say there's no material hit to operations or business continuity, and technical remediation plus a full risk review are underway. Honestly, this is textbook Low engagement for a general creator feed compared with consumer AI launches, yet regulators and RBI watchers are going to keep a close eye on the forensic follow-up.",
     "id": "bom30s7v4",
     "category": "Business",
     "companies": [
@@ -120,16 +130,18 @@
     "people": [
       "Pratyush Dubey"
     ],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/bom30s7v4.png",
+    "image_prompt": "Realistic news photo: Indian bank headquarters at dusk, subtle digital-cyber overlay (glowing circuit lines, lock icon in light), security personnel silhouettes monitoring screens, calm but tense mood, muted blues and golds, shallow depth of field, high-detail, cinematic lighting, no text."
   },
   {
     "date": "2026-12-18",
     "source_file": "December 19 Tech News Briefing.pdf",
     "page": 21,
-    "title": "U.S. Blacklists 47 Entities Over AI Chip Smuggling — Taiwan Probes & Cabinet Feud",
+    "title": "U.S. Blacklists 47 Entities Over AI Chip Smuggling \u2014 Taiwan Probes & Cabinet Feud",
     "summary": "The U.S. Commerce Department's BIS added 47 entities across 12 countries and territories to its Entity List for alleged AI chip and compute diversion toward China. Taiwan launched export audits on 10 listed local firms while President Trump convened a meeting to ease a cabinet dispute.",
     "engagement": "Medium",
-    "raw_text": "So check this out, the AI chip smuggling crackdown just went global: the U.S. Commerce Department added 47 entities across 12 countries and territories to its blacklist, targeting both hardware middlemen and cloud operators. Here's the wild part—Taiwan immediately announced audits and site visits for 10 blacklisted firms, and Senate committees are widening Nvidia probes. Meanwhile, Trump stepped in to cool a public cabinet feud between Lutnick and Bessent over Megaspeed delays. I think people underestimate how much cloud-rental enforcement is about to reshape cross-border AI compute.",
+    "raw_text": "So check this out, the AI chip smuggling crackdown just went global: the U.S. Commerce Department added 47 entities across 12 countries and territories to its blacklist, targeting both hardware middlemen and cloud operators. Here's the wild part\u2014Taiwan immediately announced audits and site visits for 10 blacklisted firms, and Senate committees are widening Nvidia probes. Meanwhile, Trump stepped in to cool a public cabinet feud between Lutnick and Bessent over Megaspeed delays. I think people underestimate how much cloud-rental enforcement is about to reshape cross-border AI compute.",
     "id": "bis47c9m6",
     "category": "Business",
     "companies": [
@@ -158,7 +170,9 @@
       "Tim Teter",
       "Jeffrey Kessler"
     ],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/bis47c9m6.png",
+    "image_prompt": "Cinematic news photo: split-scene of a U.S. Department building facade and a Taiwanese semiconductor fab at dusk, flashing circuitry glow, shipping containers and surveillance-style maps in the background, officials in suits reviewing documents, tense mood, high realism, sharp focus, natural lighting, no text."
   },
   {
     "date": "2026-12-19",
@@ -177,7 +191,9 @@
     "people": [
       "Wang Yi"
     ],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/waico38s1g7.png",
+    "image_prompt": "Realistic high-quality news photo in Shanghai: modern conference hall with diplomats from 38 nations seated, flags draped in background, Chinese Minister Wang Yi at podium mid-speech, warm stage lights, subtle AI hologram motif in air, serious determined mood, shallow depth of field, natural colors, no text, no logos."
   },
   {
     "date": "2026-12-19",
@@ -198,6 +214,8 @@
     "people": [
       "Mike Wall"
     ],
-    "created_at": "2026-12-19T23:25:00+05:30"
+    "created_at": "2026-12-19T23:25:00+05:30",
+    "image_url": "images/19_12_26/va272a6e9.png",
+    "image_prompt": "Realistic photojournalistic scene at Europe\u2019s spaceport: Ariane 6 rocket on launch pad under overcast skies, technicians and orange safety lights nearby, launch gantry and service tower, crisp details, slight morning mist, dramatic atmosphere, cinematic lighting, high resolution, news website style, no text."
   }
 ]
