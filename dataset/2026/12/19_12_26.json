@@ -1,0 +1,203 @@
+[
+  {
+    "date": "2026-12-19",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 5,
+    "title": "A Single Face Photo Beat Hospital Risk Scores at Predicting Death — Creepy or Genius?",
+    "summary": "Researchers at the University of Copenhagen trained deep neural networks on 27,660 emergency department facial photographs linked to Danish health registries. The model improved early-death risk classification by 34% over the Early Warning Score across 3-day and 30-day mortality windows.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, a study from the University of Copenhagen just got highlighted in Nature Communications, and it's making people look twice at their camera roll. Researchers trained AI models on over 27,000 non-standardized emergency-room face photos—originally taken just for ID—and beat standard clinical risk scores on predicting early mortality by 34%. Honestly, this is huge for medical research if it holds up in prospective trials. Here's the wild part: they even ran validation on Wikipedia celebrity photos with known dates, and the signal still showed up. I'm fascinated by what subtle biomarkers AI can catch, but let's be real—the privacy and bias guardrails here have to be airtight before anything like this touches real-world triage.",
+    "id": "ucph34f9x2",
+    "category": "Science",
+    "companies": [
+      "University of Copenhagen",
+      "Herlev Hospital",
+      "Nature Communications"
+    ],
+    "people": [
+      "Indra Heckenbach"
+    ],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  },
+  {
+    "date": "2026-12-18",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 14,
+    "title": "Adobe Launches an AI Shopping Agent Protocol — Are Bot Blockers Dead?",
+    "summary": "Adobe introduced an agentic e-commerce protocol, already used by Meta's Muse assistant, alongside the Adobe Commerce Business Agent. The tools let enterprise merchants recognize verified AI shopping agents while controlling browsing and checkout permissions.",
+    "engagement": "Medium",
+    "raw_text": "Here's the wild part about online shopping right now: half the internet's anti-bot defenses are blocking the exact AI agents trying to buy stuff for you. So check this out—Adobe just rolled out an agentic commerce protocol and the Commerce Business Agent for brands using Adobe CX Enterprise. Meta's Muse assistant is already using the protocol, and merchants get to decide whether an AI agent can just browse, see tailored deals, or actually check out. Honestly, this is a smart infrastructure move, even if Adobe hasn't shared pricing yet. I can't wait to see how fast checkout flows get when agents stop hitting CAPTCHA walls.",
+    "id": "adb8m4p7n1",
+    "category": "Business",
+    "companies": [
+      "Adobe",
+      "Meta"
+    ],
+    "people": [],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  },
+  {
+    "date": "2026-12-18",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 17,
+    "title": "Meta Plans 'Muse for Enterprise' in 2027 — While Capping Employee AI Tokens",
+    "summary": "An internal memo from Meta CPO Chris Cox outlines plans to launch Muse for Enterprise in the first half of 2027 with consulting partners Accenture, Deloitte, and IBM. Separately, Meta plans to introduce monthly AI token usage budgets for its own employees starting in January 2027.",
+    "engagement": "Low",
+    "raw_text": "So check this out, a leaked memo from Meta's Chris Cox says they're planning Muse for Enterprise for the first half of 2027, teaming up with Accenture, Deloitte, and IBM to chase corporate AI budgets. With Anthropic and OpenAI dominating enterprise API spend and Meta's CapEx eyeing up to $145 billion, they clearly need B2B revenue. Here's the wild part: starting in January 2027, Meta is putting monthly AI token caps on its own employees. It's lower-key for casual viewers than a consumer app launch, sure, yet I think watching hyperscalers meter their own inference tells you everything about 2027 unit economics.",
+    "id": "meta145t6w9",
+    "category": "Business",
+    "companies": [
+      "Meta",
+      "Accenture",
+      "Deloitte",
+      "IBM",
+      "Anthropic",
+      "OpenAI",
+      "WhatsApp"
+    ],
+    "people": [
+      "Chris Cox",
+      "Mark Zuckerberg"
+    ],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  },
+  {
+    "date": "2026-12-18",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 19,
+    "title": "Quest Diagnostics Breach Exposed 2.45 Million Patients' Lab Records",
+    "summary": "Quest Diagnostics disclosed in an SEC Form 8-K filing that an October 21 intrusion into its Quanum Lab Services Manager portal exposed records for about 2.45 million people. Core lab operations and direct EMR interfaces like Epic and Cerner were not compromised, and notices began mailing on December 18.",
+    "engagement": "Low",
+    "raw_text": "Here's another reminder why healthcare security still scares me: Quest Diagnostics confirmed in an SEC filing that an October hack into its Quanum portal exposed personal and lab data for around 2.45 million patients. So check this out—SSN, birth dates, test orders, and insurance info can be in the mix depending on the patient, though Quest says credit cards and bank accounts weren't hit and core systems were restored within days. They're offering Kroll monitoring now. Honestly, breach stories rarely pop like gadget reviews on social feeds, yet middleware portals remain one of our biggest blind spots.",
+    "id": "qst245l8r3",
+    "category": "Business",
+    "companies": [
+      "Quest Diagnostics",
+      "Epic",
+      "Cerner",
+      "Kroll",
+      "SEC"
+    ],
+    "people": [],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 20,
+    "title": "Deloitte Payroll Hack Hit Nearly 390,000 Workers — Including Bank Details",
+    "summary": "A Texas Attorney General filing revealed that a September 21 intrusion into Deloitte's U.S. payroll systems exposed records for 389,450 individuals, including bank account and routing numbers. Deloitte stated no client systems were impacted and is providing 24 months of identity monitoring.",
+    "engagement": "Low",
+    "raw_text": "So check this out, even big advisory firms aren't immune to payroll headaches: a Texas filing put the tally on Deloitte's September U.S. payroll breach at 389,450 people. Exposed info includes Social Security numbers, compensation details, and bank routing numbers, though client systems weren't touched and no ransomware group has claimed it. Deloitte is rolling out two years of Experian monitoring while lawyers probe the reporting lag. It's a lower-engagement corporate filing story for most timelines, honestly, but if you work in enterprise IT, internal HR tools deserve way more paranoia.",
+    "id": "del389p2k5",
+    "category": "Business",
+    "companies": [
+      "Deloitte",
+      "Experian",
+      "AWKO Law LLP"
+    ],
+    "people": [
+      "Jonathan Gandal",
+      "Shweta Kukreti"
+    ],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  },
+  {
+    "date": "2026-12-19",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 21,
+    "title": "Bank of Maharashtra Discloses Cybersecurity Incident Under SEBI Rules",
+    "summary": "India's state-owned Bank of Maharashtra filed a regulatory disclosure on December 19 confirming a cybersecurity incident under SEBI LODR Regulation 30. Preliminary findings indicate no material impact on operations while remediation and risk assessments continue.",
+    "engagement": "Low",
+    "raw_text": "Here's a quick compliance update from India's banking sector: Bank of Maharashtra filed a SEBI disclosure on December 19 confirming a cybersecurity incident. So check this out—early notes say there's no material hit to operations or business continuity, and technical remediation plus a full risk review are underway. Honestly, this is textbook Low engagement for a general creator feed compared with consumer AI launches, yet regulators and RBI watchers are going to keep a close eye on the forensic follow-up.",
+    "id": "bom30s7v4",
+    "category": "Business",
+    "companies": [
+      "Bank of Maharashtra",
+      "SEBI",
+      "Reserve Bank of India"
+    ],
+    "people": [
+      "Pratyush Dubey"
+    ],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  },
+  {
+    "date": "2026-12-18",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 21,
+    "title": "U.S. Blacklists 47 Entities Over AI Chip Smuggling — Taiwan Probes & Cabinet Feud",
+    "summary": "The U.S. Commerce Department's BIS added 47 entities across 12 countries and territories to its Entity List for alleged AI chip and compute diversion toward China. Taiwan launched export audits on 10 listed local firms while President Trump convened a meeting to ease a cabinet dispute.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, the AI chip smuggling crackdown just went global: the U.S. Commerce Department added 47 entities across 12 countries and territories to its blacklist, targeting both hardware middlemen and cloud operators. Here's the wild part—Taiwan immediately announced audits and site visits for 10 blacklisted firms, and Senate committees are widening Nvidia probes. Meanwhile, Trump stepped in to cool a public cabinet feud between Lutnick and Bessent over Megaspeed delays. I think people underestimate how much cloud-rental enforcement is about to reshape cross-border AI compute.",
+    "id": "bis47c9m6",
+    "category": "Business",
+    "companies": [
+      "Bureau of Industry and Security",
+      "Megaspeed",
+      "Aolani Cloud",
+      "ZData",
+      "Foxconn",
+      "Ingrasys",
+      "Nvidia",
+      "Flying Tiger",
+      "Long Wins",
+      "Redstone Auto Electrics",
+      "Alprotek Technology"
+    ],
+    "people": [
+      "Donald Trump",
+      "Lee Jae Myung",
+      "Howard Lutnick",
+      "Scott Bessent",
+      "Stephen Miller",
+      "Jamieson Greer",
+      "Jensen Huang",
+      "Alice Huang",
+      "Harvey C. Jones",
+      "Tim Teter",
+      "Jeffrey Kessler"
+    ],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  },
+  {
+    "date": "2026-12-19",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 21,
+    "title": "China's 38-Nation WAICO AI Group Opens in Shanghai Against 'Silicon Curtains'",
+    "summary": "The World Artificial Intelligence Cooperation Organization held its first Council plenary in Shanghai on December 19, formally starting physical operations with 38 member states. Foreign Minister Wang Yi opposed AI 'silicon curtains' and pledged open-source and technical support.",
+    "engagement": "Low",
+    "raw_text": "Here's the wild part about global AI politics: China's World Artificial Intelligence Cooperation Organization just kicked off physical operations in Shanghai with 38 member states. Wang Yi called out 'silicon curtains' and pitched open-source ecosystems, datasets, and financing to help countries build sovereign AI models. We're basically watching a rival diplomatic track form next to U.S.-led alliances, with middle powers hedging both sides. It's a slower-burn geopolitical story for casual social feeds, yet if you track AI standards, it's worth bookmarking.",
+    "id": "waico38s1g7",
+    "category": "Business",
+    "companies": [
+      "WAICO",
+      "Xinhua"
+    ],
+    "people": [
+      "Wang Yi"
+    ],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  },
+  {
+    "date": "2026-12-19",
+    "source_file": "December 19 Tech News Briefing.pdf",
+    "page": 23,
+    "title": "Ariane 6 Reschedules VA272 Weather Satellite Liftoff for December 19",
+    "summary": "After a ground-equipment anomaly halted the prior countdown at T-58 seconds, Arianespace rescheduled Ariane 6 Flight VA272 for December 19. The mission aims to deploy ESA and EUMETSAT's MetOp-SG-B1 polar-orbiting weather satellite into Sun-synchronous orbit.",
+    "engagement": "Medium",
+    "raw_text": "So check this out for space fans: after a ground-equipment hold at T-58 seconds, Arianespace rescheduled Ariane 6 Flight VA272 for December 19. It's the rocket's sixth launch of 2026, carrying the MetOp-SG-B1 weather satellite to team up with its sibling in polar orbit for better storm and climate tracking. Honestly, I love watching Europe keep its heavy-lift cadence moving after the early hiccups. Scrubs are annoying when you're tuned in live, so fingers crossed the Vinci upper-stage deorbit goes just as smoothly.",
+    "id": "va272a6e9",
+    "category": "Science",
+    "companies": [
+      "Arianespace",
+      "European Space Agency",
+      "EUMETSAT",
+      "Airbus"
+    ],
+    "people": [
+      "Mike Wall"
+    ],
+    "created_at": "2026-12-19T23:25:00+05:30"
+  }
+]
