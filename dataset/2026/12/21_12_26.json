@@ -6,14 +6,16 @@
     "title": "Google's Gemini 4 Neon Beats Humans on Flint 3D Puzzle Suite",
     "summary": "A new ICLR 2027 preprint introducing the Flint 3D embodied-puzzle benchmark reported frontier model accuracy jumping from 25.6% to 98.1% over six months. Google's Gemini 4 Neon led the suite and surpassed the human baseline, though sim-to-real transfer remains a hurdle.",
     "engagement": "High",
-    "raw_text": "So check this out, AI spatial reasoning just leveled up in a way that actually matters for real-world robots. A new preprint for Flint—a 3D embodied puzzle benchmark with 283 physical challenges—says frontier models jumped from 25.6% to 98.1% in just six months. Here is the wild part: Google's Gemini 4 Neon took the crown and actually beat the human baseline on those puzzles. Honestly, this is huge because perception and planning in 3D used to be a massive bottleneck, and now simulated benchmarks are nearly maxed out. Of course, passing virtual puzzles is not the same as surviving messy warehouses, battery limits, and real-world friction. Still, if you care about robotics, the race is shifting straight to physical execution.",
+    "raw_text": "So check this out, AI spatial reasoning just leveled up in a way that actually matters for real-world robots. A new preprint for Flint\u2014a 3D embodied puzzle benchmark with 283 physical challenges\u2014says frontier models jumped from 25.6% to 98.1% in just six months. Here is the wild part: Google's Gemini 4 Neon took the crown and actually beat the human baseline on those puzzles. Honestly, this is huge because perception and planning in 3D used to be a massive bottleneck, and now simulated benchmarks are nearly maxed out. Of course, passing virtual puzzles is not the same as surviving messy warehouses, battery limits, and real-world friction. Still, if you care about robotics, the race is shifting straight to physical execution.",
     "id": "flnt4n8m1r",
     "category": "AI",
     "companies": [
       "Google"
     ],
     "people": [],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/flnt4n8m1r.png",
+    "image_prompt": "Photorealistic newsroom-style scene: sleek humanoid robot arm solving a glowing 3D puzzle on a glass table, holographic neon UI reflections, dim lab background, human silhouettes watching, dynamic lighting, high detail, cinematic contrast, shallow depth of field, realistic textures, news-magazine realism, no text."
   },
   {
     "date": "2026-12-21",
@@ -36,7 +38,9 @@
     "people": [
       "Conrad Stosz"
     ],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/audt12s7k9.png",
+    "image_prompt": "Realistic news photo style: a dim corporate lab with glowing servers, a broken security barrier on one side, and two silhouetted researchers holding sealed evidence folders beside a checklist board, tense moody lighting, shallow depth of field, high detail, no text, no logos."
   },
   {
     "date": "2026-12-20",
@@ -53,7 +57,9 @@
       "Modo Energy"
     ],
     "people": [],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/im34g9w4p2.png",
+    "image_prompt": "Futuristic but realistic Inner Mongolia AI data center campus, twin industrial halls, fiber-optic cables and cooling towers, vast server racks glimpsed through glass, subtle winter haze, overcast sky, workers in safety gear, night lighting, documentary photo style, high detail, no text, newsworthy."
   },
   {
     "date": "2026-12-20",
@@ -62,7 +68,7 @@
     "title": "WeRide Starts Factory Mass Production of Right-Hand-Drive Robotaxi GXR",
     "summary": "WeRide and Geely Farizon began factory mass production of the right-hand-drive Robotaxi GXR on a shared passenger-vehicle line, targeting one vehicle every five minutes at peak capacity. Initial deployments are slated for Singapore and Hong Kong ahead of broader international expansion.",
     "engagement": "High",
-    "raw_text": "So check this out, driverless cars just got a lot more serious about left-hand-traffic markets. WeRide teamed up with Geely Farizon to put its right-hand-drive Robotaxi GXR into factory mass production on a shared assembly line. Here is the wild part: they are aiming for one vehicle every five minutes at peak capacity, sharing a core stack with their left-hand-drive model before rolling out in Singapore and Hong Kong. Honestly, this is huge because retrofitting fleets one by one never scales—OEM line integration is where robotaxis become a real business. Regulators and unit economics still have to cooperate, though, before we see thousands of them everywhere.",
+    "raw_text": "So check this out, driverless cars just got a lot more serious about left-hand-traffic markets. WeRide teamed up with Geely Farizon to put its right-hand-drive Robotaxi GXR into factory mass production on a shared assembly line. Here is the wild part: they are aiming for one vehicle every five minutes at peak capacity, sharing a core stack with their left-hand-drive model before rolling out in Singapore and Hong Kong. Honestly, this is huge because retrofitting fleets one by one never scales\u2014OEM line integration is where robotaxis become a real business. Regulators and unit economics still have to cooperate, though, before we see thousands of them everywhere.",
     "id": "wrd5r6x8t1",
     "category": "Hardware",
     "companies": [
@@ -71,7 +77,9 @@
       "Uber"
     ],
     "people": [],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/wrd5r6x8t1.png",
+    "image_prompt": "Realistic photo of a WeRide\u2013Geely Farizon factory line mass-producing a right-hand-drive Robotaxi GXR: sleek autonomous vehicle near assembly robots, shared passenger-vehicle conveyor, workers in safety gear, bright industrial lighting, depth of field, modern tech mood, high detail, news-quality."
   },
   {
     "date": "2026-12-20",
@@ -89,7 +97,9 @@
       "OpenAI"
     ],
     "people": [],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/spn50g2c7m.png",
+    "image_prompt": "Futuristic newsroom scene: diverse engineers at workstations with holographic code-graph web overlaying a cloud SQL-style database. Subtle \u201ctoken\u201d particles flowing less to the agent, calm tech mood, cinematic lighting, ultra-realistic, high detail, wide shot, no text."
   },
   {
     "date": "2026-12-21",
@@ -114,7 +124,9 @@
       "Kendra Barnett",
       "Andrew Buck"
     ],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/mkt50o9v3n.png",
+    "image_prompt": "News-style realistic scene: modern newsroom desk with glowing laptop showing abstract chat bubbles, subtle \u201cmarketing\u201d icons (no text), holographic brand space UI floating, integration lines spanning nearly 50 app-like symbols, diverse analysts in background, polished lighting, corporate tech mood, high detail, sharp focus."
   },
   {
     "date": "2026-12-20",
@@ -138,7 +150,9 @@
       "Oncel Tuzel",
       "Jen-Hao Rick Chang"
     ],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/flt32m5a8q.png",
+    "image_prompt": "Photoreal newsroom scene: Apple-like research team at a Mac with sleek display showing abstract 3D Gaussian splats/mirage mesh over a desk. Cool studio lighting, subtle ML/tech glow, shallow depth of field, modern editorial style, ultra-detailed, realistic, no text."
   },
   {
     "date": "2026-12-20",
@@ -156,7 +170,9 @@
       "Google"
     ],
     "people": [],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/aml5k2z7b4.png",
+    "image_prompt": "Realistic newsroom photo style: Amazon delivery driver at dusk beside van, wearing sleek Amelia AI smart glasses; subtle vest-mounted controller and battery pack visible; modern tech glow, shallow depth of field, natural lighting, candid documentary mood, high detail, sharp focus, no text."
   },
   {
     "date": "2026-12-21",
@@ -165,7 +181,7 @@
     "title": "India's Meity Operationalizes Semicon 2.0 Chip Design Pillar",
     "summary": "India's Meity issued guidelines for Pillar 1 of the Semicon 2.0 scheme, offering up to 120 crore in deployment-linked incentives per company plus seed funding and equity co-investment. Analysts said long-term impact will hinge on commercial silicon sales and governance.",
     "engagement": "Low",
-    "raw_text": "So check this out, India is trying to bridge the toughest gap in semiconductors—getting from chip design talent to owned commercial products. Meity rolled out the Design Pillar guidelines under Semicon 2.0, pairing a 9% sales-linked incentive up to 120 crore per company with milestone seed grants and co-investment. Here is the wild part: shifting toward upfront liquidity and equity alongside VCs addresses a real funding choke point. Honestly, this is huge for domestic fabless teams, even if policy guidelines rarely move social feeds like gadgets do. Execution speed and conflict-of-interest guardrails will decide whether it pays off.",
+    "raw_text": "So check this out, India is trying to bridge the toughest gap in semiconductors\u2014getting from chip design talent to owned commercial products. Meity rolled out the Design Pillar guidelines under Semicon 2.0, pairing a 9% sales-linked incentive up to 120 crore per company with milestone seed grants and co-investment. Here is the wild part: shifting toward upfront liquidity and equity alongside VCs addresses a real funding choke point. Honestly, this is huge for domestic fabless teams, even if policy guidelines rarely move social feeds like gadgets do. Execution speed and conflict-of-interest guardrails will decide whether it pays off.",
     "id": "sm2d120i6x",
     "category": "Business",
     "companies": [
@@ -175,7 +191,9 @@
     "people": [
       "Ashwini Vaishnaw"
     ],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/sm2d120i6x.png",
+    "image_prompt": "Realistic news photo, modern Indian tech lab with engineers reviewing holographic chip blueprints, subtle government/infrastructure backdrop, warm corporate lighting, shallow depth of field, emphasis on semiconductor wafer and circuitry, credible documentary mood, ultra-high detail, no text, 16:9."
   },
   {
     "date": "2026-12-21",
@@ -193,6 +211,8 @@
       "DOJ"
     ],
     "people": [],
-    "created_at": "2026-12-21T20:24:00+05:30"
+    "created_at": "2026-12-21T20:24:00+05:30",
+    "image_url": "images/21_12_26/blk964d5j2.png",
+    "image_prompt": "Realistic newsroom-style photo: dark, serious mood; an over-the-shoulder view of legal paperwork and a smartphone showing an indistinct finance app interface (no readable text). Subtle shadowy Bitcoin iconography in the background, muted DOJ-like courthouse silhouette, dramatic lighting, high detail, news photography."
   }
 ]
