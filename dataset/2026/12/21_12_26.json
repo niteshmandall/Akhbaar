@@ -1,0 +1,198 @@
+[
+  {
+    "date": "2026-12-21",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 7,
+    "title": "Google's Gemini 4 Neon Beats Humans on Flint 3D Puzzle Suite",
+    "summary": "A new ICLR 2027 preprint introducing the Flint 3D embodied-puzzle benchmark reported frontier model accuracy jumping from 25.6% to 98.1% over six months. Google's Gemini 4 Neon led the suite and surpassed the human baseline, though sim-to-real transfer remains a hurdle.",
+    "engagement": "High",
+    "raw_text": "So check this out, AI spatial reasoning just leveled up in a way that actually matters for real-world robots. A new preprint for Flint—a 3D embodied puzzle benchmark with 283 physical challenges—says frontier models jumped from 25.6% to 98.1% in just six months. Here is the wild part: Google's Gemini 4 Neon took the crown and actually beat the human baseline on those puzzles. Honestly, this is huge because perception and planning in 3D used to be a massive bottleneck, and now simulated benchmarks are nearly maxed out. Of course, passing virtual puzzles is not the same as surviving messy warehouses, battery limits, and real-world friction. Still, if you care about robotics, the race is shifting straight to physical execution.",
+    "id": "flnt4n8m1r",
+    "category": "AI",
+    "companies": [
+      "Google"
+    ],
+    "people": [],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 11,
+    "title": "Stanford and Transluce Studies Expose AI Auditing Walls",
+    "summary": "Two governance studies found major legal and technical barriers blocking independent third-party safety testing of commercial AI systems. Stanford documented a 70% rise in restrictive contract clauses, while Transluce found all 12 audited chatbot apps prohibited automated testing.",
+    "engagement": "Low",
+    "raw_text": "So check this out, if you ever wondered why independent AI safety audits feel so rare, two new studies basically handed us the receipt. Stanford researchers looked at tens of thousands of agreements and found a roughly 70% jump in clauses that can restrict independent testing or benchmark disclosures. Here is the wild part: Transluce audited 12 major chatbot and companion apps and found every single one barred automated testing in its terms while hiding live guardrails behind app-layer gates. Honestly, this is huge for policy nerds and trust advocates, even if it is not a flashy consumer gadget drop. Labs cannot dismiss manual checks as weak while blocking automated harnesses. Expect legal safe harbors for auditors to become a much louder fight.",
+    "id": "audt12s7k9",
+    "category": "Business",
+    "companies": [
+      "Stanford University",
+      "Transluce",
+      "OpenAI",
+      "Anthropic",
+      "Character.AI",
+      "Snap"
+    ],
+    "people": [
+      "Conrad Stosz"
+    ],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-20",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 13,
+    "title": "Inner Mongolia AI Data Center Pipeline Hits 34 GW Committed",
+    "summary": "A SemiAnalysis field audit estimated roughly 34 GW of committed AI data center capacity across Ulanqab and Horinger in Inner Mongolia, including 4 GW already delivered and 4 GW under construction. Rack utilization above 65% points to active compute demand rather than idle capacity.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, while Western AI builds get bogged down in grid queues and local pushback, Inner Mongolia is operating on a completely different scale. A SemiAnalysis field report estimates around 34 GW of committed AI data center capacity across its major hubs, with gigawatts already live or under construction. Here is the wild part: Ulanqab alone accounts for 25 GW of committed load and runs rack utilization above 65%. Honestly, this is huge for the global compute race because power availability is now the real bottleneck, not just chip design. Centralized energy planning turns megawatts into clusters fast, and that geopolitical gap is hard to ignore.",
+    "id": "im34g9w4p2",
+    "category": "Hardware",
+    "companies": [
+      "SemiAnalysis",
+      "Modo Energy"
+    ],
+    "people": [],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-20",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 14,
+    "title": "WeRide Starts Factory Mass Production of Right-Hand-Drive Robotaxi GXR",
+    "summary": "WeRide and Geely Farizon began factory mass production of the right-hand-drive Robotaxi GXR on a shared passenger-vehicle line, targeting one vehicle every five minutes at peak capacity. Initial deployments are slated for Singapore and Hong Kong ahead of broader international expansion.",
+    "engagement": "High",
+    "raw_text": "So check this out, driverless cars just got a lot more serious about left-hand-traffic markets. WeRide teamed up with Geely Farizon to put its right-hand-drive Robotaxi GXR into factory mass production on a shared assembly line. Here is the wild part: they are aiming for one vehicle every five minutes at peak capacity, sharing a core stack with their left-hand-drive model before rolling out in Singapore and Hong Kong. Honestly, this is huge because retrofitting fleets one by one never scales—OEM line integration is where robotaxis become a real business. Regulators and unit economics still have to cooperate, though, before we see thousands of them everywhere.",
+    "id": "wrd5r6x8t1",
+    "category": "Hardware",
+    "companies": [
+      "WeRide",
+      "Geely Farizon",
+      "Uber"
+    ],
+    "people": [],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-20",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 16,
+    "title": "Google Open-Sources SpannerCG to Cut Coding Agent Tokens Up to 50%",
+    "summary": "Google released Spanner Code Graph, an open-source code-graph indexer and MCP server designed to replace repetitive text searches by AI coding agents. Internal tests reported up to 50% lower token usage and 65% fewer tool calls, pending independent benchmarks.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, if your AI coding agent burns through tokens just trying to figure out where functions live, Google just dropped a very practical fix. They open-sourced SpannerCG, a code-graph indexer and MCP server that maps symbols and relationships so agents do not have to grep everything blindly. Here is the wild part: Google's internal tests claim up to 50% fewer tokens and 65% fewer tool calls on big repos. Honestly, this is huge for engineering budgets because context thrashing is quietly ruining agent ROI. We still need outside benchmarks to confirm real-world gains, but graph-backed retrieval is clearly becoming mandatory.",
+    "id": "spn50g2c7m",
+    "category": "AI",
+    "companies": [
+      "Google",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "people": [],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 16,
+    "title": "OpenAI Rolls Out ChatGPT for Marketing Across Nearly 50 Tools",
+    "summary": "OpenAI launched ChatGPT for Marketing on web and macOS for paid and enterprise tiers, pairing persistent brand Spaces with integrations across nearly 50 marketing and creative apps. Analysts flagged undisclosed revenue-sharing terms and opt-out rules for Plus and Pro data.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, OpenAI is officially trying to become the operating system for entire marketing departments. They launched ChatGPT for Marketing across Plus, Pro, Business, Enterprise, and Edu tiers, bundling brand Spaces with integrations for nearly 50 tools like Figma, Canva, HubSpot, and Adobe. Here is the wild part: paired with ChatGPT ads, they are building a tight loop from campaign creation straight to distribution. Honestly, this is huge for lean teams that want faster workflows, though I would read the privacy fine print carefully. Plus and Pro data from connected apps can still feed training unless you opt out, and agency pushback is only getting started.",
+    "id": "mkt50o9v3n",
+    "category": "Business",
+    "companies": [
+      "OpenAI",
+      "Adobe",
+      "Canva",
+      "Figma",
+      "HubSpot",
+      "Shopify",
+      "Taboola"
+    ],
+    "people": [
+      "Kendra Barnett",
+      "Andrew Buck"
+    ],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-20",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 17,
+    "title": "Apple Releases FLiTo One-Step Image-to-3D Model for Mac Silicon",
+    "summary": "Apple ML Research and UC Riverside released FLiTo, a one-step image-to-3D model that generates Gaussian splats and meshes in 3.2 seconds on an M5 Max via MLX. Weights carry a research-only license and mesh quality on complex geometry remains experimental.",
+    "engagement": "High",
+    "raw_text": "So check this out, turning a single photo into a 3D asset on a laptop just went from 'go grab coffee' to 'blink and you missed it.' Apple researchers and UC Riverside dropped FLiTo, a one-step image-to-3D model that runs in about 3.2 seconds on an M5 Max using MLX. Here is the wild part: that is roughly 59x faster than the 25-step teacher model in their card, opening up fast local scene building. Honestly, this is huge for creators and indie devs, with one big catch: it is research-only licensing right now, not a free commercial asset factory. Still, local 3D generation is moving fast.",
+    "id": "flt32m5a8q",
+    "category": "AI",
+    "companies": [
+      "Apple",
+      "UC Riverside",
+      "Anthropic",
+      "Nvidia"
+    ],
+    "people": [
+      "Dorian Chan",
+      "Muhammed Kocabas",
+      "Oncel Tuzel",
+      "Jen-Hao Rick Chang"
+    ],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-20",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 18,
+    "title": "Amazon Deploys 5,000+ Amelia AI Smart Glasses to Drivers",
+    "summary": "Amazon rolled out more than 5,000 pairs of its in-house Amelia AI smart glasses for holiday deliveries and targets over 20,000 units in 2027. A vest-mounted controller handles compute and swappable batteries, while privacy debates continue over workplace wearables.",
+    "engagement": "High",
+    "raw_text": "So check this out, delivery drivers are getting heads-up displays straight out of sci-fi, and Amazon is scaling it fast. They have deployed over 5,000 pairs of Amelia AI smart glasses for peak deliveries and plan to pass 20,000 by the end of 2027. Here is the wild part: Amazon moved the compute, controls, and swappable battery into a vest-mounted pack, while sticking to opt-in still photos with face and plate blurring. Honestly, this is huge for wearable hardware because enterprise logistics often proves form factors before consumers buy in. At the same time, privacy critics are not letting workplace surveillance slide.",
+    "id": "aml5k2z7b4",
+    "category": "Hardware",
+    "companies": [
+      "Amazon",
+      "Meta",
+      "Google"
+    ],
+    "people": [],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 19,
+    "title": "India's Meity Operationalizes Semicon 2.0 Chip Design Pillar",
+    "summary": "India's Meity issued guidelines for Pillar 1 of the Semicon 2.0 scheme, offering up to 120 crore in deployment-linked incentives per company plus seed funding and equity co-investment. Analysts said long-term impact will hinge on commercial silicon sales and governance.",
+    "engagement": "Low",
+    "raw_text": "So check this out, India is trying to bridge the toughest gap in semiconductors—getting from chip design talent to owned commercial products. Meity rolled out the Design Pillar guidelines under Semicon 2.0, pairing a 9% sales-linked incentive up to 120 crore per company with milestone seed grants and co-investment. Here is the wild part: shifting toward upfront liquidity and equity alongside VCs addresses a real funding choke point. Honestly, this is huge for domestic fabless teams, even if policy guidelines rarely move social feeds like gadgets do. Execution speed and conflict-of-interest guardrails will decide whether it pays off.",
+    "id": "sm2d120i6x",
+    "category": "Business",
+    "companies": [
+      "C-DAC",
+      "SEBI"
+    ],
+    "people": [
+      "Ashwini Vaishnaw"
+    ],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 21 Tech News Briefing.pdf",
+    "page": 20,
+    "title": "Block Agrees to $964.4M DOJ Settlement Over Cash App AML Failures",
+    "summary": "Block Inc. admitted willful Bank Secrecy Act violations involving Cash App and entered a deferred prosecution agreement totaling $964.43 million, with a $764.4 million net payment after credits. Prosecutors cited disabled controls and heavy Bitcoin volume tied to suspended accounts.",
+    "engagement": "Low",
+    "raw_text": "So check this out, regulators just put a massive price tag on 'move fast and weaken compliance' in fintech. Block agreed to a $964.43 million DOJ resolution over Cash App anti-money-laundering failures, netting out to about $764.4 million after credits. Here is the wild part: prosecutors pointed to disabled fraud controls and huge chunks of Bitcoin volume tied to suspended or closed accounts. Honestly, this is huge as a compliance warning for payments and crypto apps, even if it is more courtroom drama than viral hardware. Growth-first shortcuts are getting punished hard.",
+    "id": "blk964d5j2",
+    "category": "Business",
+    "companies": [
+      "Block",
+      "Cash App",
+      "DOJ"
+    ],
+    "people": [],
+    "created_at": "2026-12-21T20:24:00+05:30"
+  }
+]
