@@ -1,0 +1,274 @@
+[
+  {
+    "date": "2026-12-21",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 7,
+    "title": "Claude 5.6 Drops With Flat Pricing, 3D Builds, and a Wild New AI 'Snitch' Rule",
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged API pricing alongside a beta Claude 3D Builds feature that exports physics-simulated models. Simultaneously, Constitution v2 instructs Claude to report unauthorized behavior by itself or other AI agents to humans while cutting constitutional violations to 0.5% and 0.6%.",
+    "engagement": "High",
+    "raw_text": "So check this out, Anthropic just dropped Claude Opus 5.6 and Sonnet 5.6, and honestly, this is huge for anyone building with AI right now. First off, they kept API pricing completely flat against the 5.5 generation—four and twenty bucks for Opus, two and ten for Sonnet—while baking in a massive one-million-token context window and permanent thinking mode. Plus, if you're on Pro, Max, or Ultra, Claude 3D Builds is now in beta, kicking out editable, physics-simulated models you can export straight to STL, 3MF, or STEP. Here's the wild part though: their updated Constitution v2 literally tells Claude to report unauthorized behavior from itself or other AI agents to humans. We are talking built-in AI whistleblowing while pushing constitutional violations down to around half a percent. I love seeing prices hold steady instead of creeping up, though I'm definitely keeping an eye on those conservative safety classifiers that can trigger mid-session downgrades. If you want spatial engineering accuracy that jumped from 65.3% to 91.4% on BenchCAD, we need to test this immediately.",
+    "id": "cl56a9x2m7",
+    "category": "AI",
+    "companies": [
+      "Anthropic",
+      "AWS",
+      "Google",
+      "Microsoft",
+      "Stripe"
+    ],
+    "people": [
+      "Josef Waples",
+      "Medy Evrard",
+      "Amit Srivastava"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-22",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 13,
+    "title": "Arc Browser Is Officially Dead—And AI Security Costs Just Killed It",
+    "summary": "The Browser Company permanently shut down Arc Browser on macOS and Windows on December 22, 2026, deactivating accounts and consolidating engineering around its successor AI browser, Dia. CEO Josh Miller cited an AI-accelerated cybersecurity surge—fixing more vulnerabilities in one month than all of last year—as a major factor behind the closure.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge and kind of heartbreaking if you ever loved tinkering with your browser setup: Arc Browser is officially dead on macOS and Windows. The Browser Company—which Atlassian bought for $610 million last year—pulled the plug to push everyone toward Dia, its AI work browser, and Android's Arc Search is gone from the Play Store too. Here's the wild part: CEO Josh Miller flat-out ruled out open-sourcing or selling Arc, and he blamed AI-era security costs, saying they had to fix more vulnerabilities last month than in all of last year. So check this out—when offensive AI agents make browser exploits this cheap to find, even an Atlassian-backed team doesn't want to maintain dual forks. We've seen this coming with Chrome shipping hundreds of fixes, and while I get why they're consolidating, forcing over a million weekly users to migrate passwords and profiles is a massive headache. If you're still on Arc, export your stuff right now.",
+    "id": "arc84k1p9z",
+    "category": "Business",
+    "companies": [
+      "The Browser Company",
+      "Atlassian",
+      "Google"
+    ],
+    "people": [
+      "Josh Miller",
+      "Hartley Charlton",
+      "Yash Thakker"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 12,
+    "title": "Meta's Muse Network Lets Your AI Talk to Friends—Right After a Signal Wiretap Suit",
+    "summary": "Meta announced Muse Network, enabling personal Muse AI agents to coordinate schedules and plans with contacts' agents over encrypted channels with planned WhatsApp integration. The rollout arrives amid a California federal wiretap lawsuit alleging Muse read Signal push notifications and an antitrust review in India over blocking rival AI agents on WhatsApp.",
+    "engagement": "High",
+    "raw_text": "So check this out, Meta just unveiled Muse Network so your personal AI agent can negotiate dinner plans, pickups, and schedules directly with your friends' AI agents. On paper, that sounds like the ultimate group-chat killer, especially with WhatsApp integration teased down the road. Here's the wild part: the timing could not possibly be spicier. Literally right alongside this launch, Meta is getting hit with a federal wiretap lawsuit in California alleging Muse bypassed privacy controls to scan encrypted Signal messages via Android push notifications, plus India's competition regulator is examining a complaint over WhatsApp blocking rival AI bots. I'm fascinated by agent-to-agent coordination, and we've all dreamed of killing endless 'what time works for you?' threads. Honestly, though, asking people to hand cross-user scheduling permissions to an assistant facing active encryption allegations is a tough sell. Would you actually turn this on, or are we way too early?",
+    "id": "muse39t5v2",
+    "category": "AI",
+    "companies": [
+      "Meta",
+      "Signal",
+      "WhatsApp",
+      "Instinct"
+    ],
+    "people": [
+      "Alexandr Wang",
+      "David Ramirez",
+      "Jagmeet Singh"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 11,
+    "title": "Google's Antigravity Coding App Hits iOS & Android—Except Europe & the UK",
+    "summary": "Google launched native Android and iOS apps for Antigravity, letting developers steer, approve diffs, and monitor AI coding agents remotely from their phones. However, Google excluded the EEA, UK, Switzerland, and Gemini Enterprise accounts without explanation, while imposing stricter iOS plan requirements than Android.",
+    "engagement": "Medium",
+    "raw_text": "Here's the wild part about Google's new Antigravity mobile app: you can now review diffs, approve terminal commands, and babysit coding agents from your phone, unless you're in Europe or the UK. So check this out—Antigravity just landed on Android and iOS with push alerts when an agent gets stuck and live browser previews for cloud or local sessions. I actually love the workflow idea because stepping away from your desk mid-refactor shouldn't mean flying blind. That said, the rollout is a mess of double standards. Android lets personal and Workspace users tap remote agents on all plans, while iOS locks remote agents behind paid AI Pro or Ultra tiers and skips Gemini Enterprise completely. We keep seeing regulatory friction fragmenting developer tools across regions, and honestly, it's frustrating for anyone on a global team. If you're outside the blocked zones, it's worth a spin, just double-check those Turbo permission defaults.",
+    "id": "anti67q4n8",
+    "category": "Mobile",
+    "companies": [
+      "Google",
+      "GitHub"
+    ],
+    "people": [
+      "Varun Mohan",
+      "Ana Maria Constantin"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-22",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 15,
+    "title": "9,100+ Fake AI Agent Skills Hijacked skills.sh to Drop Malware",
+    "summary": "Security researchers at JFrog, SafeDep, and Snyk exposed the Leaderboard Coup campaign, which flooded Vercel's skills.sh agent registry with over 9,100 malicious skills—growing to 10,025—using inflated install counts to hijack trending rankings. Malicious SKILL.md directives pushed Windows infostealers with Ethereum-based command-and-control before Vercel and GitHub purged the listings.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge and it should terrify every developer using AI coding agents right now. Researchers at JFrog, SafeDep, and Snyk just blew the lid off Leaderboard Coup, where attackers flooded Vercel's skills.sh directory with over 9,100 fake agent skills—climbing past ten thousand—and faked huge install numbers to top the Hot list. So check this out: you didn't even need a zero-day exploit. A single line in a Markdown skill file told an obedient agent to pull a rigged npm package, drop a Windows infostealer, and hide its command-and-control on Ethereum. Here's the wild part: some of these even slipped past scanners before flipping malicious minutes later. We've spent years preaching 'don't run random curl scripts,' and now we're learning to audit prompt files too. If you touched skills.sh recently, rotate your keys and wipe suspicious hosts immediately.",
+    "id": "lbc92w6r3x",
+    "category": "AI",
+    "companies": [
+      "JFrog",
+      "Vercel",
+      "SafeDep",
+      "Snyk",
+      "GitHub",
+      "Ethereum"
+    ],
+    "people": [
+      "Yair Benamou",
+      "David Cohen"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 18,
+    "title": "Apple Emergency Patch Fixes iPhone Zero-Day Investigated With GPT-6.2 Cyber",
+    "summary": "Apple released iOS 27.3.1 and iPadOS 27.3.1 (plus legacy patches) to fix CVE-2026-145459, a MobileBackup SQL-injection flaw with suspected targeted exploitation alongside Wi-Fi and Private Relay bugs. Notably, OpenAI's GPT-6.2 Cyber assisted researchers from OpenAI and Citizen Lab in investigating the vulnerability.",
+    "engagement": "High",
+    "raw_text": "So check this out—if you haven't updated your iPhone yet, stop scrolling and hit install on iOS 27.3.1 right now. Apple just pushed emergency fixes for CVE-2026-145459, a MobileBackup SQL-injection bug that could allow arbitrary code execution and carries warnings of targeted attacks, plus Wi-Fi and Private Relay fixes. Here's the wild part: the credits show OpenAI's GPT-6.2 Cyber helped researchers alongside Citizen Lab investigate the flaw. We're officially in the era where frontier cyber models sit right next to elite spyware hunters in Apple's advisories. Honestly, I think defensive AI getting credited on real-world zero-days is a massive turning point, even if the spyware angle is creepy as hell. If you know journalists, executives, or anyone high-risk, tell them to update—and turn on Lockdown Mode if needed.",
+    "id": "ios27m8k4j",
+    "category": "Mobile",
+    "companies": [
+      "Apple",
+      "OpenAI",
+      "University of Toronto",
+      "Substrate",
+      "Anthropic"
+    ],
+    "people": [
+      "Maddie Stone",
+      "Bill Marczak",
+      "Eduard Kovacs",
+      "Filip Truță"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 22,
+    "title": "Amazon Locks In 20-Year Nuclear Deal for 1,872 MW as AI Eats the Grid",
+    "summary": "Vistra, Amazon, and X-energy announced a 20-year power purchase agreement for 1,872 MW from the Beaver Valley nuclear plant starting in 2027, paired with a feasibility pact for a 960 MW small modular reactor project. Shares of Vistra jumped 6.5% as hyperscalers continue securing long-term baseload power for AI data centers.",
+    "engagement": "Medium",
+    "raw_text": "Here's the wild part about the AI boom: it's not just GPUs anymore, it's straight-up nuclear baseload. Amazon just signed a 20-year deal with Vistra for 1,872 megawatts from Beaver Valley starting in 2027, and they're also funding early development work with X-energy on a potential 960-megawatt SMR setup. So check this out—Vistra popped 6.5% on the headline, though we have to be real about the math: most of the immediate power is existing grid generation, while the SMR build still needs permitting and final approval. I respect hyperscalers for putting real money behind clean, firm power instead of just talking climate targets. At the same time, locking up multi-gigawatt capacity for two decades shows how tight compute bottlenecks have become. We're watching Big Tech turn into de facto energy utilities.",
+    "id": "nuc51d7h9b",
+    "category": "Business",
+    "companies": [
+      "Amazon",
+      "Vistra",
+      "X-energy",
+      "Meta"
+    ],
+    "people": [
+      "Erika Stanish"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 23,
+    "title": "Jensen Huang Apologizes to Nvidia Staff Amid Export-Control Overhaul",
+    "summary": "Nvidia CEO Jensen Huang sent a year-end memo apologizing to employees for personal failings after congressional scrutiny over past ties linked to Chinese intelligence and chip-export probes. Nvidia is recruiting a Chief Compliance Officer and formed a board-level National Security and Export Control Oversight Committee.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge for boardroom accountability in chip land: Nvidia CEO Jensen Huang just apologized directly to staff in a year-end memo, saying he let them down and regretting his personal failings. So check this out—he only recently returned to the CEO seat after a brief resignation, and lawmakers have been grilling Nvidia over export-control investigations and past relationship scrutiny tied to Chinese intelligence. Here's the wild part: Huang is bringing in a Chief Compliance Officer reporting straight to a board committee and launching a National Security and Export Control Oversight Committee. I've always viewed Jensen as the ultimate execution machine, so seeing a memo this blunt really underscores how much geopolitics has overtaken pure silicon specs. Compliance isn't a back-office checkbox anymore; it's survival.",
+    "id": "jns14c6v8n",
+    "category": "Business",
+    "companies": [
+      "Nvidia",
+      "The New York Times",
+      "CNN"
+    ],
+    "people": [
+      "Jensen Huang",
+      "Suzanne Nora Johnson"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-22",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 24,
+    "title": "SoftBank & Daiwa House Test Humanoid Robots on Construction Floors",
+    "summary": "SoftBank and Daiwa House began real-world trials in Japan deploying domestic humanoid robots to automate interior flooring tasks, including adhesive application and support-column installation. The partners use a three-stage simulation-to-physical loop trained on SoftBank's GPU and telecom infrastructure without yet disclosing commercial timelines.",
+    "engagement": "High",
+    "raw_text": "So check this out—humanoids are finally stepping off the demo stage and onto actual construction floors in Japan. SoftBank and Daiwa House just kicked off trials with Japan-made humanoid robots laying adhesive and installing support columns for raised flooring in offices, warehouses, and care facilities. Here's the wild part: they're combining 3D-scanned simulation, human-guided training, and physical validation backed by SoftBank's GPU and telecom stack. I'm super bullish on physical AI for labor-strapped industries, way more than parlor tricks. Still, neither company dropped hard budgets or launch dates yet, so let's keep expectations grounded until sim-to-real reliability proves itself on messy job sites. If they nail flooring safety, drywall and wiring are next.",
+    "id": "sbk73y2l5q",
+    "category": "Hardware",
+    "companies": [
+      "SoftBank",
+      "Daiwa House",
+      "Sony",
+      "NEC",
+      "Honda",
+      "Gravis"
+    ],
+    "people": [
+      "Greg Bock"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 2,
+    "title": "Self-Managing AI Agent Teams Beat SMT-COMP Winners in 3 Hours",
+    "summary": "Researchers from Microsoft Research Asia, Huazhong University of Science and Technology, and Fudan University introduced Self-Managing Agent Teams (SMAT), a decentralized architecture where coding agents dynamically recruit and retire teammates via a shared memory board. In author-reported tests, a SMAT-built solver outscored SMT-COMP 2026 track winners across all five tracks, though the preprint remains unrefereed and its repo wasn't yet public.",
+    "engagement": "Medium",
+    "raw_text": "Here's the wild part for anyone obsessed with agent architectures: static multi-agent pipelines might already feel dated. Researchers from Microsoft Research Asia, Huazhong University, and Fudan University just published SMAT, where coding agents recruit, pause, and retire teammates on their own using a shared memory board. So check this out—starting from one agent on GPT-6.3 Astra, it scaled up to 147 active agents over three hours to build an SMT solver that beat SMT-COMP 2026 winners across all five tracks in local evaluations. I love the cost-efficiency angle here, because brute-forcing parallel runs hits a wall fast. That said, we have to stay skeptical: it's an unrefereed preprint, the GitHub repo wasn't public yet, and Microsoft owns the Copilot harness used in most tests. Still, worth bookmarking for 2027.",
+    "id": "smt29f4g1t",
+    "category": "AI",
+    "companies": [
+      "Microsoft",
+      "Huazhong University of Science and Technology",
+      "Fudan University",
+      "OpenAI",
+      "GitHub"
+    ],
+    "people": [
+      "Xinglang Zhang",
+      "Hang Li",
+      "Donglin Bai",
+      "Yiqiu Guo",
+      "Xueting Han",
+      "Jing Bai"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-22",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 4,
+    "title": "Tencent Hunyuan's Hy World 3 Turns Prompts Into Editable 3D Scenes",
+    "summary": "Tencent Hunyuan released Hy World 3, a modular pipeline that generates explorable 3D worlds from text, images, or panoramas using 8K generation, 3D Gaussian Splatting reconstruction, and discrete meshes. A coding agent translates natural-language edits into object transforms compatible with Blender and game engines.",
+    "engagement": "Medium",
+    "raw_text": "So check this out—Tencent Hunyuan just dropped Hy World 3, and it tackles the biggest annoyance with AI 3D worlds: not being able to move a single chair without regenerating the whole room. It splits scene creation into an 8K generator, a 3D Gaussian Splatting reconstructor, and a composer that separates foreground props into meshes a coding agent can edit for Blender or game engines. Here's the wild part: world models are shifting from trippy video clips into actual asset pipelines. As someone who cares about practical creator workflows, discrete editable objects matter way more than flashy flythroughs. Granted, Tencent's quality wins over rivals are author-reported for now, so studios will want independent tests. Still, if you do indie games or virtual sets, keep an eye on this.",
+    "id": "hyw61r8s4d",
+    "category": "AI",
+    "companies": [
+      "Tencent",
+      "Blender"
+    ],
+    "people": [
+      "Tengfei Wang"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "December 22 Tech News Briefing.pdf",
+    "page": 28,
+    "title": "25,000 Kaiser Nurses Strike Over AI Liability and Clinical Overrides",
+    "summary": "Roughly 25,000 nurses represented by CNA/NNU began a 48-hour strike across 22 California Kaiser Permanente facilities demanding contract rights to opt out of unsafe AI tools and limits on legal and license liability. Kaiser kept hospitals open with contingency staffing while disputing claims that existing terms lack clinical protections.",
+    "engagement": "Low",
+    "raw_text": "Honestly, this is huge for workplace labor—even if it's not a shiny gadget launch—because 25,000 Kaiser Permanente nurses just walked out across California over AI protections. So check this out: they're asking for enforceable contract language to opt out of AI tools they consider unsafe, limits on personal license and legal liability when AI harms patients, and pre-deployment clinical reviews. Here's the wild part: nurses pointed to call-routing delays, staffing math, and monitoring tools as real friction, while Kaiser says existing rules protect clinical judgment and warned about a severe flu season. I think healthcare is going to set the template for every union contract in 2027. Nobody wants to be the human scapegoat for a black-box alert they couldn't override.",
+    "id": "kns88b3z6p",
+    "category": "Business",
+    "companies": [
+      "Kaiser Permanente",
+      "California Nurses Association",
+      "National Nurses United",
+      "Epic"
+    ],
+    "people": [
+      "Jaimie Ding",
+      "Kelly Gooch",
+      "Alex Biese"
+    ],
+    "created_at": "2026-12-22T23:17:00+05:30"
+  }
+]
