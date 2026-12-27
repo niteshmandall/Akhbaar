@@ -6,7 +6,7 @@
     "title": "AI Hackers Hit Over 50 Chinese Payment Firms Through ERP Bank Links!",
     "summary": "AI-assisted attackers breached settlement accounts and direct-bank connection interfaces across more than 50 third-party payment institutions in mainland China, causing individual losses reaching several million yuan. According to Caixin reporting cited by Reuters and TechCrunch, the hackers exploited internal ERP and office-automation systems from Kingdee and Yonyou to modify code, bypass manual logins, and trigger fraudulent bank transfers.",
     "engagement": "High",
-    "raw_text": "So check this out, because honestly, this is huge and a massive wake-up call for financial tech everywhere. Over 50 third-party payment companies in mainland China just got hit by AI-powered cyberattacks, and some individual firms reportedly lost several million yuan. Here's the wild part: the attackers didn't just guess passwords on a banking app. They went straight through internal enterprise software and office-automation links running on Kingdee and Yonyou systems. Once inside, they modified internal code to skip manual logins and fired off fraudulent transfer orders directly to banks over automated interfaces. Industry insiders are calling this the first major incident of its kind in mainland China, right as AI-assisted financial attacks have been surging globally since late September. Vendors are now scrambling to warn clients to add secondary confirmations or temporarily pause direct-bank transfers, while Chinese regulators issued alerts. I think this proves that the weakest link in modern banking isn't always the bank itself—it's the automated software bridges sitting quietly behind it.",
+    "raw_text": "So check this out, because honestly, this is huge and a massive wake-up call for financial tech everywhere. Over 50 third-party payment companies in mainland China just got hit by AI-powered cyberattacks, and some individual firms reportedly lost several million yuan. Here's the wild part: the attackers didn't just guess passwords on a banking app. They went straight through internal enterprise software and office-automation links running on Kingdee and Yonyou systems. Once inside, they modified internal code to skip manual logins and fired off fraudulent transfer orders directly to banks over automated interfaces. Industry insiders are calling this the first major incident of its kind in mainland China, right as AI-assisted financial attacks have been surging globally since late September. Vendors are now scrambling to warn clients to add secondary confirmations or temporarily pause direct-bank transfers, while Chinese regulators issued alerts. I think this proves that the weakest link in modern banking isn't always the bank itself\u2014it's the automated software bridges sitting quietly behind it.",
     "id": "p7k4m9x2q1",
     "category": "Cybersecurity",
     "companies": [
@@ -14,16 +14,18 @@
       "Yonyou Network Technology Co."
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/p7k4m9x2q1.png",
+    "image_prompt": "Realistic high-quality news photo, dim server-room at night, glowing network cables and blurred firewall screens, shadowy silhouette of \u201cAI\u201d hacker at workstation, faint outlines of ERP/finance dashboards, ominous blue-red lighting, cyber breach atmosphere, subtle China-themed skyline bokeh, no text, cinematic depth of field."
   },
   {
     "date": "2026-12-25",
     "source_file": "December 27 Tech News Briefing",
     "page": 1,
-    "title": "Coinbase Patched a Christmas Day Exploit—After ~$80M–$86M+ Vanished!",
+    "title": "Coinbase Patched a Christmas Day Exploit\u2014After ~$80M\u2013$86M+ Vanished!",
     "summary": "Coinbase confirmed that attackers exploited a deposit-processing software vulnerability on Christmas Day, draining corporate cash before engineers patched the flaw the same day. Chief Security Officer Jeff Lunglhofer said no customer funds were affected, while blockchain trackers Lookonchain and Bitquery estimated roughly $80 million to over $86 million in stolen assets, led by about $81.4 million in USDC.",
     "engagement": "High",
-    "raw_text": "So check this out, because someone definitely skipped Christmas dinner at Coinbase headquarters this year. On December 25, attackers found a software vulnerability right inside Coinbase's deposit-processing pipeline and drained corporate cash before engineers managed to patch it that very same day. Now here's the good news if you hold crypto there: Chief Security Officer Jeff Lunglhofer confirmed that zero customer funds or user accounts were impacted, and core trading stayed up and running. He called the loss a small amount of corporate cash without sharing an official number. Here's the wild part, though: independent blockchain trackers like Lookonchain and Bitquery—plus reporting confirmed by The Block—put the drain at roughly $80 million to over $86 million, mostly around $81.4 million in USDC along with a smaller slice of cbBTC. Coinbase is now working with law enforcement to trace where those assets went. Honestly, we always talk about wallet hacks, but this proves that plain old business-logic bugs inside deposit code can still turn into an eight-figure holiday nightmare in minutes.",
+    "raw_text": "So check this out, because someone definitely skipped Christmas dinner at Coinbase headquarters this year. On December 25, attackers found a software vulnerability right inside Coinbase's deposit-processing pipeline and drained corporate cash before engineers managed to patch it that very same day. Now here's the good news if you hold crypto there: Chief Security Officer Jeff Lunglhofer confirmed that zero customer funds or user accounts were impacted, and core trading stayed up and running. He called the loss a small amount of corporate cash without sharing an official number. Here's the wild part, though: independent blockchain trackers like Lookonchain and Bitquery\u2014plus reporting confirmed by The Block\u2014put the drain at roughly $80 million to over $86 million, mostly around $81.4 million in USDC along with a smaller slice of cbBTC. Coinbase is now working with law enforcement to trace where those assets went. Honestly, we always talk about wallet hacks, but this proves that plain old business-logic bugs inside deposit code can still turn into an eight-figure holiday nightmare in minutes.",
     "id": "c3r8n5v1b6",
     "category": "Cybersecurity",
     "companies": [
@@ -34,7 +36,9 @@
     "people": [
       "Jeff Lunglhofer"
     ],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/c3r8n5v1b6.png",
+    "image_prompt": "Breaking-news style cyber scene: dim server room on Christmas night, flashing security alerts, engineers in hoodies patching code on glowing monitors, shadowy hacker silhouettes near a vault-like crypto wallet icon, swirling blockchain particle trails and draining money streams, moody blue-red lighting, ultra-realistic, high detail, no text."
   },
   {
     "date": "2026-12-27",
@@ -43,7 +47,7 @@
     "title": "Vodafone UK Confirms Data Breach Exposing Bank Details of Under 25,000 Users",
     "summary": "Vodafone UK confirmed a cyber breach affecting fewer than 25,000 customers after detecting unauthorized access in limited parts of its digital environment on December 22, 2026. Customer notices sent on December 27 warned that exposed information could include email addresses, contact details, bank account numbers, sort codes, and partial card details, though PINs and passwords remained untouched.",
     "engagement": "High",
-    "raw_text": "So check this out—if you're a Vodafone UK customer, you definitely need to check your inbox right now. The telecom giant just confirmed a data breach impacting fewer than 25,000 customers after spotting unauthorized access in limited parts of its digital systems back on December 22. To their credit, they took the affected systems offline immediately, and core mobile and telecom services kept running without a hitch. They've also notified the UK Information Commissioner's Office. Here's the concerning part, though: the warning emails going out starting December 27 explain that exposed records can vary by person and may include email addresses, personal contact details, recent device purchases, bank account numbers, sort codes, and partial payment card info. Thankfully, passwords, account PINs, and online banking logins were not exposed. Still, we all know what scammers can do once they match your email and phone number with your banking sort code. I'd be watching for phishing texts and unusual direct debits like a hawk over the next few weeks.",
+    "raw_text": "So check this out\u2014if you're a Vodafone UK customer, you definitely need to check your inbox right now. The telecom giant just confirmed a data breach impacting fewer than 25,000 customers after spotting unauthorized access in limited parts of its digital systems back on December 22. To their credit, they took the affected systems offline immediately, and core mobile and telecom services kept running without a hitch. They've also notified the UK Information Commissioner's Office. Here's the concerning part, though: the warning emails going out starting December 27 explain that exposed records can vary by person and may include email addresses, personal contact details, recent device purchases, bank account numbers, sort codes, and partial payment card info. Thankfully, passwords, account PINs, and online banking logins were not exposed. Still, we all know what scammers can do once they match your email and phone number with your banking sort code. I'd be watching for phishing texts and unusual direct debits like a hawk over the next few weeks.",
     "id": "v9d2w6t4j8",
     "category": "Cybersecurity",
     "companies": [
@@ -51,7 +55,9 @@
       "Information Commissioner's Office"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/v9d2w6t4j8.png",
+    "image_prompt": "Photorealistic newsroom scene: blurred Vodafone-style red tech screens, a masked cyber analyst reviewing sensitive alerts on monitors, subtle lock-and-data breach visual overlays, cool dramatic lighting, shallow depth of field, concerned atmosphere, realistic UK office setting, high detail, no text, no logos."
   },
   {
     "date": "2026-12-27",
@@ -60,7 +66,7 @@
     "title": "NASA & CSA Just Replaced a 780-lb Failed ISS Cooling Pump in a 6-Hour Spacewalk!",
     "summary": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk completed a 6-hour, 9-minute U.S. Spacewalk 103 to swap out a failed 780-pound External Thermal Control System Loop B ammonia pump module on the International Space Station. After working around a jammed disconnect encountered on Christmas Eve, ground control confirmed the spare pump passed its initial motor aliveness test, with Spacewalk 104 planned for no earlier than December 29.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge—and easily one of the coolest engineering saves of the holiday season. On December 27, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk floated outside the International Space Station for a grueling 6-hour and 9-minute spacewalk to replace a failed 780-pound ammonia cooling pump. That Loop B pump had shut down on December 21 after an upstream voltage spike tripped a power controller, knocking out the station's thermal redundancy and forcing crews to power down gear across Harmony, Columbus, and Kibo. Here's the wild part: during the earlier Christmas Eve spacewalk, they hit a jammed quick-disconnect mechanism. So engineers at Johnson Space Center rapidly dreamed up a workaround—actually disassembling a bail handle lever in orbit—to free the line. They bolted the spare pump into place, hooked up the electrical cables, and mission control confirmed it passed its aliveness test. Now they're gearing up for Spacewalk 104 as early as December 29 to finish the fluid connections. We take orbital plumbing for granted, until astronauts literally rebuild it mid-flight.",
+    "raw_text": "Honestly, this is huge\u2014and easily one of the coolest engineering saves of the holiday season. On December 27, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk floated outside the International Space Station for a grueling 6-hour and 9-minute spacewalk to replace a failed 780-pound ammonia cooling pump. That Loop B pump had shut down on December 21 after an upstream voltage spike tripped a power controller, knocking out the station's thermal redundancy and forcing crews to power down gear across Harmony, Columbus, and Kibo. Here's the wild part: during the earlier Christmas Eve spacewalk, they hit a jammed quick-disconnect mechanism. So engineers at Johnson Space Center rapidly dreamed up a workaround\u2014actually disassembling a bail handle lever in orbit\u2014to free the line. They bolted the spare pump into place, hooked up the electrical cables, and mission control confirmed it passed its aliveness test. Now they're gearing up for Spacewalk 104 as early as December 29 to finish the fluid connections. We take orbital plumbing for granted, until astronauts literally rebuild it mid-flight.",
     "id": "n6s1q8h3z5",
     "category": "Science",
     "companies": [
@@ -72,7 +78,9 @@
       "Anil Menon",
       "Joshua Kutryk"
     ],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/n6s1q8h3z5.png",
+    "image_prompt": "Realistic ISS spacewalk scene: NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk in EVA suits outside the International Space Station, maneuvering around a large ammonia pump module (~780 lb) on the External Thermal Control System Loop B. Earth blue arc, tense bright lighting, dramatic, high-detail, news photo style."
   },
   {
     "date": "2026-12-27",
@@ -81,14 +89,16 @@
     "title": "Rocket Lab Caps a Flawless 2026: Record 26 Electron Launches, 100% Success!",
     "summary": "Rocket Lab launched 'The Fast And The Curious' from Launch Complex 1 in Mahia, New Zealand, deploying an Earth-observation satellite into a 470 km orbit for a confidential commercial customer. The mission marked the company's 105th overall Electron flight and a record 26th launch of 2026, closing the year with a 100% success rate across all Electron and HASTE flights.",
     "engagement": "High",
-    "raw_text": "So check this out, because quietly, without half the social-media fireworks of giant rockets, Rocket Lab just wrapped up an absolutely monster year. On December 27, they lifted off from Launch Complex 1 in Mahia, New Zealand, on a mission playfully titled 'The Fast And The Curious,' placing a commercial Earth-observation satellite into a 470-kilometer low Earth orbit. That was their second flight in under two weeks for the same confidential customer under a multi-year contract. Here's the wild part: it marked Electron's 105th overall mission and Rocket Lab's 26th launch of 2026, shattering their annual launch record for a fifth straight year—while keeping a spotless 100 percent mission success rate across every Electron and HASTE flight this year. Entering 2027, they're sitting on a backlog of more than 100 launches, opening a Kodiak, Alaska site, and gearing up to debut their bigger medium-lift Neutron rocket. I love seeing consistency like this in aerospace. In the launch business, reliability is the ultimate moat, and right now nobody touches Rocket Lab in dedicated small launch.",
+    "raw_text": "So check this out, because quietly, without half the social-media fireworks of giant rockets, Rocket Lab just wrapped up an absolutely monster year. On December 27, they lifted off from Launch Complex 1 in Mahia, New Zealand, on a mission playfully titled 'The Fast And The Curious,' placing a commercial Earth-observation satellite into a 470-kilometer low Earth orbit. That was their second flight in under two weeks for the same confidential customer under a multi-year contract. Here's the wild part: it marked Electron's 105th overall mission and Rocket Lab's 26th launch of 2026, shattering their annual launch record for a fifth straight year\u2014while keeping a spotless 100 percent mission success rate across every Electron and HASTE flight this year. Entering 2027, they're sitting on a backlog of more than 100 launches, opening a Kodiak, Alaska site, and gearing up to debut their bigger medium-lift Neutron rocket. I love seeing consistency like this in aerospace. In the launch business, reliability is the ultimate moat, and right now nobody touches Rocket Lab in dedicated small launch.",
     "id": "r4l9p2y7m1",
     "category": "Hardware",
     "companies": [
       "Rocket Lab"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/r4l9p2y7m1.png",
+    "image_prompt": "Photorealistic dawn launch at Rocket Lab\u2019s Launch Complex 1, Mahia NZ: Electron rocket rising with bright plume, Earth-observation satellite deploy in space, dramatic clouds, cinematic lighting, crisp details, newsworthy realism, no text, wide angle, high contrast."
   },
   {
     "date": "2026-12-25",
@@ -97,14 +107,16 @@
     "title": "Tesla FSD v15.2 Drops With Grok Voice Control & 'Tap-to-Go' Parking!",
     "summary": "Tesla started rolling out software update 2026.44.25.15 with Full Self-Driving (Supervised) v15.2 to Early Access Hardware 4 vehicles in the United States and Canada. The Holiday Update introduces 'Start FSD with Grok' voice commands for adjusting routes, stops, and speed profiles, alongside a 'Tap to Go' touchscreen interface for automated parking and curb pullbacks.",
     "engagement": "High",
-    "raw_text": "So check this out—Tesla's Holiday Update just gave self-driving cars a conversational co-pilot. Starting Christmas night into December 26, Tesla began pushing software build 2026.44.25.15, bundling Full Self-Driving Supervised v15.2, to Early Access testers driving Hardware 4 vehicles across the US and Canada. Here's the wild part: it debuts a feature called 'Start FSD with Grok,' meaning you can literally talk to the car in natural language to kick off self-driving, change your speed profile, tweak your route, add stops, or swap your destination without digging through menus. On top of that, there's a brand-new 'Tap to Go' and 'Tap-to-Park' experience inside the Reality View screen—you just tap the exact parking spot or curb pullback area you want, and the car handles the maneuver. Remember, it's still supervised and currently rolling out to Early Access AI4 owners, not the entire fleet yet. Still, I think blending voice AI directly into driving controls is where every car interface is headed next. Would you trust a voice command to reroute you on the highway?",
+    "raw_text": "So check this out\u2014Tesla's Holiday Update just gave self-driving cars a conversational co-pilot. Starting Christmas night into December 26, Tesla began pushing software build 2026.44.25.15, bundling Full Self-Driving Supervised v15.2, to Early Access testers driving Hardware 4 vehicles across the US and Canada. Here's the wild part: it debuts a feature called 'Start FSD with Grok,' meaning you can literally talk to the car in natural language to kick off self-driving, change your speed profile, tweak your route, add stops, or swap your destination without digging through menus. On top of that, there's a brand-new 'Tap to Go' and 'Tap-to-Park' experience inside the Reality View screen\u2014you just tap the exact parking spot or curb pullback area you want, and the car handles the maneuver. Remember, it's still supervised and currently rolling out to Early Access AI4 owners, not the entire fleet yet. Still, I think blending voice AI directly into driving controls is where every car interface is headed next. Would you trust a voice command to reroute you on the highway?",
     "id": "t8f5k1g9w3",
     "category": "Hardware",
     "companies": [
       "Tesla"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/t8f5k1g9w3.png",
+    "image_prompt": "Ultra-realistic newsroom-style photo, dusk suburban street with a Model S/X charging forward; screen glow shows generic UI shapes, no text; a driver gestures to a near-dashboard mic icon, soft lights and reflections; snowy curbside parking bay with car aligning for \u201ctap-to-go\u201d; cinematic, high detail, natural colors, shallow depth of field."
   },
   {
     "date": "2026-12-25",
@@ -113,7 +125,7 @@
     "title": "China Just Cut 12,200 University Degree Programs in a Massive Pivot to AI!",
     "summary": "CNN Business reported using China Ministry of Education data that Chinese universities closed or suspended 12,200 undergraduate degree programs between 2021 and 2025 while launching 10,200 new ones, reshaping over 30% of programs nationwide. Cuts heavily hit arts, humanities, languages, and traditional management, shifting resources into AI, robotics, mathematics, semiconductors, and embodied intelligence.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge, and if you're a student or parent wondering what AI is doing to higher education, look at this number. According to China's Ministry of Education data reported by CNN Business, Chinese universities cut or suspended a staggering 12,200 undergraduate degree programs between 2021 and 2025—while launching 10,200 brand-new ones. We're talking about more than 30 percent of all university programs getting reshaped in just a few years. Here's the wild part: the closures hit arts, humanities, foreign languages, photography, journalism, and traditional management the hardest, even affecting major schools like Fudan University and the Communication University of China. Meanwhile, the fresh funding is pouring straight into AI, robotics, math, semiconductors, and something called 'embodied intelligence.' Not everyone on campus is cheering, though—one Chinese professor quoted in the report called the rush 'superficial, reckless, and shortsighted.' I get why governments panic about graduate unemployment and global tech competition, but cutting thousands of humanities tracks at once is a massive generational bet. Do we really want every university looking like a robotics bootcamp?",
+    "raw_text": "Honestly, this is huge, and if you're a student or parent wondering what AI is doing to higher education, look at this number. According to China's Ministry of Education data reported by CNN Business, Chinese universities cut or suspended a staggering 12,200 undergraduate degree programs between 2021 and 2025\u2014while launching 10,200 brand-new ones. We're talking about more than 30 percent of all university programs getting reshaped in just a few years. Here's the wild part: the closures hit arts, humanities, foreign languages, photography, journalism, and traditional management the hardest, even affecting major schools like Fudan University and the Communication University of China. Meanwhile, the fresh funding is pouring straight into AI, robotics, math, semiconductors, and something called 'embodied intelligence.' Not everyone on campus is cheering, though\u2014one Chinese professor quoted in the report called the rush 'superficial, reckless, and shortsighted.' I get why governments panic about graduate unemployment and global tech competition, but cutting thousands of humanities tracks at once is a massive generational bet. Do we really want every university looking like a robotics bootcamp?",
     "id": "e2u7b4c6n9",
     "category": "Business",
     "companies": [
@@ -125,16 +137,18 @@
     "people": [
       "Sylvie Zhuang"
     ],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/e2u7b4c6n9.png",
+    "image_prompt": "Photorealistic news photo: modern Chinese university campus at dusk, silhouette of students, educators near a large empty corridor; background shows new AI lab, robots, semiconductor chips glowing; contrast with closed department wing, muted colors, cinematic lighting, realistic depth of field, high detail."
   },
   {
     "date": "2026-12-26",
     "source_file": "December 27 Tech News Briefing",
     "page": 1,
     "title": "Public Distrust Hits Boiling Point: AI Pessimism Doubles Optimism in 6 Nations!",
-    "summary": "A YouGov survey reported by The Guardian across Denmark, France, Germany, Italy, the UK, and the US found pessimism about AI's societal impact outstripping optimism roughly two-to-one, with 39%–53% pessimistic versus 17%–24% optimistic. Between 62% and 80% of respondents expressed little or no confidence that AI companies will develop the technology responsibly, and 54%–61% supported slowing AI development.",
+    "summary": "A YouGov survey reported by The Guardian across Denmark, France, Germany, Italy, the UK, and the US found pessimism about AI's societal impact outstripping optimism roughly two-to-one, with 39%\u201353% pessimistic versus 17%\u201324% optimistic. Between 62% and 80% of respondents expressed little or no confidence that AI companies will develop the technology responsibly, and 54%\u201361% supported slowing AI development.",
     "engagement": "High",
-    "raw_text": "So check this out, because sometimes we live inside such a loud tech bubble that we forget how regular people actually feel about AI. A brand-new YouGov survey across six Western nations—Denmark, France, Germany, Italy, the UK, and the United States—just dropped via The Guardian, and the numbers are brutal for big AI labs. In every single country surveyed, public pessimism about AI's impact on society beat optimism roughly two to one: between 39 and 53 percent of people are pessimistic, compared to just 17 to 24 percent who feel optimistic. Here's the wild part: a massive 62 to 80 percent say they have little or no trust that AI companies will develop this technology responsibly. And majorities between 54 and 61 percent actually want governments to slow the pace of AI development down—not stop it totally, just hit the brakes a bit. Honestly, I'm not even shocked. When people see nonstop hype, security scares, and massive spending without feeling safer, trust evaporates fast. Heading into 2027, that gap is going to drive serious political pressure.",
+    "raw_text": "So check this out, because sometimes we live inside such a loud tech bubble that we forget how regular people actually feel about AI. A brand-new YouGov survey across six Western nations\u2014Denmark, France, Germany, Italy, the UK, and the United States\u2014just dropped via The Guardian, and the numbers are brutal for big AI labs. In every single country surveyed, public pessimism about AI's impact on society beat optimism roughly two to one: between 39 and 53 percent of people are pessimistic, compared to just 17 to 24 percent who feel optimistic. Here's the wild part: a massive 62 to 80 percent say they have little or no trust that AI companies will develop this technology responsibly. And majorities between 54 and 61 percent actually want governments to slow the pace of AI development down\u2014not stop it totally, just hit the brakes a bit. Honestly, I'm not even shocked. When people see nonstop hype, security scares, and massive spending without feeling safer, trust evaporates fast. Heading into 2027, that gap is going to drive serious political pressure.",
     "id": "y5g3x8m2k7",
     "category": "Business",
     "companies": [
@@ -142,7 +156,9 @@
       "The Guardian"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/y5g3x8m2k7.png",
+    "image_prompt": "Cinematic newsroom photo: a split-screen crowd silhouette across 6 blurred flags (Denmark, France, Germany, Italy, UK, US). Foreground shows concerned faces, dark tones; background: glowing AI hologram cloud with fractured circuitry. Moody, realistic, high-contrast, shallow depth of field, no text."
   },
   {
     "date": "2026-12-27",
@@ -151,7 +167,7 @@
     "title": "Google DeepMind Locks Down Gemini Carbon & Neon Against Encryption-Breaking Prompts",
     "summary": "Google DeepMind rolled out dedicated cryptanalysis safeguards for its Gemini Carbon and Gemini Neon models while updating Google's Generative AI Prohibited Use Policy to block prompts aimed at weakening widely used encryption. The guardrails allow defensive uses such as post-quantum cryptography migration, standard library security audits, and textbook study, following a December 2 NSA, CISA, and ONCD advisory.",
     "engagement": "Medium",
-    "raw_text": "So check this out, because Google DeepMind just quietly drew a very sharp line in the sand on AI and encryption. On December 27, DeepMind announced dedicated cryptanalysis safeguards rolling out inside Gemini Carbon and Gemini Neon, paired with an update to Google's Prohibited Use Policy banning requests meant to weaken widely used encryption. Specifically, these new guardrails target three things: breaking established cryptographic schemes, undermining the math hardness assumptions behind them, and shrinking complexity-class gaps that protect our security. Now here's the smart part—we don't want security engineers locked out of doing good work, so DeepMind kept clear carve-outs for defensive and educational tasks. You can still use Gemini to port legacy code to post-quantum cryptography, audit software with standard crypto libraries, study textbook cryptography, and verify math proofs. The timing lines up directly with that December 2 joint advisory from the NSA, CISA, and the Office of the National Cyber Director pushing faster post-quantum migration. Honestly, this is the kind of nuanced guardrail I actually like seeing before dual-use AI gets any stronger.",
+    "raw_text": "So check this out, because Google DeepMind just quietly drew a very sharp line in the sand on AI and encryption. On December 27, DeepMind announced dedicated cryptanalysis safeguards rolling out inside Gemini Carbon and Gemini Neon, paired with an update to Google's Prohibited Use Policy banning requests meant to weaken widely used encryption. Specifically, these new guardrails target three things: breaking established cryptographic schemes, undermining the math hardness assumptions behind them, and shrinking complexity-class gaps that protect our security. Now here's the smart part\u2014we don't want security engineers locked out of doing good work, so DeepMind kept clear carve-outs for defensive and educational tasks. You can still use Gemini to port legacy code to post-quantum cryptography, audit software with standard crypto libraries, study textbook cryptography, and verify math proofs. The timing lines up directly with that December 2 joint advisory from the NSA, CISA, and the Office of the National Cyber Director pushing faster post-quantum migration. Honestly, this is the kind of nuanced guardrail I actually like seeing before dual-use AI gets any stronger.",
     "id": "g1c6z9d4r2",
     "category": "AI",
     "companies": [
@@ -162,7 +178,9 @@
       "Office of the National Cyber Director"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/g1c6z9d4r2.png",
+    "image_prompt": "Realistic newsroom photo style: Google DeepMind servers behind glass, glowing cybersecurity HUD shields, subtle padlock and quantum circuit motifs, neon-blue and carbon-gray lighting, tense security mood, abstract key fragments forming safe patterns, shallow depth of field, high detail, no text, no logos."
   },
   {
     "date": "2026-12-25",
@@ -171,30 +189,34 @@
     "title": "Forget Chromium: Blood Browser Is a 26 MB Headless Browser Built for AI Agents!",
     "summary": "Context.dev open-sourced Blood Browser v0.1.1 under the MIT license, shipping a single ~26 MB executable written in a custom language called Blood with zero Chromium code, its own HTML/layout/JavaScript stack, and a built-in MCP server. Internal benchmarks reported roughly 29 MB of RAM across a 933-page crawl compared with over 1,011 MB for headless Chromium, helping the repo pass 2,100 GitHub stars over the weekend.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you build AI agents or run scrapers—because spinning up full headless Chromium just to read a webpage has always felt absurdly heavy. Context.dev just open-sourced Blood Browser v0.1.1 under the MIT license, and it packs an entire headless browser into a single 26-megabyte executable with zero Chromium code inside. It's written from scratch in a custom language called Blood, complete with its own HTML parser, layout engine, and JavaScript interpreter. Here's the wild part: it ships with a built-in Model Context Protocol server ready for tools like Claude Code, Cursor, and Codex, plus drop-in compatibility with Playwright, Puppeteer, and Selenium. In Context.dev's own benchmarks crawling 933 pages, Blood Browser used about 29 megabytes of RAM—compared to over a gigabyte for headless Chromium. Of course, I always want to see third-party stress tests on gnarly modern web apps before calling Chromium dead, and the repo already flew past 2,100 GitHub stars this weekend. Still, lightweight agent-native runtimes like this are clearly going to save developers serious cloud bills.",
+    "raw_text": "So check this out if you build AI agents or run scrapers\u2014because spinning up full headless Chromium just to read a webpage has always felt absurdly heavy. Context.dev just open-sourced Blood Browser v0.1.1 under the MIT license, and it packs an entire headless browser into a single 26-megabyte executable with zero Chromium code inside. It's written from scratch in a custom language called Blood, complete with its own HTML parser, layout engine, and JavaScript interpreter. Here's the wild part: it ships with a built-in Model Context Protocol server ready for tools like Claude Code, Cursor, and Codex, plus drop-in compatibility with Playwright, Puppeteer, and Selenium. In Context.dev's own benchmarks crawling 933 pages, Blood Browser used about 29 megabytes of RAM\u2014compared to over a gigabyte for headless Chromium. Of course, I always want to see third-party stress tests on gnarly modern web apps before calling Chromium dead, and the repo already flew past 2,100 GitHub stars this weekend. Still, lightweight agent-native runtimes like this are clearly going to save developers serious cloud bills.",
     "id": "b4w8h2q7s5",
     "category": "AI",
     "companies": [
       "Context.dev"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/b4w8h2q7s5.png",
+    "image_prompt": "Futuristic tech news scene: a compact sleek \u201cheadless browser\u201d device icon emitting faint wireframe pages into a server glow, AI agent silhouettes, tiny MCP node connections, muted blue/black palette, cinematic lighting, ultra-detailed, realistic, no text, sharp focus."
   },
   {
     "date": "2026-12-26",
     "source_file": "December 27 Tech News Briefing",
     "page": 1,
-    "title": "zLLM Claims 15x–21x Faster Local RAG Using Paged INT4 KV-Cache Offloading!",
-    "summary": "Independent developer Muhammad Sadiyev released zLLM, an Apache-2.0 zero-dependency C and Python inference engine that precomputes, INT4-quantizes, compresses, and pages KV caches from NVMe storage instead of re-reading raw document text. On Qwen2.5-1.5B-Instruct, repository benchmarks reported a 15.45× Time-to-First-Token speedup on an RTX 4050 and 18.4×–21.5× gains on CPUs, though reviewers cautioned the tests target narrow single-document baselines.",
+    "title": "zLLM Claims 15x\u201321x Faster Local RAG Using Paged INT4 KV-Cache Offloading!",
+    "summary": "Independent developer Muhammad Sadiyev released zLLM, an Apache-2.0 zero-dependency C and Python inference engine that precomputes, INT4-quantizes, compresses, and pages KV caches from NVMe storage instead of re-reading raw document text. On Qwen2.5-1.5B-Instruct, repository benchmarks reported a 15.45\u00d7 Time-to-First-Token speedup on an RTX 4050 and 18.4\u00d7\u201321.5\u00d7 gains on CPUs, though reviewers cautioned the tests target narrow single-document baselines.",
     "engagement": "Medium",
-    "raw_text": "So check this out for anyone running local AI on a laptop—because waiting seven or eight seconds just for a small model to read your PDF kills the whole vibe. Developer Muhammad Sadiyev just open-sourced zLLM, a zero-dependency C and Python inference engine built specifically to speed up local RAG prefill. Instead of forcing your chip to re-process raw document text on every single question, zLLM precomputes the KV cache, quantizes it to INT4 with attention-sink preservation, compresses it with zstd, and pages it smoothly off your NVMe SSD. In the repo's benchmarks using Qwen2.5-1.5B-Instruct, Time-to-First-Token dropped from around 7.8 seconds down to half a second on a 6-gigabyte RTX 4050—roughly a 15.45x speedup—with CPU runs reporting 18.4x to 21.5x faster starts. Now, let's keep it grounded: technical reviewers rightly pointed out that these numbers compare against raw-text baselines on single documents, and peak CPU speed relies on AVX-512 support. Even with those caveats, I love seeing clever systems engineering squeeze way more out of hardware we already own.",
+    "raw_text": "So check this out for anyone running local AI on a laptop\u2014because waiting seven or eight seconds just for a small model to read your PDF kills the whole vibe. Developer Muhammad Sadiyev just open-sourced zLLM, a zero-dependency C and Python inference engine built specifically to speed up local RAG prefill. Instead of forcing your chip to re-process raw document text on every single question, zLLM precomputes the KV cache, quantizes it to INT4 with attention-sink preservation, compresses it with zstd, and pages it smoothly off your NVMe SSD. In the repo's benchmarks using Qwen2.5-1.5B-Instruct, Time-to-First-Token dropped from around 7.8 seconds down to half a second on a 6-gigabyte RTX 4050\u2014roughly a 15.45x speedup\u2014with CPU runs reporting 18.4x to 21.5x faster starts. Now, let's keep it grounded: technical reviewers rightly pointed out that these numbers compare against raw-text baselines on single documents, and peak CPU speed relies on AVX-512 support. Even with those caveats, I love seeing clever systems engineering squeeze way more out of hardware we already own.",
     "id": "z2m9v5k1x4",
     "category": "AI",
     "companies": [],
     "people": [
       "Muhammad Sadiyev"
     ],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/z2m9v5k1x4.png",
+    "image_prompt": "Futuristic newsroom tech illustration: a glowing AI chip beside a 3D NVMe drive funneling compressed INT4 data into a transparent \u201cKV cache\u201d grid, with paged memory blocks flowing like tiles; split-screen showing PC GPU and CPU cores; sleek teal/orange lighting, crisp photorealism, subtle motion blur."
   },
   {
     "date": "2026-12-24",
@@ -210,16 +232,18 @@
       "Offensive Security"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/k7x3r8p2w6.png",
+    "image_prompt": "Realistic news photo: sleek laptop running Linux desktop glow, subtle cyber-themed background with neon light trails, faint radar/cryptography icons as bokeh, alongside Raspberry Pi and a smartwatch showing generic security interface; dramatic moody lighting, high detail, crisp focus, cinematic."
   },
   {
     "date": "2026-12-25",
     "source_file": "December 27 Tech News Briefing",
     "page": 1,
     "title": "Multi-Agent AI 'Ramulus' Solves a Nearly 40-Year-Old Geometry Problem!",
-    "summary": "USTC researchers published arXiv:2612.41435 introducing Ramulus, a multi-agent system that stores research threads inside a deterministic external claim-and-route tree across extended sessions. Using interval-arithmetic certification, Ramulus produced two independent proofs pinpointing the worst-case stretch factor of planar Delaunay triangulations—previously bounded between 1.5932 and 1.5949—at 1.5934986...",
+    "summary": "USTC researchers published arXiv:2612.41435 introducing Ramulus, a multi-agent system that stores research threads inside a deterministic external claim-and-route tree across extended sessions. Using interval-arithmetic certification, Ramulus produced two independent proofs pinpointing the worst-case stretch factor of planar Delaunay triangulations\u2014previously bounded between 1.5932 and 1.5949\u2014at 1.5934986...",
     "engagement": "Medium",
-    "raw_text": "Honestly, this is huge for how we think about AI doing real science—not just flashy demos. Researchers at the University of Science and Technology of China just published a paper called Ramulus, a multi-agent system built to stay coherent across long, multi-session research projects. Instead of cramming everything into one messy chat window that slowly loses the plot, Ramulus saves hypotheses inside an external claim-and-route research tree managed by deterministic code, letting fresh agents pick up cleanly where previous runs stopped. Here's the wild part: they aimed it at a nearly 40-year-old open problem in computational geometry—the worst-case stretch factor of planar Delaunay triangulations, which mathematicians had only trapped between 1.5932 and 1.5949. Ramulus didn't just guess an answer; it generated two completely independent proofs certified with interval arithmetic, pinning the exact bound at 1.5934986... and even bypassing the chains-of-disks approach researchers leaned on since 2011. I think this is the blueprint for 2027: smarter orchestration around frozen models unlocking breakthroughs that single prompts simply cannot reach.",
+    "raw_text": "Honestly, this is huge for how we think about AI doing real science\u2014not just flashy demos. Researchers at the University of Science and Technology of China just published a paper called Ramulus, a multi-agent system built to stay coherent across long, multi-session research projects. Instead of cramming everything into one messy chat window that slowly loses the plot, Ramulus saves hypotheses inside an external claim-and-route research tree managed by deterministic code, letting fresh agents pick up cleanly where previous runs stopped. Here's the wild part: they aimed it at a nearly 40-year-old open problem in computational geometry\u2014the worst-case stretch factor of planar Delaunay triangulations, which mathematicians had only trapped between 1.5932 and 1.5949. Ramulus didn't just guess an answer; it generated two completely independent proofs certified with interval arithmetic, pinning the exact bound at 1.5934986... and even bypassing the chains-of-disks approach researchers leaned on since 2011. I think this is the blueprint for 2027: smarter orchestration around frozen models unlocking breakthroughs that single prompts simply cannot reach.",
     "id": "q9n4t1m6j3",
     "category": "AI",
     "companies": [
@@ -230,7 +254,9 @@
       "Kangke Cheng",
       "Hu Ding"
     ],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/q9n4t1m6j3.png",
+    "image_prompt": "Futuristic newsroom visual: a glass-like multi-agent AI \u201cRamulus\u201d network of floating nodes routing through a deterministic tree lattice, overlaid on a planar Delaunay triangulation mesh. Cinematic lighting, cool blues, subtle circuit glow, high detail, realistic 3D render, news-photo style, no text."
   },
   {
     "date": "2026-12-24",
@@ -239,7 +265,7 @@
     "title": "Can AI Agents Upgrade Themselves? RSIBench Tests Recursive Self-Improvement!",
     "summary": "Researchers from UBC, Waterloo, the Vector Institute, and Google introduced RSIBench (arXiv:2612.41450) to test whether frontier models with frozen weights can recursively improve their own 18-module software harness across 100 tasks. Claude Opus 5 led with a +8.33 percentage point gain on unseen held-out tasks, while runtime and control-flow edits averaged +8.14 pp versus +1.87 pp for prompt tweaks, though runs hit early plateaus.",
     "engagement": "Medium",
-    "raw_text": "So check this out—everyone talks about recursive self-improvement like sci-fi singularity tomorrow, so I love that researchers finally built a grounded benchmark for it. A team spanning UBC, Waterloo, the Vector Institute, and Google just dropped RSIBench, testing whether AI agents with completely frozen weights can upgrade their own surrounding software harness. Over five rounds across 100 verifier-backed tasks in Terminal, Environment Learning, Software Engineering, and Science, seven frontier models got to edit 18 modules covering prompts, session managers, and tool runtimes—then faced unseen held-out tasks to check real generalization. Here's the interesting part: every model posted positive overall estimates, led by Anthropic's Claude Opus 5 jumping plus 8.33 percentage points and improving in all four domains. Meanwhile, GPT-5.5 eked out plus 0.55 points overall but actually dropped 8.33 points on unseen Science tasks—a textbook warning about overfitting. Even cooler, changing execution control and tool runtimes beat prompt-tweaking by a mile, plus 8.14 points versus 1.87. Still, runs plateaued early, proving we're seeing smart engineering gains, not runaway Skynet.",
+    "raw_text": "So check this out\u2014everyone talks about recursive self-improvement like sci-fi singularity tomorrow, so I love that researchers finally built a grounded benchmark for it. A team spanning UBC, Waterloo, the Vector Institute, and Google just dropped RSIBench, testing whether AI agents with completely frozen weights can upgrade their own surrounding software harness. Over five rounds across 100 verifier-backed tasks in Terminal, Environment Learning, Software Engineering, and Science, seven frontier models got to edit 18 modules covering prompts, session managers, and tool runtimes\u2014then faced unseen held-out tasks to check real generalization. Here's the interesting part: every model posted positive overall estimates, led by Anthropic's Claude Opus 5 jumping plus 8.33 percentage points and improving in all four domains. Meanwhile, GPT-5.5 eked out plus 0.55 points overall but actually dropped 8.33 points on unseen Science tasks\u2014a textbook warning about overfitting. Even cooler, changing execution control and tool runtimes beat prompt-tweaking by a mile, plus 8.14 points versus 1.87. Still, runs plateaued early, proving we're seeing smart engineering gains, not runaway Skynet.",
     "id": "s5b2f8w4c1",
     "category": "AI",
     "companies": [
@@ -254,16 +280,18 @@
       "Haoxiang Cao",
       "Weicheng Gu"
     ],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/s5b2f8w4c1.png",
+    "image_prompt": "Futuristic newsroom scene: researchers in lab coats monitor glowing AI dashboards showing recursive self-improvement loops and modular software blocks, luminous code-flow diagrams, subtle server racks, held-out task charts as abstract bars, cinematic lighting, modern high-tech mood, realistic photo style, no text."
   },
   {
     "date": "2026-12-24",
     "source_file": "December 27 Tech News Briefing",
     "page": 1,
     "title": "Tiny 20,000-Weight AI Written by an LLM Just Solved 100% of Maze-Hard!",
-    "summary": "MBZUAI researchers introduced Looped Weight-Space Programming (arXiv:2612.41432), where a frontier LLM writes a single deterministic algorithmic step directly into the weights of a small recurrent transformer instead of using gradient descent. On Maze-Hard, a ~20,000-weight generated transformer hit 100% accuracy—compared with 0% for gradient-trained counterparts—and generalized to 100,000 × 100,000 mazes for roughly $1 to $37 in tokens.",
+    "summary": "MBZUAI researchers introduced Looped Weight-Space Programming (arXiv:2612.41432), where a frontier LLM writes a single deterministic algorithmic step directly into the weights of a small recurrent transformer instead of using gradient descent. On Maze-Hard, a ~20,000-weight generated transformer hit 100% accuracy\u2014compared with 0% for gradient-trained counterparts\u2014and generalized to 100,000 \u00d7 100,000 mazes for roughly $1 to $37 in tokens.",
     "engagement": "Medium",
-    "raw_text": "So check this out, because this paper completely flips how we normally build neural networks. Researchers at MBZUAI just released 'Looped Weight-Space Programming,' and instead of spending weeks training a model with gradient descent, they let a frontier LLM directly write a deterministic algorithmic step straight into the raw numerical weights of a tiny transformer block that runs in a loop. On the brutal Maze-Hard benchmark, a roughly 20,000-weight LLM-written transformer scored a perfect 100 percent accuracy. Compare that to the exact same architecture trained with standard gradient descent, which scored a flat zero percent even when scaled wider. Here's the wild part: because that single step repeats dynamically, weights built on tiny grids generalized with zero retraining to massive 100,000 by 100,000 mazes—that's 10 billion cells. And generating those weights cost only about one to 37 dollars in tokens per benchmark, extending to Sudoku-Extreme, Tower of Hanoi, Graph Walks, and SAT solving. Honestly, I love research like this because it proves small, clever weight synthesis can obliterate brute-force training on exact logic.",
+    "raw_text": "So check this out, because this paper completely flips how we normally build neural networks. Researchers at MBZUAI just released 'Looped Weight-Space Programming,' and instead of spending weeks training a model with gradient descent, they let a frontier LLM directly write a deterministic algorithmic step straight into the raw numerical weights of a tiny transformer block that runs in a loop. On the brutal Maze-Hard benchmark, a roughly 20,000-weight LLM-written transformer scored a perfect 100 percent accuracy. Compare that to the exact same architecture trained with standard gradient descent, which scored a flat zero percent even when scaled wider. Here's the wild part: because that single step repeats dynamically, weights built on tiny grids generalized with zero retraining to massive 100,000 by 100,000 mazes\u2014that's 10 billion cells. And generating those weights cost only about one to 37 dollars in tokens per benchmark, extending to Sudoku-Extreme, Tower of Hanoi, Graph Walks, and SAT solving. Honestly, I love research like this because it proves small, clever weight synthesis can obliterate brute-force training on exact logic.",
     "id": "m8v1j6d3p9",
     "category": "AI",
     "companies": [
@@ -276,7 +304,9 @@
       "Fahad Khan",
       "Salman Khan"
     ],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/m8v1j6d3p9.png",
+    "image_prompt": "Futuristic news photo: a minimalist lab scene with a holographic maze grid glowing on a transparent display, tiny neural-network \u201cweight\u201d blocks flowing like light into a compact recurrent transformer chip, researchers in soft focus, cinematic lighting, crisp detail, high contrast, realistic, no text."
   },
   {
     "date": "2026-12-26",
@@ -285,7 +315,7 @@
     "title": "Record $410.24 Billion: AI Mega-Rounds More Than Doubled in 2026!",
     "summary": "An S&P Global Market Intelligence report found that AI propelled global $1B+ venture capital and private equity mega-rounds to $410.24 billion across 82 deals as of November 30, 2026, more than double 2025's $179.14 billion across 46 deals. Model and software developers captured $273.01 billion led by OpenAI ($122 billion) and Anthropic ($65 billion), while AI infrastructure drew $54.75 billion across 21 rounds.",
     "engagement": "Low",
-    "raw_text": "So let's zoom out and look at the money behind this entire AI wave, because these year-end numbers are honestly hard to even picture. According to a December 26 report from S&P Global Market Intelligence covering deals through November 30, global venture capital and private equity mega-rounds of a billion dollars or more hit an all-time record of $410.24 billion across 82 deals in 2026. That's more than double full-year 2025, which logged $179.14 billion across 46 deals. Here's how concentrated the market actually is: just six ultra-mega rounds worth $10 billion or more swallowed $240.81 billion—nearly 59 percent of everything. Model and software makers alone took $273.01 billion across 27 deals, led by OpenAI at $122 billion and Anthropic at $65 billion, accounting for roughly 46 percent of the entire global pile. Meanwhile, physical AI infrastructure like chips, data centers, and energy brought in $54.75 billion across 21 rounds. If you're watching the business side closely, we're clearly past early-stage experiments—this is heavyweight capital consolidation reshaping the whole industry.",
+    "raw_text": "So let's zoom out and look at the money behind this entire AI wave, because these year-end numbers are honestly hard to even picture. According to a December 26 report from S&P Global Market Intelligence covering deals through November 30, global venture capital and private equity mega-rounds of a billion dollars or more hit an all-time record of $410.24 billion across 82 deals in 2026. That's more than double full-year 2025, which logged $179.14 billion across 46 deals. Here's how concentrated the market actually is: just six ultra-mega rounds worth $10 billion or more swallowed $240.81 billion\u2014nearly 59 percent of everything. Model and software makers alone took $273.01 billion across 27 deals, led by OpenAI at $122 billion and Anthropic at $65 billion, accounting for roughly 46 percent of the entire global pile. Meanwhile, physical AI infrastructure like chips, data centers, and energy brought in $54.75 billion across 21 rounds. If you're watching the business side closely, we're clearly past early-stage experiments\u2014this is heavyweight capital consolidation reshaping the whole industry.",
     "id": "a6h9u2t5l8",
     "category": "Business",
     "companies": [
@@ -294,6 +324,8 @@
       "Anthropic"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:28:00+05:30"
+    "created_at": "2026-12-28T01:28:00+05:30",
+    "image_url": "images/27_12_26/a6h9u2t5l8.png",
+    "image_prompt": "Futuristic newsroom scene with glowing AI circuit patterns overlaying a world map, a rising financial bar graph silhouette in the background, diverse global investors in focus, cool blue lighting, crisp photorealism, cinematic depth of field, high detail, realistic composition."
   }
 ]
