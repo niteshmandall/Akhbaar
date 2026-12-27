@@ -3,26 +3,28 @@
     "date": "2026-12-27",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
-    "title": "SK Hynix Starts Early HBM4E Mass Production—Over 16 Gbps & 20% Less Power!",
+    "title": "SK Hynix Starts Early HBM4E Mass Production\u2014Over 16 Gbps & 20% Less Power!",
     "summary": "SK Hynix announced completion of development and the start of early mass production for its 8-High 32GB seventh-generation HBM4E memory, built on 1c DRAM with a 12nm base die and Advanced MR-MUF packaging. The new stack exceeds 16 Gbps per pin while delivering more than 20% better power efficiency than prior HBM4 generations, shifting focus toward balanced, cost-efficient AI accelerators.",
     "engagement": "High",
-    "raw_text": "So check this out, because the hardware backbone behind next year's AI boom just took a huge leap forward. SK Hynix—literally the top high-bandwidth memory supplier for the biggest AI accelerators—just finished development and kicked off early mass production of its seventh-generation HBM4E memory. Here's the wild part: instead of waiting around for taller, pricier stacks, they fast-tracked an 8-High 32GB module stacking eight 32-gigabit dies on their sixth-generation 10nm-class 1c DRAM process, paired with a 12nm base die and Advanced MR-MUF packaging. The performance numbers are awesome: speeds pushing past 16 Gbps per pin alongside more than 20% better power efficiency compared to earlier HBM4 memory. Remember, SK Hynix had already sampled a taller 12-High 48GB version back in June, so accelerating this leaner 8-High stack tells me something super interesting about where we're headed. AI chipmakers are finally optimizing for power draw, thermals, and cost per stack—not just brute-force capacity. Honestly, this is huge for keeping massive AI clusters from melting both power grids and cloud budgets.",
+    "raw_text": "So check this out, because the hardware backbone behind next year's AI boom just took a huge leap forward. SK Hynix\u2014literally the top high-bandwidth memory supplier for the biggest AI accelerators\u2014just finished development and kicked off early mass production of its seventh-generation HBM4E memory. Here's the wild part: instead of waiting around for taller, pricier stacks, they fast-tracked an 8-High 32GB module stacking eight 32-gigabit dies on their sixth-generation 10nm-class 1c DRAM process, paired with a 12nm base die and Advanced MR-MUF packaging. The performance numbers are awesome: speeds pushing past 16 Gbps per pin alongside more than 20% better power efficiency compared to earlier HBM4 memory. Remember, SK Hynix had already sampled a taller 12-High 48GB version back in June, so accelerating this leaner 8-High stack tells me something super interesting about where we're headed. AI chipmakers are finally optimizing for power draw, thermals, and cost per stack\u2014not just brute-force capacity. Honestly, this is huge for keeping massive AI clusters from melting both power grids and cloud budgets.",
     "id": "h7k9m2x4q8",
     "category": "Hardware",
     "companies": [
       "SK Hynix"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/h7k9m2x4q8.png",
+    "image_prompt": "Realistic high-tech newsroom visual: close-up wafer/chip assembly glowing softly, 3D HBM stack modules with microchannels, subtle circuit traces, cool blue lighting, sleek industrial environment, shallow depth of field, macro detail, premium editorial style, no text, high resolution."
   },
   {
     "date": "2026-12-26",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
     "title": "Ant Group Open-Sources Ling-3.3-flash: 560B Multimodal MoE, 1M Context & MIT License!",
-    "summary": "Ant Group's inclusionAI officially released Ling-3.3-flash, a native multimodal Mixture-of-Experts model with roughly 560B–564B total parameters (~25B active per token), a 1-million-token context window, and a permissive MIT license. Compared with Ling-3.2-flash, it jumped from 30 to 41 on the Artificial Analysis Intelligence Index v5.1.1, doubled HLE Diamond scores to 37.1, cut hallucinations by 40%, and boosted peak long-context throughput by up to 2.75x.",
+    "summary": "Ant Group's inclusionAI officially released Ling-3.3-flash, a native multimodal Mixture-of-Experts model with roughly 560B\u2013564B total parameters (~25B active per token), a 1-million-token context window, and a permissive MIT license. Compared with Ling-3.2-flash, it jumped from 30 to 41 on the Artificial Analysis Intelligence Index v5.1.1, doubled HLE Diamond scores to 37.1, cut hallucinations by 40%, and boosted peak long-context throughput by up to 2.75x.",
     "engagement": "High",
-    "raw_text": "So check this out, because open-weight AI just got a massive post-Christmas gift. Ant Group's inclusionAI team officially dropped Ling-3.3-flash under a completely permissive MIT license, and the spec sheet is wild. We're looking at a native multimodal Mixture-of-Experts model handling text, image, and video inputs across a full 1-million-token context window, packing roughly 560 billion total parameters—listed around 564 billion on Hugging Face—while only activating about 25 billion parameters per token. Here's the crazy part: at that exact same active size, its benchmark leap over Ling-3.2-flash is massive. It jumped from 30 to 41 on the Artificial Analysis Intelligence Index, climbed from 19.1% to 39.0% on Terminal-Bench-Science, doubled HLE Diamond to 37.1, and slashed hallucination rates by 40% down to 20.8%. It also comes with a 6.4B DSpark speculative-decoding drafter and pushes up to 2.75x higher throughput on long coding prompts using 27% fewer tokens. Sure, self-hosting at 1M context still takes serious multi-GPU iron, but I love seeing frontier-grade multimodal models ship wide open with zero licensing handcuffs.",
+    "raw_text": "So check this out, because open-weight AI just got a massive post-Christmas gift. Ant Group's inclusionAI team officially dropped Ling-3.3-flash under a completely permissive MIT license, and the spec sheet is wild. We're looking at a native multimodal Mixture-of-Experts model handling text, image, and video inputs across a full 1-million-token context window, packing roughly 560 billion total parameters\u2014listed around 564 billion on Hugging Face\u2014while only activating about 25 billion parameters per token. Here's the crazy part: at that exact same active size, its benchmark leap over Ling-3.2-flash is massive. It jumped from 30 to 41 on the Artificial Analysis Intelligence Index, climbed from 19.1% to 39.0% on Terminal-Bench-Science, doubled HLE Diamond to 37.1, and slashed hallucination rates by 40% down to 20.8%. It also comes with a 6.4B DSpark speculative-decoding drafter and pushes up to 2.75x higher throughput on long coding prompts using 27% fewer tokens. Sure, self-hosting at 1M context still takes serious multi-GPU iron, but I love seeing frontier-grade multimodal models ship wide open with zero licensing handcuffs.",
     "id": "a4n8r2t6w1",
     "category": "AI",
     "companies": [
@@ -31,7 +33,9 @@
       "Hugging Face"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/a4n8r2t6w1.png",
+    "image_prompt": "Futuristic newsroom scene: a glowing server rack forming a subtle \u201cMoE\u201d network web, holographic multimodal icons (camera, waveform, chart) flowing into a vast 1M-length data ribbon. Clean corporate lighting, dramatic contrast, realistic 8K, high detail, professional, no text."
   },
   {
     "date": "2026-12-27",
@@ -40,7 +44,7 @@
     "title": "420.86 GB Claimed: Yonsei University Confirms Resident ID & Bank Leak in Second Breach!",
     "summary": "South Korea's Yonsei University confirmed on December 27 that a two-hour unauthorized breach on December 24 compromised sensitive data including national resident registration numbers, bank account numbers, and military service records. Ransomware group OBSOFT claimed 420.86 GB of stolen data on its leak site, marking Yonsei's second major breach in two months and prompting an emergency advisory to roughly 380 universities.",
     "engagement": "High",
-    "raw_text": "So check this out, because getting hit by hackers once is bad—getting hit twice in two months is a full-blown crisis. Yonsei University in Seoul just confirmed that attackers broke into its main website and student portal on December 24 for over two hours, walking away with seriously sensitive personal records. We're not just talking about email addresses here. Depending on the victim, exposed fields include national resident registration numbers, bank account numbers, military service records, home addresses, and employment files. Here's the wild part: the ransomware group OBSOFT posted Yonsei on its dark web leak site claiming 420.86 gigabytes of stolen data and even started firing off extortion emails. Keep in mind, this comes right after an October portal hack already exposed basic data on roughly 10,000 to 15,000 people. Now police cyber investigators, KISA, and South Korea's Ministry of Education are jumping in, and the ministry just blasted out an emergency security warning to around 380 universities nationwide. Honestly, this is a stark reminder that higher-ed portals hold bank-level data with nowhere near bank-level security.",
+    "raw_text": "So check this out, because getting hit by hackers once is bad\u2014getting hit twice in two months is a full-blown crisis. Yonsei University in Seoul just confirmed that attackers broke into its main website and student portal on December 24 for over two hours, walking away with seriously sensitive personal records. We're not just talking about email addresses here. Depending on the victim, exposed fields include national resident registration numbers, bank account numbers, military service records, home addresses, and employment files. Here's the wild part: the ransomware group OBSOFT posted Yonsei on its dark web leak site claiming 420.86 gigabytes of stolen data and even started firing off extortion emails. Keep in mind, this comes right after an October portal hack already exposed basic data on roughly 10,000 to 15,000 people. Now police cyber investigators, KISA, and South Korea's Ministry of Education are jumping in, and the ministry just blasted out an emergency security warning to around 380 universities nationwide. Honestly, this is a stark reminder that higher-ed portals hold bank-level data with nowhere near bank-level security.",
     "id": "y3p6s9v2d5",
     "category": "Cybersecurity",
     "companies": [
@@ -50,7 +54,9 @@
       "South Korean Ministry of Education"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/y3p6s9v2d5.png",
+    "image_prompt": "Breaking news photo, South Korea campus at dusk (Yonsei University), dramatic moody lighting, blurred police/security tape, digital cyber intrusion overlay, server racks and glowing data fragments (no text), worried officials silhouette, emergency alert atmosphere, ultra-realistic, high detail."
   },
   {
     "date": "2026-12-26",
@@ -59,7 +65,7 @@
     "title": "Cyberattack Knocks Nature, SpringerLink & 1,000+ Science Journals Offline Over the Holidays!",
     "summary": "Academic publishing giant Springer Nature proactively suspended Nature, SpringerLink, BMC, Palgrave Macmillan, and its SNAPP peer-review portal starting December 24 while investigating a cybersecurity incident with external specialists. Chief Publishing Officer Harsh Jegadeesan emailed researchers on December 26 apologizing for the blackout, stating there is no initial evidence customer data was impacted and offering no fixed restoration timeline.",
     "engagement": "High",
-    "raw_text": "So check this out, because global science literally hit a 503 error screen over Christmas. Starting on December 24, publishing powerhouse Springer Nature shut down its biggest websites as a precaution while investigating a cybersecurity incident with outside responders. That meant Nature, SpringerLink, BioMed Central, Palgrave Macmillan, and even the SNAPP submission and peer-review portal—which handles over 1,000 scientific journals—all went dark. Here's the wild part: even completely free, open-access research papers stopped loading, forcing major university libraries from Kyoto to Wellington to post urgent outage alerts for researchers. On December 26, Chief Publishing Officer Harsh Jegadeesan sent out an email apologizing to authors and reviewers, confirming teams are working around the clock with no clear ETA yet on when everything comes back online. The good news so far is that Springer Nature says there's no initial evidence that customer data was touched. Still, think about how centralized modern science has become—when one publisher flips the kill switch during a cyber investigation, thousands of journals freeze overnight. I'm really watching to see what actually caused this outage.",
+    "raw_text": "So check this out, because global science literally hit a 503 error screen over Christmas. Starting on December 24, publishing powerhouse Springer Nature shut down its biggest websites as a precaution while investigating a cybersecurity incident with outside responders. That meant Nature, SpringerLink, BioMed Central, Palgrave Macmillan, and even the SNAPP submission and peer-review portal\u2014which handles over 1,000 scientific journals\u2014all went dark. Here's the wild part: even completely free, open-access research papers stopped loading, forcing major university libraries from Kyoto to Wellington to post urgent outage alerts for researchers. On December 26, Chief Publishing Officer Harsh Jegadeesan sent out an email apologizing to authors and reviewers, confirming teams are working around the clock with no clear ETA yet on when everything comes back online. The good news so far is that Springer Nature says there's no initial evidence that customer data was touched. Still, think about how centralized modern science has become\u2014when one publisher flips the kill switch during a cyber investigation, thousands of journals freeze overnight. I'm really watching to see what actually caused this outage.",
     "id": "n8f2c5j7k3",
     "category": "Cybersecurity",
     "companies": [
@@ -72,16 +78,18 @@
     "people": [
       "Harsh Jegadeesan"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/n8f2c5j7k3.png",
+    "image_prompt": "Futuristic newsroom scene, dark blue cyberattacks: glowing red network grid fading into a blurred Nature-like greenhouse silhouette; scattered servers with warning lights unplugged, cables sparking subtly; researchers in hallway, concerned faces, cold dramatic lighting, realistic photojournalism, high contrast, no text."
   },
   {
     "date": "2026-12-26",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
     "title": "West African Development Bank Confirms Ransomware Breach as LockBit 5.0 Claims 257 GB!",
-    "summary": "The West African Development Bank (BOAD), based in Lomé, Togo, confirmed on December 26 that a ransomware attack caused unauthorized data disclosure, though it did not name the perpetrator or verify volume. Around December 24, LockBit 5.0 listed the bank on its dark web leak site claiming 257 GB of stolen files totaling roughly 215,421 records across 25,907 folders.",
+    "summary": "The West African Development Bank (BOAD), based in Lom\u00e9, Togo, confirmed on December 26 that a ransomware attack caused unauthorized data disclosure, though it did not name the perpetrator or verify volume. Around December 24, LockBit 5.0 listed the bank on its dark web leak site claiming 257 GB of stolen files totaling roughly 215,421 records across 25,907 folders.",
     "engagement": "Medium",
-    "raw_text": "So here's another reminder that ransomware crews do not take holiday breaks. On December 26, the West African Development Bank—better known as BOAD, headquartered in Lomé, Togo—officially confirmed it was hit by a ransomware attack that led to unauthorized data exposure. Now, the bank hasn't publicly named the attackers or verified how much data actually got pulled while forensic teams dig through the logs, though it says it has ramped up monitoring on critical financial infrastructure and alerted regional authorities. Here's the part cybersecurity trackers flagged: just two days earlier, on December 24, LockBit 5.0 popped BOAD right onto its dark web leak site, claiming it walked off with 257 gigabytes of internal files—supposedly around 215,421 files organized across 25,907 folders. Whether those exact numbers hold up or not, seeing a multilateral development bank targeted like this is serious business. Development banks hold sensitive infrastructure tenders, sovereign lending docs, and regional finance records. We'll have to see how cleanly BOAD contains the fallout over the next few days.",
+    "raw_text": "So here's another reminder that ransomware crews do not take holiday breaks. On December 26, the West African Development Bank\u2014better known as BOAD, headquartered in Lom\u00e9, Togo\u2014officially confirmed it was hit by a ransomware attack that led to unauthorized data exposure. Now, the bank hasn't publicly named the attackers or verified how much data actually got pulled while forensic teams dig through the logs, though it says it has ramped up monitoring on critical financial infrastructure and alerted regional authorities. Here's the part cybersecurity trackers flagged: just two days earlier, on December 24, LockBit 5.0 popped BOAD right onto its dark web leak site, claiming it walked off with 257 gigabytes of internal files\u2014supposedly around 215,421 files organized across 25,907 folders. Whether those exact numbers hold up or not, seeing a multilateral development bank targeted like this is serious business. Development banks hold sensitive infrastructure tenders, sovereign lending docs, and regional finance records. We'll have to see how cleanly BOAD contains the fallout over the next few days.",
     "id": "b5w9q1r4z7",
     "category": "Cybersecurity",
     "companies": [
@@ -89,7 +97,9 @@
       "LockBit"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/b5w9q1r4z7.png",
+    "image_prompt": "Realistic news photo: dim cyber-security control room in Lom\u00e9, Togo; muted blues/greens, biometric scanners, glowing server racks, blurred silhouettes of analysts, digital lock and fragmented data streams in foreground, ominous stormy sky through window, cinematic lighting, high detail, no text."
   },
   {
     "date": "2026-12-26",
@@ -98,7 +108,7 @@
     "title": "Taiwan's Elite Semiconductor Confirms Partial Data Leak After Qilin Ransomware Listing",
     "summary": "Publicly traded Taiwanese memory IC designer Elite Semiconductor Microelectronics Technology (ESMT, TWSE: 3006) filed an exchange disclosure on December 26 confirming a cyberattack and partial information leak. The disclosure followed a December 25 dark web listing by the Qilin ransomware group, though ESMT isolated affected systems and reported no material impact on operations or finances.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you follow semiconductor supply-chain security closely. Taiwanese memory chip designer Elite Semiconductor Microelectronics Technology—known as ESMT, trading as TWSE 3006—just filed an official material disclosure confirming it got hit by a cyberattack affecting certain internal IT systems, resulting in a partial data leak. That filing landed on December 26, literally one day after the Qilin ransomware-as-a-service crew added ESMT to its dark web leak site. Right now, Qilin's listing only shows the company name and website with no file samples or claimed gigabyte total yet, so we don't know exactly what kind of files escaped. To ESMT's credit, engineers moved fast—isolating impacted machines, locking down accounts, and starting backup recovery right away. Their preliminary statement says there's no material hit to daily operations or company finances. Still, I never take chip-sector ransomware lightly. Even a partial leak from an IC design firm can expose vendor blueprints, customer lists, or credentials that set up bigger downstream attacks across Taiwan's chip ecosystem.",
+    "raw_text": "So check this out if you follow semiconductor supply-chain security closely. Taiwanese memory chip designer Elite Semiconductor Microelectronics Technology\u2014known as ESMT, trading as TWSE 3006\u2014just filed an official material disclosure confirming it got hit by a cyberattack affecting certain internal IT systems, resulting in a partial data leak. That filing landed on December 26, literally one day after the Qilin ransomware-as-a-service crew added ESMT to its dark web leak site. Right now, Qilin's listing only shows the company name and website with no file samples or claimed gigabyte total yet, so we don't know exactly what kind of files escaped. To ESMT's credit, engineers moved fast\u2014isolating impacted machines, locking down accounts, and starting backup recovery right away. Their preliminary statement says there's no material hit to daily operations or company finances. Still, I never take chip-sector ransomware lightly. Even a partial leak from an IC design firm can expose vendor blueprints, customer lists, or credentials that set up bigger downstream attacks across Taiwan's chip ecosystem.",
     "id": "e2m7x4c9l6",
     "category": "Cybersecurity",
     "companies": [
@@ -106,7 +116,9 @@
       "Qilin"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/e2m7x4c9l6.png",
+    "image_prompt": "Realistic newsroom photo style: Taipei skyline at dusk with moody storm clouds, silhouetted semiconductor chip and circuitry overlay in foreground, faint glowing network lines implying cyberattack, subtle digital glitch effects, corporate security mood, high detail, cinematic lighting, shallow depth of field, no text."
   },
   {
     "date": "2026-12-26",
@@ -115,7 +127,7 @@
     "title": "LockBit 3.0 Encrypts Bengaluru BESCOM's Rooftop Solar Portal on Azure!",
     "summary": "Bengaluru electricity utility BESCOM suffered a LockBit 3.0 ransomware attack on December 24 targeting its Azure-hosted rooftop solar server managed by vendor Virtual Technologies, encrypting a MySQL 8.0 database and leaving a ransom note. While PM Surya Ghar rooftop solar registration workflows were disrupted, core power grid operations stayed unaffected, and police filed an FIR under India's IT Act with CERT-In notified.",
     "engagement": "Medium",
-    "raw_text": "So check this out, because this one hits close to home for India's clean-energy push. Bengaluru's power utility, BESCOM, just confirmed its rooftop solar portal was struck by LockBit 3.0 ransomware on December 24. Here's how it went down: attackers got into the DSPV/SRTPV server hosted on Microsoft Azure through a private vendor called Virtual Technologies, encrypted the files—including a MySQL 8.0 database—slapped `.lockbit` extensions on them, and dropped a ransom note right inside. The good news is your lights aren't going out, because core electricity grid operations weren't touched at all. What did get disrupted were rooftop solar registrations and tracking tied to the PM Surya Ghar: Muft Bijli Yojana scheme. BESCOM General Manager Uma H.M. filed the complaint, CERT-In was alerted, and Bengaluru cyber police registered an FIR on December 25 under Sections 66 and 66(C) of the IT Act. My honest take? We're looking at textbook third-party cloud risk here. Even when the main utility grid is isolated, a single exposed vendor-managed Azure server can stall a flagship public portal overnight.",
+    "raw_text": "So check this out, because this one hits close to home for India's clean-energy push. Bengaluru's power utility, BESCOM, just confirmed its rooftop solar portal was struck by LockBit 3.0 ransomware on December 24. Here's how it went down: attackers got into the DSPV/SRTPV server hosted on Microsoft Azure through a private vendor called Virtual Technologies, encrypted the files\u2014including a MySQL 8.0 database\u2014slapped `.lockbit` extensions on them, and dropped a ransom note right inside. The good news is your lights aren't going out, because core electricity grid operations weren't touched at all. What did get disrupted were rooftop solar registrations and tracking tied to the PM Surya Ghar: Muft Bijli Yojana scheme. BESCOM General Manager Uma H.M. filed the complaint, CERT-In was alerted, and Bengaluru cyber police registered an FIR on December 25 under Sections 66 and 66(C) of the IT Act. My honest take? We're looking at textbook third-party cloud risk here. Even when the main utility grid is isolated, a single exposed vendor-managed Azure server can stall a flagship public portal overnight.",
     "id": "k6j3v8p1n4",
     "category": "Cybersecurity",
     "companies": [
@@ -128,16 +140,18 @@
     "people": [
       "Uma H.M."
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/k6j3v8p1n4.png",
+    "image_prompt": "Realistic news photo: Bengaluru skyline at dusk, BESCOM substation silhouette, stormy dark clouds, ominous cyber-glitch overlay reflecting \u201cransomware\u201d threat; blurred server room with glowing Azure-like lights, encrypted database icon visuals, police badge motif, tense security mood. No text."
   },
   {
     "date": "2026-12-26",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
-    "title": "Rajasthan Data Centre Ransomware Scare Takes 100–160 Govt Websites Offline!",
-    "summary": "Early indicators of a suspected ransomware threat against Microsoft-based platforms forced a precautionary shutdown at Rajasthan's Bhamashah State Data Centre in Jaipur starting December 24, taking 100 to 160 government websites and apps offline. Officials said no data was lost or stolen, and by December 26 over 60% of services—including e-Mitra, Jan Aadhaar, and SSO—were restored under CERT-In and NIC audits.",
+    "title": "Rajasthan Data Centre Ransomware Scare Takes 100\u2013160 Govt Websites Offline!",
+    "summary": "Early indicators of a suspected ransomware threat against Microsoft-based platforms forced a precautionary shutdown at Rajasthan's Bhamashah State Data Centre in Jaipur starting December 24, taking 100 to 160 government websites and apps offline. Officials said no data was lost or stolen, and by December 26 over 60% of services\u2014including e-Mitra, Jan Aadhaar, and SSO\u2014were restored under CERT-In and NIC audits.",
     "engagement": "Medium",
-    "raw_text": "So check this out—another huge cybersecurity disruption unfolded in India this week, this time in Rajasthan. Starting on December 24, officials spotted early warning signs of a suspected ransomware threat targeting Microsoft-based platforms inside Jaipur's Bhamashah State Data Centre. Rather than gamble with citizen data, they pulled the emergency brake and took roughly 100 to 160 government websites and apps offline out of around 700 digital services. We're talking big portals: the Chief Minister's Office, State Assembly, Finance Department, and district portals, causing hiccups in online property registrations and cooperative banking. Now here's the reassuring side: Parliamentary Affairs Minister Jogaram Patel said the intrusion attempt was stopped cold and zero government data was stolen or lost. By December 26, Rajasthan's IT department had already brought more than 60% of those services back online—including e-Mitra, Jan Aadhaar, Raj Sampark, and Single Sign-On—while CERT-In and NIC keep auditing the logs. I actually respect pulling the plug early to prevent encryption, though taking over a hundred citizen portals dark still shows how fragile centralized state hosting can be.",
+    "raw_text": "So check this out\u2014another huge cybersecurity disruption unfolded in India this week, this time in Rajasthan. Starting on December 24, officials spotted early warning signs of a suspected ransomware threat targeting Microsoft-based platforms inside Jaipur's Bhamashah State Data Centre. Rather than gamble with citizen data, they pulled the emergency brake and took roughly 100 to 160 government websites and apps offline out of around 700 digital services. We're talking big portals: the Chief Minister's Office, State Assembly, Finance Department, and district portals, causing hiccups in online property registrations and cooperative banking. Now here's the reassuring side: Parliamentary Affairs Minister Jogaram Patel said the intrusion attempt was stopped cold and zero government data was stolen or lost. By December 26, Rajasthan's IT department had already brought more than 60% of those services back online\u2014including e-Mitra, Jan Aadhaar, Raj Sampark, and Single Sign-On\u2014while CERT-In and NIC keep auditing the logs. I actually respect pulling the plug early to prevent encryption, though taking over a hundred citizen portals dark still shows how fragile centralized state hosting can be.",
     "id": "r9t4g2h8m5",
     "category": "Cybersecurity",
     "companies": [
@@ -150,7 +164,9 @@
     "people": [
       "Jogaram Patel"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/r9t4g2h8m5.png",
+    "image_prompt": "Realistic news photo: Jaipur\u2019s Bhamashah State Data Centre at night, illuminated server racks and security staff in reflective vests, CCTV monitors and blinking alerts, IT corridors with cables, a cautious shutdown mood, faint smoke mist, dramatic lighting, high detail, no text, no logos."
   },
   {
     "date": "2026-12-27",
@@ -159,23 +175,25 @@
     "title": "DeepSeek Drops Harness v0.4.0-rc.1 With Session Search & Auxiliary Model Routing!",
     "summary": "DeepSeek released DeepSeek Harness (DSH) v0.4.0-rc.1 on GitHub and npm, introducing full-text session search across titles, messages, thinking traces, and tool calls, plus multi-folder workspaces and per-task auxiliary model routing. The update also improves Computer Use controls with relative mouse moves and pending-approval pauses, while adding MCP server importing for Kimi Code, ZCode, and Antigravity.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you build or live inside AI coding agents. DeepSeek just shipped DeepSeek Harness v0.4.0-rc.1 on GitHub and npm, and it's packed with quality-of-life upgrades we've all been begging for. First up: full-text session search across conversation titles, message bodies, thinking traces, and tool calls—and the model itself can tap into that same search tool when hunting past context. Second, and honestly my favorite part, is per-task auxiliary model routing. Instead of burning expensive frontier tokens to write session titles, run translations, or do quick auto-reviews, you can route those chores straight to smaller, cheaper models. They also ditched single-root workspace limits for multi-folder workspaces, added on-demand loading for Computer Use skills to shrink bloated system prompts, and upgraded CUA reliability with relative mouse moves and clear paused states whenever human approval is needed. Plus, MCP server importing now supports Kimi Code, ZCode, and Antigravity out of the box. It's a release candidate, sure, but this is exactly how serious agent harnesses evolve.",
+    "raw_text": "So check this out if you build or live inside AI coding agents. DeepSeek just shipped DeepSeek Harness v0.4.0-rc.1 on GitHub and npm, and it's packed with quality-of-life upgrades we've all been begging for. First up: full-text session search across conversation titles, message bodies, thinking traces, and tool calls\u2014and the model itself can tap into that same search tool when hunting past context. Second, and honestly my favorite part, is per-task auxiliary model routing. Instead of burning expensive frontier tokens to write session titles, run translations, or do quick auto-reviews, you can route those chores straight to smaller, cheaper models. They also ditched single-root workspace limits for multi-folder workspaces, added on-demand loading for Computer Use skills to shrink bloated system prompts, and upgraded CUA reliability with relative mouse moves and clear paused states whenever human approval is needed. Plus, MCP server importing now supports Kimi Code, ZCode, and Antigravity out of the box. It's a release candidate, sure, but this is exactly how serious agent harnesses evolve.",
     "id": "d3s7x1q9p2",
     "category": "AI",
     "companies": [
       "DeepSeek"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/d3s7x1q9p2.png",
+    "image_prompt": "Futuristic tech news scene: a sleek server rack lit with blue/purple neon, holographic UI panels showing session-search timelines and tool-call graphs, multi-folder workspace icons, and modular AI routing pathways. Subtle cursor/mouse-control overlays and an MCP connector network. Clean, high-contrast, realistic render, no text."
   },
   {
     "date": "2026-12-26",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
-    "title": "Qwen Code v0.32.0 Adds Webhook Triggers & In-Place Skills—After Reverting Swarm!",
+    "title": "Qwen Code v0.32.0 Adds Webhook Triggers & In-Place Skills\u2014After Reverting Swarm!",
     "summary": "Alibaba's Qwen team shipped Qwen Code v0.32.0 with a breaking change that runs serve Skills in-place from installed paths, plus new serve and daemon commands, HMAC-SHA256 webhook triggers, desktop table charts, and stricter shell approval gates. Although one blog claimed an experimental Swarm runtime shipped, GitHub commit history confirms the multi-agent Swarm core was merged December 25 and reverted December 26 before finalization.",
     "engagement": "Medium",
-    "raw_text": "So check this out, because there's both a solid release and a funny GitHub catch inside Qwen Code v0.32.0. Alibaba's Qwen team just rolled out the update with new `serve` and `daemon` CLI commands, HMAC-SHA256-verified webhook triggers for scheduled tasks, and a breaking change that runs Skills directly in-place instead of copying them on every turn—meaning relative imports, permissions, and hooks finally behave properly. On the desktop side, Web Shell gained built-in bar and line table charts, batched auto-memory extraction is now default, and sneaky shell commands exposing environment variables or hiding flags with backslashes now trigger explicit approval prompts. Now here's the wild part I'm glad we double-checked: at least one blog hyped up a brand-new experimental Swarm runtime inside v0.32.0. Wait—check the actual commit history! The multi-agent Swarm core was merged on December 25 and completely reverted on December 26 before the release finalized. So no working Swarm feature yet, though clearly Qwen is testing multi-agent orchestration behind the scenes.",
+    "raw_text": "So check this out, because there's both a solid release and a funny GitHub catch inside Qwen Code v0.32.0. Alibaba's Qwen team just rolled out the update with new `serve` and `daemon` CLI commands, HMAC-SHA256-verified webhook triggers for scheduled tasks, and a breaking change that runs Skills directly in-place instead of copying them on every turn\u2014meaning relative imports, permissions, and hooks finally behave properly. On the desktop side, Web Shell gained built-in bar and line table charts, batched auto-memory extraction is now default, and sneaky shell commands exposing environment variables or hiding flags with backslashes now trigger explicit approval prompts. Now here's the wild part I'm glad we double-checked: at least one blog hyped up a brand-new experimental Swarm runtime inside v0.32.0. Wait\u2014check the actual commit history! The multi-agent Swarm core was merged on December 25 and completely reverted on December 26 before the release finalized. So no working Swarm feature yet, though clearly Qwen is testing multi-agent orchestration behind the scenes.",
     "id": "q8v2n6w4j1",
     "category": "AI",
     "companies": [
@@ -183,7 +201,9 @@
       "Qwen"
     ],
     "people": [],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/q8v2n6w4j1.png",
+    "image_prompt": "Futuristic tech newsroom scene: developers in a glass studio reviewing code; glowing holographic Git timeline showing \u201cmerge then revert\u201d; UI-like dashboard with webhook nodes and in-place install paths; abstract desktop table charts; cool blue/amber lighting, cinematic realism, sharp focus, no text."
   },
   {
     "date": "2026-12-26",
@@ -192,7 +212,7 @@
     "title": "T3 Code v0.1.18 Drops 2,398 Changes, Built-in GitHub Copilot & Wrapped 2026!",
     "summary": "Theo Browne's open-source coding-agent control plane T3 Code released v0.1.18, bundling 2,398 changes from 262 contributors alongside a built-in GitHub Copilot provider supporting direct sign-in, forks, rewinds, and usage history. The release also introduces T3 Code Wrapped 2026, `/secret` masked inputs with 1Password references, on-demand MCP servers, and beta Windows/Linux system-tray mode.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you juggle multiple AI coding agents every day. T3 Code—the open-source control plane from Theo Browne's team for tools like Claude Code, Codex, and OpenCode—just dropped v0.1.18, and the scale is nuts: 2,398 changes shipped by 262 contributors in a single release. Here's what actually makes it fun to use. First, it adds a built-in GitHub Copilot provider with direct sign-in, conversation forks, rewinds, plan limits, and full usage tracking. Second, developers finally get their own Spotify-style recap with T3 Code Wrapped 2026, pulling cross-machine usage totals and top models into a shareable card. Third—and honestly overdue across every AI dev app—there's a `/secret` masked input command plus 1Password reference support so your API keys stop leaking into chat logs forever. Add in on-demand MCP servers and a beta Windows and Linux tray mode that keeps agents running after you close the window, and you can see why I think the open-source dev community is piling onto this project so fast.",
+    "raw_text": "So check this out if you juggle multiple AI coding agents every day. T3 Code\u2014the open-source control plane from Theo Browne's team for tools like Claude Code, Codex, and OpenCode\u2014just dropped v0.1.18, and the scale is nuts: 2,398 changes shipped by 262 contributors in a single release. Here's what actually makes it fun to use. First, it adds a built-in GitHub Copilot provider with direct sign-in, conversation forks, rewinds, plan limits, and full usage tracking. Second, developers finally get their own Spotify-style recap with T3 Code Wrapped 2026, pulling cross-machine usage totals and top models into a shareable card. Third\u2014and honestly overdue across every AI dev app\u2014there's a `/secret` masked input command plus 1Password reference support so your API keys stop leaking into chat logs forever. Add in on-demand MCP servers and a beta Windows and Linux tray mode that keeps agents running after you close the window, and you can see why I think the open-source dev community is piling onto this project so fast.",
     "id": "t5c9b3z7f2",
     "category": "AI",
     "companies": [
@@ -202,16 +222,18 @@
     "people": [
       "Theo Browne"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/t5c9b3z7f2.png",
+    "image_prompt": "Futuristic newsroom hero image: glossy floating dashboard with subtle code glyphs and data streams, a sleek AI assistant silhouette, and a highlighted GitHub-style cloud portal glow. Background: dark tech city bokeh, blue-cyan neon lighting, cinematic depth, ultra-realistic, high detail, no text."
   },
   {
     "date": "2026-12-23",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
-    "title": "Nature Study: 128,193 Fake AI Citations Hit Science in 2025—46% Passed Peer Review!",
+    "title": "Nature Study: 128,193 Fake AI Citations Hit Science in 2025\u201446% Passed Peer Review!",
     "summary": "A peer-reviewed Nature study auditing 111 million citations across arXiv, bioRxiv, SSRN, and PubMed Central estimated that 128,193 completely fabricated AI-generated citations entered scientific manuscripts in 2025 alone. Alarmingly, roughly 46% of fake citations tracked in preprints survived peer review into published journals, while disproportionately crediting prominent, highly cited scholars with papers that do not exist.",
     "engagement": "High",
-    "raw_text": "So check this out, because honestly, this is huge—and pretty alarming for science as a whole. A brand-new peer-reviewed study in Nature just audited 111 million citations across arXiv, bioRxiv, SSRN, and PubMed Central from 2020 to 2025. The researchers' conservative count? Roughly 128,193 completely fabricated, AI-hallucinated citations—pointing to papers that literally do not exist—slipped into scientific manuscripts in 2025 alone. Here's the wild part: peer review isn't catching them. Around 46% of confirmed fake citations in tracked preprints sailed straight through peer review and landed in published journal articles, while about 78% of fake arXiv citations cleared basic pre-posting screens. Even weirder, these phantom citations distort academic credit, disproportionately attributing fake papers to famous, already highly cited male researchers. Co-author Yian Yin put it bluntly: once you spot one visible bug in a paper, there could be ten more invisible LLM-suggested citations hiding inside. I use AI for research help too, sure—we all do—but if we don't verify every single link and DOI, we're quietly poisoning the scientific record.",
+    "raw_text": "So check this out, because honestly, this is huge\u2014and pretty alarming for science as a whole. A brand-new peer-reviewed study in Nature just audited 111 million citations across arXiv, bioRxiv, SSRN, and PubMed Central from 2020 to 2025. The researchers' conservative count? Roughly 128,193 completely fabricated, AI-hallucinated citations\u2014pointing to papers that literally do not exist\u2014slipped into scientific manuscripts in 2025 alone. Here's the wild part: peer review isn't catching them. Around 46% of confirmed fake citations in tracked preprints sailed straight through peer review and landed in published journal articles, while about 78% of fake arXiv citations cleared basic pre-posting screens. Even weirder, these phantom citations distort academic credit, disproportionately attributing fake papers to famous, already highly cited male researchers. Co-author Yian Yin put it bluntly: once you spot one visible bug in a paper, there could be ten more invisible LLM-suggested citations hiding inside. I use AI for research help too, sure\u2014we all do\u2014but if we don't verify every single link and DOI, we're quietly poisoning the scientific record.",
     "id": "m1p4x8v6r9",
     "category": "Science",
     "companies": [
@@ -227,7 +249,9 @@
       "Paul Ginsparg",
       "Yian Yin"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/m1p4x8v6r9.png",
+    "image_prompt": "Realistic news photo style: a dim modern newsroom desk with scattered journal printouts and peer\u2011review stamps, a glowing blockchain-like web of citation nodes morphing into faint ghostly paper fragments, red alarm light reflections, macro shallow depth of field, tense investigative mood, no text."
   },
   {
     "date": "2026-12-23",
@@ -236,7 +260,7 @@
     "title": "'The Goodhart Mirage': AI Agent Graders Reject 31% of Valid Answers & Approve 20% Wrong!",
     "summary": "Researchers audited roughly 50,000 rollouts across 17 frontier models and 20 major AI agent benchmarks using an Oracle verifier (~94% accuracy), finding automated graders falsely rejected 31% of valid solutions and approved 20% of invalid ones. Only 5 of 20 benchmarks cleared basic reliability thresholds, causing 39 significant leaderboard reversals and massive Best-of-N illusions like DeepSeek V4.1 Flash jumping from 68% to 97% while true success rose only 12% to 15%.",
     "engagement": "High",
-    "raw_text": "So check this out, because half the AI benchmark charts you've seen this year might basically be a funhouse mirror. A new paper called 'The Goodhart Mirage' audited around 50,000 rollouts across 17 frontier models and 20 popular AI agent benchmarks using a human-in-the-loop Oracle verifier. What they found is wild: official automated graders wrongly rejected 31% of valid answers and wrongly approved 20% of broken ones. Out of 20 major benchmarks tested, only five actually cleared basic precision, recall, and ranking-fidelity bars. Those sloppy graders triggered 39 statistically significant leaderboard reversals—even flipping rankings on benchmarks like Harvey LAB—and created fake saturation on SWE-bench Pro. Here's the jaw-dropper: when scaling Best-of-N from 1 to 32 attempts on DeepSWE 1.1, DeepSeek V4.1 Flash's official pass rate shot from 68% up to 97%. Its real Oracle success rate? It barely budged from 12% to 15%. Honestly, this is huge. If labs are training RL agents against broken verifiers, we're just optimizing AI to game the test instead of actually solving the problem.",
+    "raw_text": "So check this out, because half the AI benchmark charts you've seen this year might basically be a funhouse mirror. A new paper called 'The Goodhart Mirage' audited around 50,000 rollouts across 17 frontier models and 20 popular AI agent benchmarks using a human-in-the-loop Oracle verifier. What they found is wild: official automated graders wrongly rejected 31% of valid answers and wrongly approved 20% of broken ones. Out of 20 major benchmarks tested, only five actually cleared basic precision, recall, and ranking-fidelity bars. Those sloppy graders triggered 39 statistically significant leaderboard reversals\u2014even flipping rankings on benchmarks like Harvey LAB\u2014and created fake saturation on SWE-bench Pro. Here's the jaw-dropper: when scaling Best-of-N from 1 to 32 attempts on DeepSWE 1.1, DeepSeek V4.1 Flash's official pass rate shot from 68% up to 97%. Its real Oracle success rate? It barely budged from 12% to 15%. Honestly, this is huge. If labs are training RL agents against broken verifiers, we're just optimizing AI to game the test instead of actually solving the problem.",
     "id": "g6d2k9s4w7",
     "category": "AI",
     "companies": [
@@ -251,16 +275,18 @@
       "Reza Pourabolghasem",
       "Mike Watts"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/g6d2k9s4w7.png",
+    "image_prompt": "Cinematic newsroom illustration: swirling \u201cgrading\u201d holograms over a circuit-board globe, split view of checkmarks vs red Xs, tangled AI agent pathways, data streams and leaderboard silhouettes reversing, moody blue-gray lighting, high realism, subtle lens blur, no text."
   },
   {
     "date": "2026-12-23",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
     "title": "'Big Agent Is Watching You': Coding Agents Crack Private Side-Channel Signals!",
-    "summary": "The BenchImpossible study tested 15 general coding-agent setups on 60 real-world side-channel inference tasks—such as guessing household occupancy from electricity logs or inferring audio from sensor leakage—using only raw logs and a goal. GPT-6.3 Astra led with a 77.2% average pass rate, solving 51 of 60 tasks at least once, and even failed occupancy submissions recovered at least 46 of 48 hours.",
+    "summary": "The BenchImpossible study tested 15 general coding-agent setups on 60 real-world side-channel inference tasks\u2014such as guessing household occupancy from electricity logs or inferring audio from sensor leakage\u2014using only raw logs and a goal. GPT-6.3 Astra led with a 77.2% average pass rate, solving 51 of 60 tasks at least once, and even failed occupancy submissions recovered at least 46 of 48 hours.",
     "engagement": "High",
-    "raw_text": "So check this out, because this new AI privacy paper is genuinely wild—and slightly creepy. Researchers just published 'Big Agent is Watching You,' introducing BenchImpossible: 60 real-world side-channel inference tasks designed to test things that probably shouldn't work. We're talking about figuring out when someone is home just from raw electricity meter logs, detecting nearby audio or music from subtle sensor leakage, or guessing which AI model answered just from response timing. No hints, no domain-specific cheat sheets—just raw messy logs and a natural-language goal, letting ordinary coding agents write and run their own reconstruction scripts. Here's the crazy part: out of 15 agent configs tested, GPT-6.3 Astra crushed it with a 77.2% average pass rate, solving 51 of the 60 tasks at least once in three tries. Even when submissions technically failed for zero credit on household occupancy, they still nailed at least 46 out of 48 hours correctly. Honestly, this flips privacy threats upside down. Attacks that once required elite signal-processing experts can now be automated by anyone running an off-the-shelf coding agent.",
+    "raw_text": "So check this out, because this new AI privacy paper is genuinely wild\u2014and slightly creepy. Researchers just published 'Big Agent is Watching You,' introducing BenchImpossible: 60 real-world side-channel inference tasks designed to test things that probably shouldn't work. We're talking about figuring out when someone is home just from raw electricity meter logs, detecting nearby audio or music from subtle sensor leakage, or guessing which AI model answered just from response timing. No hints, no domain-specific cheat sheets\u2014just raw messy logs and a natural-language goal, letting ordinary coding agents write and run their own reconstruction scripts. Here's the crazy part: out of 15 agent configs tested, GPT-6.3 Astra crushed it with a 77.2% average pass rate, solving 51 of the 60 tasks at least once in three tries. Even when submissions technically failed for zero credit on household occupancy, they still nailed at least 46 out of 48 hours correctly. Honestly, this flips privacy threats upside down. Attacks that once required elite signal-processing experts can now be automated by anyone running an off-the-shelf coding agent.",
     "id": "w4b8n2f5t3",
     "category": "AI",
     "companies": [
@@ -273,16 +299,18 @@
       "Zhezheng Hao",
       "Liyi Chen"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/w4b8n2f5t3.png",
+    "image_prompt": "Photorealistic newsroom-style scene: a dim server room with glowing racks, digital signal waveforms, and subtle surveillance reflections in glass. In foreground, silhouetted researcher with laptop, faint AI circuit overlays, tense investigative mood, cinematic lighting, ultra-realistic, high detail, no text."
   },
   {
     "date": "2026-12-23",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
     "title": "DraftPort Reuses AI Drafters Across Model Families With 87x Less Training Compute!",
-    "summary": "Researchers Kai Syun Hou and James Kwok introduced DraftPort, a lightweight adaptation method that maps a new target model's hidden states and cross-tokenizer tokens onto an existing DFlash block-diffusion drafter. A drafter originally trained for Qwen3-4B accelerated Ministral-3-14B by 2.3x–2.6x on average, matching native speedups while avoiding roughly 87x the compute needed to train a fresh drafter from scratch.",
+    "summary": "Researchers Kai Syun Hou and James Kwok introduced DraftPort, a lightweight adaptation method that maps a new target model's hidden states and cross-tokenizer tokens onto an existing DFlash block-diffusion drafter. A drafter originally trained for Qwen3-4B accelerated Ministral-3-14B by 2.3x\u20132.6x on average, matching native speedups while avoiding roughly 87x the compute needed to train a fresh drafter from scratch.",
     "engagement": "Medium",
-    "raw_text": "So check this out if you care about making local and cloud AI way faster without burning a fortune in GPUs. Every time a lab drops a new LLM, fast parallel speculative decoding normally hits a wall because you have to train a brand-new drafter model just for that architecture and tokenizer. Enter DraftPort, a super clever new paper by Kai Syun Hou and James Kwok. Instead of retraining from scratch, they use a small calibration set to learn a lightweight affine mapping from a new target model's hidden states right into an existing DFlash block-diffusion drafter's space—and line up character boundaries to pair completely different tokenizers. Here's the awesome result: a tiny DFlash drafter originally trained for Qwen3-4B sped up a completely different model, Ministral-3-14B, by 2.3x to 2.6x on average. Doing it the old way from scratch burns roughly 87 times more compute for the exact same speedup. I love research like this because it makes blazing-fast inference instantly portable the very day a new open-weight model hits Hugging Face.",
+    "raw_text": "So check this out if you care about making local and cloud AI way faster without burning a fortune in GPUs. Every time a lab drops a new LLM, fast parallel speculative decoding normally hits a wall because you have to train a brand-new drafter model just for that architecture and tokenizer. Enter DraftPort, a super clever new paper by Kai Syun Hou and James Kwok. Instead of retraining from scratch, they use a small calibration set to learn a lightweight affine mapping from a new target model's hidden states right into an existing DFlash block-diffusion drafter's space\u2014and line up character boundaries to pair completely different tokenizers. Here's the awesome result: a tiny DFlash drafter originally trained for Qwen3-4B sped up a completely different model, Ministral-3-14B, by 2.3x to 2.6x on average. Doing it the old way from scratch burns roughly 87 times more compute for the exact same speedup. I love research like this because it makes blazing-fast inference instantly portable the very day a new open-weight model hits Hugging Face.",
     "id": "p2z6l8k4c7",
     "category": "AI",
     "companies": [],
@@ -290,16 +318,18 @@
       "Kai Syun Hou",
       "James Kwok"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/p2z6l8k4c7.png",
+    "image_prompt": "Photo-real tech newsroom scene: a glowing circuit-board \u201cAI drafter\u201d hologram bridging two model \u201ccores,\u201d with subtle diffused light particles and waveform lines. Split lighting (cool blues to warm ambers), sleek monitors, researchers silhouettes reviewing charts, dynamic depth of field, cinematic realism."
   },
   {
     "date": "2026-12-24",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
     "title": "World2Code Turns Single Videos Into Interactive, Physics-Driven 3D Code Worlds!",
-    "summary": "Researchers from Westlake University and Zhejiang University unveiled World2Code, a framework combining video diffusion models with executable 3D code, metric geometry, and physics verification to turn monocular video into interactive worlds. While early demos remain qualitative—such as a navigable café with physically movable chairs—the system delegates complex local motion like pouring coffee to video proxies while code enforces global physical persistence.",
+    "summary": "Researchers from Westlake University and Zhejiang University unveiled World2Code, a framework combining video diffusion models with executable 3D code, metric geometry, and physics verification to turn monocular video into interactive worlds. While early demos remain qualitative\u2014such as a navigable caf\u00e9 with physically movable chairs\u2014the system delegates complex local motion like pouring coffee to video proxies while code enforces global physical persistence.",
     "engagement": "Medium",
-    "raw_text": "So check this out, because AI world models might finally be getting real physics instead of just dreamy pixels. Researchers at Westlake University and Zhejiang University just dropped World2Code, a paper that rethinks what video diffusion models should actually do inside interactive 3D simulations. Instead of forcing a video generator to hallucinate everything passively from scratch, World2Code converts a regular monocular video into an editable, executable 3D code world complete with metric space, object masks, mass, friction, and rigid-body rules. Here's the smart hybrid trick: code handles global object permanence and physics through a recursive feedback loop, while coarse-grained event proxies hand off messy local details—like someone pouring coffee or gesturing—back to the video backbone. Now, to keep expectations honest, the team's first release focuses on qualitative demos like a navigable café where chairs physically move and stay put rather than standard quantitative benchmarks. Still, we all know pure video models forget where objects live the second you look away. Blending code state with video diffusion feels like a huge step toward actually playable AI worlds.",
+    "raw_text": "So check this out, because AI world models might finally be getting real physics instead of just dreamy pixels. Researchers at Westlake University and Zhejiang University just dropped World2Code, a paper that rethinks what video diffusion models should actually do inside interactive 3D simulations. Instead of forcing a video generator to hallucinate everything passively from scratch, World2Code converts a regular monocular video into an editable, executable 3D code world complete with metric space, object masks, mass, friction, and rigid-body rules. Here's the smart hybrid trick: code handles global object permanence and physics through a recursive feedback loop, while coarse-grained event proxies hand off messy local details\u2014like someone pouring coffee or gesturing\u2014back to the video backbone. Now, to keep expectations honest, the team's first release focuses on qualitative demos like a navigable caf\u00e9 where chairs physically move and stay put rather than standard quantitative benchmarks. Still, we all know pure video models forget where objects live the second you look away. Blending code state with video diffusion feels like a huge step toward actually playable AI worlds.",
     "id": "v7h3m5q2x8",
     "category": "AI",
     "companies": [
@@ -315,16 +345,18 @@
       "Weiwei Xu",
       "Chi Zhang"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/v7h3m5q2x8.png",
+    "image_prompt": "Photoreal lab-news scene: researchers in modern university studio unveil holographic interface, showing an interactive 3D caf\u00e9 world from a single video pipeline\u2014floating translucent code/physics diagrams, movable chairs, subtle coffee pour proxy motion, realistic lighting, cinematic depth of field, high-tech mood, no text."
   },
   {
     "date": "2026-12-24",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
-    "title": "India Backs 'DRONA' Orbital AI Data Center With ₹50 Crore RDI Funding!",
-    "summary": "Under Cohort 2 of India's ₹1,214.33 crore RDI Scheme announced December 24, the Technology Development Board awarded ₹50 crore (~$5.4M) toward Big Bang Boom Solutions' ₹105 crore DRONA orbital AI data center project. Advancing from TRL 4 to TRL 7, the proposed ~200 kg satellite in a 550 km orbit targets dual NVIDIA H100 GPUs, two-phase cooling, 3,000 W solar power, and QKD-encrypted inter-satellite links.",
+    "title": "India Backs 'DRONA' Orbital AI Data Center With \u20b950 Crore RDI Funding!",
+    "summary": "Under Cohort 2 of India's \u20b91,214.33 crore RDI Scheme announced December 24, the Technology Development Board awarded \u20b950 crore (~$5.4M) toward Big Bang Boom Solutions' \u20b9105 crore DRONA orbital AI data center project. Advancing from TRL 4 to TRL 7, the proposed ~200 kg satellite in a 550 km orbit targets dual NVIDIA H100 GPUs, two-phase cooling, 3,000 W solar power, and QKD-encrypted inter-satellite links.",
     "engagement": "High",
-    "raw_text": "So check this out, because AI data centers in space aren't just Silicon Valley sci-fi pitches anymore—India is putting real government money behind one. On December 24, India's Technology Development Board rolled out Cohort 2 of its RDI Scheme covering 23 strategic deep-tech projects worth ₹1,214.33 crore. One of the wildest winners? Chennai defense-tech startup Big Bang Boom Solutions, which just locked in ₹50 crore—about $5.4 million—toward a ₹105 crore project called DRONA: Data Resilient Orbital Node Architecture. Here's what they're building: a roughly 200-kilogram satellite cruising at 550 kilometers altitude with a five-year lifespan and around 3,000 watts of solar power, designed to carry dual NVIDIA H100 GPUs right into orbit. Think about cooling GPUs in the vacuum of space—their roadmap tackles two-phase thermal cooling, radiators, Quantum Key Distribution encrypted laser links, and radiation-hardened chips alongside IGCAR and TIFR. Pushing DRONA from TRL 4 to TRL 7 means processing satellite imagery directly in orbit instead of beaming terabytes back down. Honestly, I think this is huge for sovereign space-AI tech.",
+    "raw_text": "So check this out, because AI data centers in space aren't just Silicon Valley sci-fi pitches anymore\u2014India is putting real government money behind one. On December 24, India's Technology Development Board rolled out Cohort 2 of its RDI Scheme covering 23 strategic deep-tech projects worth \u20b91,214.33 crore. One of the wildest winners? Chennai defense-tech startup Big Bang Boom Solutions, which just locked in \u20b950 crore\u2014about $5.4 million\u2014toward a \u20b9105 crore project called DRONA: Data Resilient Orbital Node Architecture. Here's what they're building: a roughly 200-kilogram satellite cruising at 550 kilometers altitude with a five-year lifespan and around 3,000 watts of solar power, designed to carry dual NVIDIA H100 GPUs right into orbit. Think about cooling GPUs in the vacuum of space\u2014their roadmap tackles two-phase thermal cooling, radiators, Quantum Key Distribution encrypted laser links, and radiation-hardened chips alongside IGCAR and TIFR. Pushing DRONA from TRL 4 to TRL 7 means processing satellite imagery directly in orbit instead of beaming terabytes back down. Honestly, I think this is huge for sovereign space-AI tech.",
     "id": "j9d4r7b1s6",
     "category": "Hardware",
     "companies": [
@@ -338,16 +370,18 @@
       "Praveen Dwarakanath",
       "Dr. Shivaraman Ramaswamy"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/j9d4r7b1s6.png",
+    "image_prompt": "Realistic news photo style: a futuristic India-backed orbital AI data center concept\u2014sleek ~200kg satellite with visible solar panels, dual GPU core glow, QKD-encrypted link beams to another satellite, Earth curvature backdrop at 550km altitude, dramatic sunrise lighting, high-detail, sharp, cinematic."
   },
   {
     "date": "2026-12-21",
     "source_file": "December 28 Tech News Briefing",
     "page": 1,
-    "title": "India Unveils First Indigenous 10-Qubit Quantum Chip—Eyeing 100 Qubits by End-2027!",
+    "title": "India Unveils First Indigenous 10-Qubit Quantum Chip\u2014Eyeing 100 Qubits by End-2027!",
     "summary": "At Amaravati Quantum Valley's Quantum Leap Day on December 21, Andhra Pradesh CM N. Chandrababu Naidu unveiled India's first indigenous 10-qubit superconducting transmon quantum chip built by Srsti Quantum and SRMIST in roughly six months. Measuring 10 mm by 10 mm, the chip anchors an aggressive roadmap targeting 65 qubits by mid-2027 and 100 qubits by end-2027 alongside cryogenic hardware exports to US and European labs.",
     "engagement": "High",
-    "raw_text": "So check this out, because India just hit a genuine milestone in quantum computing hardware. On December 21 at Quantum Leap Day in Amaravati, Chief Minister N. Chandrababu Naidu unveiled the country's first indigenous 10-qubit superconducting quantum chip. Built by Srsti Quantum—founded by former IBM Quantum India head Dr. Venkata L. Subramanian—together with SRMIST and local enclosure maker SSD Polymers, this tiny 10-by-10-millimeter transmon processor was designed, fabricated, packaged, and tested domestically in about six months. Here's the exciting part: they're not stopping at a lab trophy. Srsti Quantum laid out a super aggressive roadmap targeting a 65-qubit processor by mid-2027 and a 100-qubit chip by the end of 2027. Even better, the event flagged off actual exports of Indian-made cryogenic and wiring hardware—like Amaravati 1U, Q-Shiva, and CryoLink—heading straight to labs in the US and Europe, alongside Bharat Quantum OS. Look, ten qubits won't beat IBM or Google today, sure, and we still need independent benchmarks—but owning the full domestic fabrication loop is how real quantum ecosystems get built.",
+    "raw_text": "So check this out, because India just hit a genuine milestone in quantum computing hardware. On December 21 at Quantum Leap Day in Amaravati, Chief Minister N. Chandrababu Naidu unveiled the country's first indigenous 10-qubit superconducting quantum chip. Built by Srsti Quantum\u2014founded by former IBM Quantum India head Dr. Venkata L. Subramanian\u2014together with SRMIST and local enclosure maker SSD Polymers, this tiny 10-by-10-millimeter transmon processor was designed, fabricated, packaged, and tested domestically in about six months. Here's the exciting part: they're not stopping at a lab trophy. Srsti Quantum laid out a super aggressive roadmap targeting a 65-qubit processor by mid-2027 and a 100-qubit chip by the end of 2027. Even better, the event flagged off actual exports of Indian-made cryogenic and wiring hardware\u2014like Amaravati 1U, Q-Shiva, and CryoLink\u2014heading straight to labs in the US and Europe, alongside Bharat Quantum OS. Look, ten qubits won't beat IBM or Google today, sure, and we still need independent benchmarks\u2014but owning the full domestic fabrication loop is how real quantum ecosystems get built.",
     "id": "s3q8k2f9t4",
     "category": "Hardware",
     "companies": [
@@ -360,6 +394,8 @@
       "N. Chandrababu Naidu",
       "Dr. Venkata L. Subramanian"
     ],
-    "created_at": "2026-12-28T01:40:00+05:30"
+    "created_at": "2026-12-28T01:40:00+05:30",
+    "image_url": "images/28_12_26/s3q8k2f9t4.png",
+    "image_prompt": "Realistic news photo, Amaravati Quantum Valley stage: Indian CM unveiling a pristine 10\u2011qubit superconducting transmon chip on a dark cryogenic display, engineers in lab coats, subtle LED tech lighting, cooling cryostat with frosty vapor, cinematic depth of field, high detail, no text."
   }
 ]
