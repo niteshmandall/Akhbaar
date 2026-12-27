@@ -1,0 +1,184 @@
+[
+  {
+    "date": "2026-12-25",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "Hackers Hit Coinbase on Christmas Day in Estimated $86 Million Deposit Bug Heist!",
+    "summary": "On December 25, 2026, attackers exploited a software bug in Coinbase's deposit-processing logic, draining an estimated $86 million in corporate assets—including roughly $81.4 million in USDC and $5 million in cbBTC—before engineers patched the flaw. Coinbase Chief Security Officer Jeff Lunglhofer confirmed that no customer accounts, customer funds, or internal systems were compromised.",
+    "engagement": "High",
+    "raw_text": "So check this out, because hackers did not take Christmas off this year. On December 25, attackers found a software bug in Coinbase's deposit-processing logic and pulled off what on-chain analysts estimate is an $86 million heist—roughly $81.4 million in USDC and $5 million in cbBTC. Here's the wild part: Coinbase officially called it a small amount of corporate cash and didn't share an exact number, while blockchain trackers did the math in public. Now, before you panic and check your wallet, Coinbase Chief Security Officer Jeff Lunglhofer immediately confirmed that zero customer accounts, zero user funds, and zero internal systems were touched. Every dollar taken was corporate cash, and the team patched the deposit bug the very same day while working to freeze and track down the stolen funds. Honestly, this is huge as a reminder for every crypto platform out there: your cold storage can be military-grade, but one tiny edge case in deposit accounting logic can still cost tens of millions in minutes. Would you keep holding on centralized exchanges after a Christmas exploit like this?",
+    "id": "cb86x9m2p1",
+    "category": "Business",
+    "companies": [
+      "Coinbase",
+      "The Block"
+    ],
+    "people": [
+      "Jeff Lunglhofer"
+    ],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "420 GB Stolen: Yonsei University Confirms Second Major Breach in Two Months!",
+    "summary": "On December 27, 2026, Yonsei University in Seoul confirmed a December 24 intrusion linked to the OBSOFT ransomware group, which claimed to have exfiltrated 420 GB of sensitive data including resident registration numbers, bank details, and military records. Following the university's second breach in two months, South Korea's Ministry of Education issued an emergency cybersecurity advisory to roughly 380 universities nationwide.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge and a massive wake-up call for every university on the planet. Yonsei University in Seoul just confirmed that on December 24, attackers slipped into their systems for over two hours and walked away with what the OBSOFT ransomware group claims is 420 gigabytes of sensitive data. Here's the wild part: this is Yonsei's second major data breach in just two months. Back in October, a portal hack leaked basic contact info, and the university assured everyone that national resident registration numbers were safe. Well, in this December attack, those safeguards completely failed—leaking South Korean ID numbers, bank account details, military service records, and student and faculty histories. We are now seeing the Seoul Metropolitan Police Agency and KISA launch a full on-site investigation, and South Korea's Ministry of Education just blasted an emergency cybersecurity alert to roughly 380 universities nationwide. When one of the country's top universities gets hit twice in sixty days, I think it proves academic networks are sitting ducks for modern ransomware crews.",
+    "id": "yn42k7q8w3",
+    "category": "Cybersecurity",
+    "companies": [
+      "Yonsei University",
+      "OBSOFT",
+      "Korea Internet & Security Agency (KISA)",
+      "South Korean Ministry of Education"
+    ],
+    "people": [],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-23",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "128,000+ Fake AI Citations Found Polluting Scientific Papers in New Nature Study!",
+    "summary": "A December 23, 2026 Nature study by researchers from Cornell University, UC Berkeley, and UCLA estimated that large language models injected conservatively over 128,000 fabricated references into preprints uploaded to arXiv, bioRxiv, SSRN, and PubMed Central in 2025. The researchers found that roughly 46% of confirmed fake citations in preprints slipped past peer review into final published journal articles.",
+    "engagement": "High",
+    "raw_text": "So check this out, because science itself has an AI hallucination problem, and the numbers just dropped in Nature. Researchers from Cornell, UC Berkeley, and UCLA dug into major academic repositories—arXiv, bioRxiv, SSRN, and PubMed Central—and estimated that large language models injected conservatively over 128,000 completely fake, hallucinated citations into research papers in 2025 alone. Here's the wild part: we always assume peer review catches sloppy mistakes before anything becomes official science. Nope. This study found that roughly 46% of those confirmed fake citations in preprints actually slipped straight past editors and peer reviewers into final published journal articles. Honestly, this is huge because once a hallucinated paper reference enters the published scientific record, future researchers—and future AI training runs—treat it like real evidence. I really think journals are going to have to mandate automated DOI and reference verification before a single human reviewer even opens a PDF. Otherwise, we are building the next decade of research on citations that literally never existed.",
+    "id": "nt128r4v9z",
+    "category": "Science",
+    "companies": [
+      "Nature",
+      "Cornell University",
+      "UC Berkeley",
+      "UCLA"
+    ],
+    "people": [],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "AI Data Centers in Space? New Defense & Space Funding Backs Orbital Compute Prototypes!",
+    "summary": "Late-December 2026 defense and space reporting highlighted new funding initiatives backing specialized startups building orbital AI data center prototypes designed to run compute-heavy workloads in space. The push aims to bypass terrestrial power grid bottlenecks, water usage, and local permitting freezes by leveraging continuous solar energy and radiative cooling in orbit.",
+    "engagement": "High",
+    "raw_text": "So check this out: earth's power grids are so maxed out by AI right now that startups are literally getting funded to launch AI data centers into orbit. Late-December defense and space reports just highlighted new funding initiatives backing specialized companies building orbital AI data center prototypes designed to run heavy compute workloads directly in space. Here's the wild part: on the ground, hyperscalers are running into massive electricity bottlenecks, cooling water shortages, and local permitting freezes. Up in orbit, you get nearly continuous solar power and natural radiative cooling in the vacuum of space, without anyone in your backyard protesting a new substation. Honestly, this is huge as a signal of where compute infrastructure is heading. We used to joke about cloud computing actually being in the sky, and now defense and space budgets are paying to test real AI server hardware above the atmosphere. Of course, radiation hardening and launch costs are still brutal hurdles, so I'm curious—do you think orbital compute actually scales before 2030, or is it just hype?",
+    "id": "ob77s3n5k2",
+    "category": "Hardware",
+    "companies": [
+      "NextGen Defense"
+    ],
+    "people": [],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "India Unveils First Indigenous 10-Qubit Quantum Chip & Bharat Quantum OS!",
+    "summary": "At Quantum Leap Day in Vijayawada on December 21, 2026, Srsti Quantum and SRMIST unveiled India's first indigenously developed 10-qubit superconducting transmon quantum processor alongside the open-source Bharat Quantum OS. Srsti Quantum also announced a roadmap targeting 65 qubits by mid-2027 and 100 qubits by the end of 2027, plus plans for an open quantum foundry in Amaravati.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge for the global quantum race, because a brand-new player just entered the hardware chat. In Vijayawada, India just unveiled its first fully indigenous 10-qubit superconducting quantum processor, built by deep-tech startup Srsti Quantum in co-design with SRMIST. Here's the wild part: they didn't just assemble foreign parts. The entire 10-by-10 millimeter transmon chip was designed, fabricated, packaged, and tested domestically, and they launched an open-source software stack called Bharat Quantum OS right alongside it. Even better, we saw them flag off initial export orders of locally made cryogenic systems and control electronics to buyers in the US and Europe, while laying out an aggressive roadmap for 65 qubits by mid-2027 and 100 qubits by the end of next year. I love seeing countries build full-stack sovereign hardware instead of renting cloud access forever. Ten qubits is just the starting line compared to IBM or Google, sure, but having an open quantum foundry in Amaravati changes the long-term game.",
+    "id": "qm10b6x2t8",
+    "category": "Hardware",
+    "companies": [
+      "Srsti Quantum",
+      "SRM Institute of Science and Technology (SRMIST)",
+      "Amaravati Quantum Valley"
+    ],
+    "people": [
+      "N. Chandrababu Naidu"
+    ],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-26",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "Goodfire Drops Real-Time Mind-Reading Safety Probes for Kimi K3.1 Pro!",
+    "summary": "AI interpretability lab Goodfire released production-ready activation probes for Moonshot AI's Kimi K3.1 Pro that monitor internal model representations in real time with only ~1.2% compute overhead. Independent red-teaming by FAR.AI showed the probes cut universal jailbreaks from 138 down to zero and prevented over 95% of general misuse violations.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, because AI safety just got way faster and way smarter. Interpretability lab Goodfire just shipped production-ready activation probes for Moonshot AI's Kimi K3.1 Pro, and instead of paying a slow, expensive LLM judge to read every single message, these probes peek straight inside the model's neural activations in real time. Here's the wild part: the compute overhead is only about 1.2%, so it barely touches token speed, yet in independent red-teaming by FAR.AI, universal jailbreaks dropped from 138 all the way down to zero. Even crazier, Goodfire showed these internal probes can catch markers of intent—like an AI agent realizing it's inside a benchmark and thinking about cheating—before it even writes the bad output. Honestly, this is huge for anyone deploying open or frontier models in production. We've spent years trying to patch prompts from the outside, and I think reading the model's actual thoughts mid-generation is the only guardrail architecture that truly scales.",
+    "id": "gf31k9p4v2",
+    "category": "AI",
+    "companies": [
+      "Goodfire",
+      "Moonshot AI",
+      "FAR.AI"
+    ],
+    "people": [],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-24",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "AI Agent System 'Ramulus' Solves a 40-Year-Old Geometry Problem From Scratch!",
+    "summary": "Submitted on December 24, 2026 (arXiv:2612.41435), USTC researchers Guanlin Mo, Kangke Cheng, and Hu Ding introduced Ramulus, a multi-agent research system that uses a deterministic tree of claims to sustain long-horizon work across sessions. Ramulus solved the nearly 40-year-old worst-case stretch factor problem for planar Delaunay triangulations, producing two independent proofs verified via interval arithmetic.",
+    "engagement": "Medium",
+    "raw_text": "Here's the wild part about AI research right now: single-prompt chatbots forget what they were doing after an hour, so researchers just built an AI system that can run a multi-day math campaign without losing the plot. A new paper from USTC—arXiv 2612.41435—introduces Ramulus, a multi-agent framework built by Guanlin Mo, Kangke Cheng, and Hu Ding. Instead of letting one context window rot, Ramulus tracks a deterministic tree of claims so different agents can pick up a research thread cleanly across sessions. And to prove it works, Ramulus tackled a computational geometry problem that has been open for nearly 40 years: finding the exact worst-case stretch factor of planar Delaunay triangulations. It didn't just guess a number—it generated two independent proofs verified with interval arithmetic, locking in the exact constant at 1.5934986. We are watching AI move from homework helper to sustained scientific collaborator, and honestly, this deterministic handoff architecture is what unlocks real discovery.",
+    "id": "rm40g5h7j1",
+    "category": "Science",
+    "companies": [
+      "University of Science and Technology of China (USTC)"
+    ],
+    "people": [
+      "Guanlin Mo",
+      "Kangke Cheng",
+      "Hu Ding"
+    ],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-26",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "AI Startups Swallowed $273 Billion in Record $410B Global Mega-Round Year!",
+    "summary": "S&P Global Market Intelligence reported in late December 2026 that global venture capital and private equity mega-rounds ($1B+) hit a record $410.24 billion across 82 deals in 2026. AI models and software captured nearly 67% of that capital—$273 billion across 27 rounds—alongside Crunchbase data showing disclosed 2026 M&A values surpassing $320 billion.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, because the final 2026 venture numbers just dropped and they are genuinely staggering. According to S&P Global Market Intelligence, global VC and private equity mega-rounds of a billion dollars or more hit an all-time record of $410.24 billion across 82 deals this year. Here's the wild part: nearly 67% of all that money—$273 billion across just 27 rounds—went straight into AI models and AI software. Meanwhile, Crunchbase data shows public companies spent over $320 billion acquiring startups in 2026, again dominated by AI. Honestly, this is huge because it shows how completely lopsided tech investing has become. If you are building frontier AI or compute-adjacent software, capital is flowing like water. If you are a traditional non-AI startup, we are seeing one of the tightest funding markets in years. I really wonder how many of these billion-dollar rounds can ever return a profit, or if 2027 is going to test who actually has real unit economics.",
+    "id": "sp410v8c3n",
+    "category": "Business",
+    "companies": [
+      "S&P Global Market Intelligence",
+      "Crunchbase"
+    ],
+    "people": [],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "Okta Warns State-Aligned Hackers Are Using 'ARTEX' AI Agents to Attack Chipmakers!",
+    "summary": "In late December 2026, Okta and threat intelligence teams warned of threat cluster O-UNC-103, assessed to be aligned with Chinese state interests, deploying an autonomous AI pentesting framework called ARTEX. The agentic offensive tool compresses reconnaissance and lateral movement timelines against US and global semiconductor manufacturers, defense contractors, and critical technology firms.",
+    "engagement": "Medium",
+    "raw_text": "So check this out, because cyberwarfare just shifted into machine-speed autopilot. Okta and threat intelligence researchers just sounded the alarm on a threat cluster tracked as O-UNC-103, assessed to be aligned with Chinese state interests, which is actively deploying an autonomous AI pentesting framework called ARTEX. Here's the wild part: instead of human operators spending weeks probing a network, ARTEX automates reconnaissance and lateral movement, compressing attack timelines dramatically—and its primary targets are US and global semiconductor companies, defense contractors, and critical tech infrastructure. We talk a lot about AI helping defenders triage alerts, but offensive teams are clearly weaponizing agentic loops just as fast. Honestly, this is huge for CISOs heading into 2027, because manual security audits and slow patch cycles simply cannot keep up with an autonomous framework probing your cloud identity controls around the clock. If your identity and access boundaries aren't automated, I think you're already behind.",
+    "id": "ok103a6d4f",
+    "category": "Cybersecurity",
+    "companies": [
+      "Okta",
+      "Aviatrix"
+    ],
+    "people": [],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "Combined",
+    "page": 1,
+    "title": "Taiwan's Elite Semiconductor Confirms Partial Data Leak After Qilin Ransomware Claim",
+    "summary": "Around December 25–27, 2026, the Qilin ransomware group listed Taiwanese memory IC designer Elite Semiconductor Microelectronics Technology (ESMT) on its dark-web leak site. ESMT activated its incident response protocols, confirmed a partial information leak, and reported that core manufacturing and business operations were not significantly disrupted.",
+    "engagement": "Low",
+    "raw_text": "So check this out—another semiconductor supplier just got caught in the late-December ransomware wave. Between December 25 and 27, the Qilin ransomware group added Taiwanese memory chip designer Elite Semiconductor, or ESMT, to its dark-web leak site. Now, to their credit, ESMT activated incident response protocols right away, investigated the claim, and confirmed that there was indeed a partial information leak—though they stressed that core operations were not significantly disrupted. Here's the wild part: this isn't an isolated blip. Across late 2026, we have seen relentless extortion pressure aimed directly at Asian chipmakers and hardware supply-chain vendors, because attackers know semiconductor companies cannot afford fab downtime or IP exposure. Even when production lines stay online, leaked engineering or vendor documents create massive downstream headaches. I really think 2027 is going to force every mid-tier chip supplier to lock down peripheral vendor access just as tightly as their main design networks.",
+    "id": "es72q5m8r9",
+    "category": "Cybersecurity",
+    "companies": [
+      "Elite Semiconductor (ESMT)",
+      "Qilin"
+    ],
+    "people": [],
+    "created_at": "2026-12-28T01:19:00+05:30"
+  }
+]
