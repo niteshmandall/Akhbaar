@@ -1,0 +1,383 @@
+[
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "PaperCut Rushes Dec 28 Zero-Day Patches After Anthropic Uncovers AI-Assisted Exploit Chains!",
+    "summary": "PaperCut issued emergency security patches for PaperCut NG and MF on December 28, 2026, after Anthropic's security research lab used Claude to uncover and reproduce active, multi-step zero-day exploit chains targeting internet-facing print servers. Vulnerable versions 26.0.7, 25.0.14, and earlier require immediate upgrades to 26.0.8 or 25.0.15, with PaperCut warning that fixes cannot be backported to version 24 or older.",
+    "engagement": "High",
+    "raw_text": "So check this out—this is the exact cybersecurity scenario every IT admin dreads during the holidays. On December 28, PaperCut had to rush out emergency patches for PaperCut NG and MF print servers because attackers were actively running multi-step zero-day exploit chains against internet-facing machines while teams were understaffed. Here's the wild part: Anthropic's security research lab actually spotted the suspicious activity and used Claude to trace the exploit paths and reproduce those attack chains in a controlled lab. That means we are officially in the era where AI is dissecting live zero-days right alongside defenders. If you run PaperCut version 26.0.7, 25.0.14, or anything older, you need to move to 26.0.8 or 25.0.15 immediately. PaperCut even warned that version 24 and older won't get backported fixes, so you have to jump straight to v26. Meanwhile, Cloud products like Hive, Pocket, Mobility Print, and Print Deploy aren't affected. Honestly, if your print server touches the open internet right now, I'd block inbound public access first and start checking server logs and plugin folders immediately.",
+    "id": "p8c4x2m9r1q7",
+    "category": "Cybersecurity",
+    "companies": [
+      "PaperCut",
+      "Anthropic"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "'Halo2Shell' Zero-Day Turns HaloPSA Into an MSP Master Key, Forces Cloud Shutdown!",
+    "summary": "Security researcher Sean Bales publicly disclosed an unauthenticated remote code execution exploit chain dubbed Halo2Shell targeting HaloPSA on December 27, 2026, complete with proof-of-concept code on GitHub. Halo Service Solutions took all cloud-hosted instances offline as a precaution and shipped emergency patches after active exploitation attempts hit unpatched self-hosted servers.",
+    "engagement": "High",
+    "raw_text": "So check this out—if you work in IT or run a managed service provider, stop what you're doing and pay attention to Halo2Shell. On December 27, security researcher Sean Bales publicly dropped an unauthenticated remote code execution chain targeting HaloPSA, complete with a working proof-of-concept on GitHub. Here's how scary that chain is: it starts with an unsafe SQL lookup on the unauthenticated tickets API endpoint just to mint an admin-level API key. From there, attackers write files and abuse the bundled wkhtmltoimage tool to gain full Windows SYSTEM control over the server. Now imagine what lives inside HaloPSA—high-privilege integrations into Microsoft 365, remote monitoring tools, and client billing. Security researchers at Bitdefender and Huntress warned it basically hands attackers a master key to downstream customers. Halo Service Solutions moved fast, taking all cloud-hosted HaloPSA instances offline as a precaution while rolling out emergency firewall rules and patches. Active probing is already hitting exposed self-hosted servers, so honestly, I wouldn't leave an unpatched instance online for even another minute.",
+    "id": "h2s9k5v3n8t4",
+    "category": "Cybersecurity",
+    "companies": [
+      "Halo Service Solutions",
+      "HaloPSA",
+      "Bitdefender",
+      "Huntress"
+    ],
+    "people": [
+      "Sean Bales"
+    ],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Mistral AI Discloses 'Vibe' Sandbox Breach—Customer Code & API Keys Potentially Exposed!",
+    "summary": "Mistral AI disclosed a breach affecting temporary cloud sandboxes for its Vibe Code and Vibe Work assistants that were active on November 3 and 4, 2026, after an intruder used stolen system credentials to access a limited number of workspaces. Potentially exposed data includes cloned GitHub repositories, uploaded documents, chat histories, and hardcoded API keys, with GitHub's seven-day git-event logs already expired before notices went out on December 24.",
+    "engagement": "High",
+    "raw_text": "Here's the wild part about cloud AI coding sandboxes—you trust them with your repo, your prompts, and sometimes your secrets. Mistral AI just disclosed a breach hitting temporary workspaces for Vibe Code and Vibe Work that were active back on November 3 and 4. According to the disclosure, an unidentified intruder used stolen system credentials to slip into a limited number of ephemeral sandboxes before Mistral contained the access within hours, revoked the credentials, and shut those environments down. What could have been exposed? Cloned GitHub source code, uploaded files, full chat histories, and any API keys, tokens, or passwords sitting inside those sandboxes. Now here's the part that stings: Mistral sent customer emails on Christmas Eve, well after GitHub's seven-day git-event log window had already expired, making it much harder for teams to trace what happened. Honestly, this is a huge wake-up call for all of us building with AI coding agents. If you touched Vibe back in early November, I'd rotate every key immediately and audit your GitHub app permissions right now.",
+    "id": "m7v3b9q2x6k1",
+    "category": "Cybersecurity",
+    "companies": [
+      "Mistral AI",
+      "GitHub"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "BYD Drops 'Free for Life' Mapless City Navigation on 3 Million EVs—No Subscription!",
+    "summary": "BYD began rolling out its largest-ever driver-assistance OTA update on December 27, 2026, bringing mapless end-to-end city navigation free for life to its entry-level God's Eye C system across roughly 3 million vehicles in China. The system runs a 7-billion-parameter Mixture-of-Experts model on roughly 100 TOPS vision-and-radar hardware, rolling out in three phased batches through late February 2027 without LiDAR or city-navigation liability coverage.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge for the EV price war. While other automakers charge monthly subscriptions for smart driving, BYD just turned around on December 27 and started pushing mapless, end-to-end city navigation to its entry-level God's Eye C system—completely free for life. We're talking roughly 3 million vehicles across BYD's Dynasty, Ocean, and Fang Cheng Bao lines in China. Here's the wild part from a tech standpoint: this tier doesn't even use LiDAR. It runs a 7-billion-parameter Mixture-of-Experts foundation model on about 100 TOPS of vision-and-radar hardware, compared with the 30B models on BYD's higher-end LiDAR cars. Batch one kicked off right away on models like the Han, Dolphin, Song Pro, and Sealion 06, while budget hits like the Seagull and Yuan Up join at the end of January, followed by Denza models in late February. There is one big catch, though: because there's no LiDAR on God's Eye C, BYD isn't including city-navigation liability coverage here—only smart parking protection. Still, giving millions of everyday drivers free city autonomy changes the game completely.",
+    "id": "b4y8d1n5w9c2",
+    "category": "Hardware",
+    "companies": [
+      "BYD",
+      "Fang Cheng Bao",
+      "Denza"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Nothing Ditches Glyph Lights & Clear Back on New ₹23,999 Phone (4c) With Gemini!",
+    "summary": "Nothing launched its budget Phone (4c) in India on December 28, 2026, at ₹23,999 (₹21,999 effective with bank offers) for a 4GB RAM and 128GB storage configuration expandable up to 2TB. The device drops Nothing's signature transparent back and Glyph LED lights in favor of an opaque composite shell, a 120Hz HD+ LCD, a MediaTek Dimensity 6300 chip, a 5,200mAh battery, and Android 16 with built-in Google Gemini.",
+    "engagement": "High",
+    "raw_text": "So check this out—Nothing just did something I honestly didn't see coming. On December 28, the company launched a brand-new budget Phone (4c) in India for ₹23,999—or ₹21,999 with bank offers—and it completely ditches the transparent back and Glyph LED lights that made Nothing famous. Instead, you get an opaque thermoformed composite shell in Black, White, or Blue, plus a 3.5mm headphone jack, dual stereo speakers, IP54 protection, and a side-mounted fingerprint sensor. Under the hood, we're looking at a 6.67-inch HD+ 120Hz LCD, a MediaTek Dimensity 6300 processor, 4GB of RAM, 128GB of storage expandable up to 2TB, a 50MP main camera with a 5MP ultrawide, and a big 5,200mAh battery with 18W charging—though there's no charger in the box. Software is actually a bright spot: it runs Nothing OS on Android 16 with built-in Google Gemini, two major Android updates, and four years of security patches. Sales open January 8. Honestly, without the Glyph lights or transparent design, I'm curious if fans still feel that Nothing magic at ₹23,999.",
+    "id": "n4c7p9k3m6r8",
+    "category": "Mobile",
+    "companies": [
+      "Nothing",
+      "MediaTek",
+      "Google",
+      "Flipkart"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-26",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "UBTECH Hits 5,000 Industrial Humanoids—Adding 4,000 Units in Just One Year!",
+    "summary": "UBTECH Robotics produced its 5,000th cumulative industrial robot at its Liuzhou Super Smart Factory on December 26, 2026, exactly one year after hitting its 1,000th unit. The milestone machine was a fourth-generation Walker S3 featuring 51 degrees of freedom, 2,070 TOPS of onboard AI compute, a 15 kg arm payload, and a 30-second hot-swappable battery enabling 8-hour shift endurance.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge for humanoid robotics moving from lab demos to real factory floors. On December 26, UBTECH Robotics rolled out its 5,000th cumulative industrial robot from its Liuzhou Super Smart Factory in Guangxi—exactly one year after building its 1,000th unit. That means they scaled up by 4,000 machines in twelve months, across bipedal Walker S humanoids and wheeled Cruzr mobile robots, though UBTECH didn't split the exact count by model. Here's the wild part about the ceremony: dozens of fourth-generation Walker S3 units literally unboxed themselves from shipping crates, and the 5,000th robot jogged onstage to pick up its own employee ID badge. And look at the Walker S3 specs: 174 cm tall, 59.3 kg, 51 degrees of freedom with 22 in the hands alone, a 2 meter-per-second walk speed, a 15 kg arm payload, and a massive 2,070 TOPS of onboard AI compute. With a 30-second hot-swappable battery supporting 8-hour shifts, this isn't sci-fi anymore—we're watching mass production actually ramp up.",
+    "id": "u5b8w3s2x9j6",
+    "category": "Hardware",
+    "companies": [
+      "UBTECH Robotics"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Israel Launches New Robot Warfare Branch—Targeting 1 Million Drones by 2028!",
+    "summary": "The Israel Defense Forces inaugurated its reorganized fourth military branch, the Robotics, Autonomy and Depth Branch, on December 28, 2026, led by Maj. Gen. Dan Goldfus. Expanding the former Depth Corps, the branch unveiled end-of-2028 procurement targets of 1 million drones, 10,000 autonomous ground robots, and 1,000 autonomous naval vessels.",
+    "engagement": "High",
+    "raw_text": "So check this out—modern warfare just hit a massive structural turning point. On December 28, the Israel Defense Forces officially inaugurated a reorganized fourth military branch called the Robotics, Autonomy and Depth Branch, expanding the former Depth Corps under Maj. Gen. Dan Goldfus. Here's the wild part: look at the procurement numbers they're aiming for by the end of 2028. We're talking 1 million drones—mostly low-cost, expendable attack and surveillance units—plus 10,000 autonomous ground robots and 1,000 autonomous naval vessels. Their whole concept, called Joint Robot Fighting Forces, pairs human soldiers directly with AI-powered autonomous machines across air, land, and sea to clear territory and multiply force efficiency while keeping troops further out of danger. Whether you're tracking defense tech or the broader robotics supply chain, numbers on this scale are staggering. Honestly, building, coordinating, and securing a million autonomous drones is a completely different league of AI engineering—and I think we're going to see every major military respond to this shift fast.",
+    "id": "i9d4r6a2m5f3",
+    "category": "Defense",
+    "companies": [
+      "Israel Defense Forces"
+    ],
+    "people": [
+      "Dan Goldfus"
+    ],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "NASA Rolls Out 3.4-Million-Pound Artemis III Moon Rocket Ahead of Crucial Fuel Test!",
+    "summary": "NASA began rolling its Artemis III Space Launch System rocket out to Launch Pad 39B at Kennedy Space Center on December 28, 2026, using a 'short stack' configuration without the upper stage or Orion spacecraft. Moving roughly 3.4 million pounds along a 4-mile route on Crawler-Transporter 2, the rollout prepares for a January 6, 2027 cryogenic tanking test featuring redesigned quick-disconnect hardware to address past hydrogen leaks.",
+    "engagement": "High",
+    "raw_text": "You know it's a big day for spaceflight when NASA wakes up Crawler-Transporter 2. Shortly after 6:00 a.m. Eastern on December 28, NASA started rolling out the Artemis III Space Launch System rocket from the Vehicle Assembly Building toward Launch Pad 39B at Kennedy Space Center. It's moving in a 'short stack' setup—meaning just the core stage and twin solid rocket boosters, without the upper stage or the Orion spacecraft on top. Even stripped down like that, we're still talking about roughly 3.4 million pounds creeping along a 4-mile path for up to 12 hours. Why go through all this right now? Because on January 6, 2027, engineers are running a critical cryogenic tanking test—loading super-cold liquid propellants into the core stage. Here's the crucial fix they're validating: newly redesigned quick-disconnect hardware and updated loading procedures meant to finally put past SLS hydrogen leak headaches behind them. Honestly, if this wet dress rehearsal goes cleanly, it removes one of the biggest engineering question marks hanging over Artemis III.",
+    "id": "n3a7s8l5k2p9",
+    "category": "Hardware",
+    "companies": [
+      "NASA",
+      "Kennedy Space Center"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Baidu Pulls the Plug on Wenxin AgentBuilder as China's Standalone AI Agent Boom Folds!",
+    "summary": "Baidu announced it will shut down its standalone Wenxin Agent Platform (AgentBuilder) at 00:00 on December 31, 2026, making all user-built agents, plugins, workflows, and knowledge bases inaccessible while folding the core tech into Baidu Yijing. The move mirrors a broader pullback among Chinese tech giants, following Tencent shutting down Yuanqi and QClaw, Alibaba Cloud planning to sunset JVS Claw in March 2027, and ByteDance rebranding domestic Coze to TRAE Lite.",
+    "engagement": "High",
+    "raw_text": "Here's the wild part about the AI agent hype cycle—the standalone bot store dream is already collapsing in China. Baidu is pulling the plug on its Wenxin Agent Platform, also known as AgentBuilder, right at midnight on December 31, 2026. Once it shuts down, user-built agents, plugins, workflows, and knowledge bases become inaccessible, and Baidu is telling creators to back up their prompts and pull out pending ad earnings while folding the underlying tech into its digital-human suite, Baidu Yijing. And this isn't just a Baidu story—we're watching an entire wave fold at once. Tencent already shut down Yuanqi in November and ended QClaw on December 24, nudging developers into enterprise tools like Tencent Cloud ADP and WorkBuddy. Alibaba Cloud plans to sunset JVS Claw by March 2027, and ByteDance rebranded domestic Coze to TRAE Lite this month. Honestly, I think this tells us something huge about where AI products are heading: low-retention consumer bot portals don't make money, so the giants are pivoting hard toward enterprise cloud and coding workflows.",
+    "id": "b6a9w4e2q7x5",
+    "category": "Business",
+    "companies": [
+      "Baidu",
+      "Tencent",
+      "Alibaba Cloud",
+      "ByteDance"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-26",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "OpenMOSS Open-Sources 27B Robot Agent Trained With Zero Human Demonstrations!",
+    "summary": "The OpenMOSS Team and Shanghai Innovation Institute released ETA-RL-27B on December 26, 2026, an Apache 2.0-licensed 27.36B-parameter multimodal robot agent fine-tuned from Qwen3.8-27B using end-to-end verifiable reinforcement learning with zero human demonstrations. Reported benchmarks show 79.27% success on Full-Bench, 86.92% on LIBERO-Std, and 76.00% out-of-distribution on VLABench, alongside a companion speculative-decoding draft model called ETA-RL-27B-DSpine.",
+    "engagement": "High",
+    "raw_text": "So check this out—training robot brains might not need armies of humans teleoperating arms anymore. On December 26, the OpenMOSS Team and Shanghai Innovation Institute open-sourced ETA-RL-27B under Apache 2.0. It's a 27.36-billion-parameter multimodal embodied robot agent fine-tuned from Qwen3.8-27B, and here's the wild part: it was trained end-to-end using verifiable reinforcement learning in simulation with automated pass-or-fail rewards and zero human demonstrations. It takes in multi-view RGB and depth camera streams, raw robot proprioception, and a massive 262k-token context window over an MCP control interface. Look at the maker-reported numbers: 79.27% overall success on the 438-task Full-Bench suite, 86.92% on LIBERO-Std, and 76.00% out-of-distribution on VLABench—jumping up from a 23.89% base-model baseline. They even shipped ETA-RL-27B-DSpine, a companion speculative-decoding draft model for faster lossless inference in runtimes like SGLang. Honestly, because the full unquantized BF16 checkpoint spans about 54.7 GB, we can actually watch researchers inspect, test, and push zero-demo robotics way faster from here.",
+    "id": "e7a2r9l4t6m1",
+    "category": "AI",
+    "companies": [
+      "OpenMOSS Team",
+      "Shanghai Innovation Institute",
+      "Hugging Face"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Alzheimer's Blood Test Boosts Diagnostic Accuracy to 93% in 3,300-Patient Global Study!",
+    "summary": "A JAMA Neurology study published December 28, 2026, led by WashU Medicine across more than 3,300 patients in four countries found that pairing standard clinical evaluations with the FDA-cleared PrecivityAD2 blood test raised Alzheimer's diagnostic accuracy up to 93%. Clinical exams alone misjudged cases roughly 26% of the time, and adding the blood test correctly flipped about 75% of those misdiagnoses.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is the kind of medical tech news I love seeing—it actually gives me hope. A massive new study published in JAMA Neurology on December 28, led by Dr. Suzanne Schindler at WashU Medicine alongside collaborators including Lund University, put the FDA-cleared PrecivityAD2 blood test from C2N Diagnostics to the test across more than 3,300 patients in four countries—the U.S., Sweden, Taiwan, and South Korea. These weren't just idealized lab samples either; participants came from primary care offices, specialized memory clinics, and research centers with symptoms ranging from mild memory complaints to dementia. Here's the wild part: standard clinical evaluations alone got the Alzheimer's call wrong roughly 26% of the time. When doctors paired their exam with the PrecivityAD2 blood test, overall accuracy jumped up to 93%, correctly flipping about 75% of those earlier misdiagnoses. Even better, when clinicians ruled out Alzheimer's and the blood test came back negative, they were right 399 out of 400 times. Getting accurate answers from a blood draw instead of invasive procedures changes everything for families.",
+    "id": "p2a8d6j9c3v5",
+    "category": "Science",
+    "companies": [
+      "WashU Medicine",
+      "Lund University",
+      "C2N Diagnostics",
+      "JAMA Neurology"
+    ],
+    "people": [
+      "Suzanne Schindler"
+    ],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "UCLA Discovers Built-In 'Safety Brake' Inside Cancer-Fighting CAR-NKT Cells!",
+    "summary": "UCLA Health researchers reported in Nature Progress Oncology on December 28, 2026, that genetically engineered CAR-NKT immune cells possess a natural safety mechanism that targets and eliminates hyperinflammatory macrophages driving cytokine release syndrome. Combining CAR-NKT therapy with GM-CSF blockade further curbed severe inflammatory toxicity without weakening the treatment's anti-cancer efficacy.",
+    "engagement": "High",
+    "raw_text": "So check this out—one of the scariest bottlenecks in modern cancer immunotherapy might have just gotten a built-in safety brake. Researchers at UCLA Health just published a study in Nature Progress Oncology revealing something remarkable inside genetically engineered CAR-NKT immune cells. With conventional CAR T-cell therapies, patients face a serious risk of cytokine release syndrome, where the immune system basically overheats into a life-threatening inflammatory storm. Here's the wild part: senior author Dr. Lili Yang and her team discovered that CAR-NKT cells naturally recognize and wipe out the overactive, hyperinflammatory macrophages that drive that dangerous reaction in the first place. Think about how clean that is—the cancer-fighting cells actively police the worst side effect of the therapy itself. And when the team paired CAR-NKT cells with GM-CSF blockade, inflammatory toxicity dropped even further without weakening their ability to attack cancer. We still have to see how this translates into full human trials, of course, but honestly, discovering a natural off-switch for treatment toxicity is a huge scientific win.",
+    "id": "u4c8l2a6n9k7",
+    "category": "Science",
+    "companies": [
+      "UCLA",
+      "UCLA Health",
+      "Nature Progress Oncology"
+    ],
+    "people": [
+      "Lili Yang",
+      "Yan-Ruide Li",
+      "Yichen Zhu",
+      "Annabel Zhao",
+      "Yuning Chen"
+    ],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-26",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "This Tiny 72.9M-Parameter Reasoning AI Fits in 51 MB and Uses 100x Fewer Tokens!",
+    "summary": "Independent developer CyberTofue released Superintelligence 1 v1.1.0 under an Apache 2.0 license on December 26, 2026, a 72.9-million-parameter dense reasoning model pretrained on just 20 billion tokens—roughly 100x to 300x fewer than typical small models. Available in quantized GGUF builds as small as 50.8 MB (Q4_K_M) with four toggleable reasoning-effort levels, the model self-reports 18.95% on GSM8K pass@1 and 79.40% on SciQ, though results await independent replication.",
+    "engagement": "Medium",
+    "raw_text": "Okay, put the tongue-in-cheek name aside for a second, because this tiny model release is genuinely fascinating. On December 26, independent developer CyberTofue dropped Superintelligence 1 version 1.1.0 under an Apache 2.0 license. It's a dense 72.9-million-parameter reasoning transformer—20 layers deep, 512 wide—and the Q4_K_M GGUF build weighs in at just 50.8 megabytes. Here's the wild part: it was pretrained on only 20 billion tokens, roughly 100 to 300 times fewer than typical small models, using two-phase pretraining, supervised fine-tuning, budget-aware RL with SAPO and Dr. GRPO, and a fresh multi-turn polish stage in v1.1.0. You even get four toggleable reasoning-effort modes—none, low, medium, and high—right inside the system prompt. On self-reported benchmarks, it hits 18.95% single-try on GSM8K, 79.40% on SciQ with passage context, 27.30% on ARC-Challenge, and 19.00% pass@8 on MATH-500. We haven't seen independent third-party replication yet, so I'm keeping my hype grounded, but squeezing explicit chain-of-thought into 51 MB is awesome indie AI engineering.",
+    "id": "s1v9c7t3f2g8",
+    "category": "AI",
+    "companies": [
+      "CyberTofue",
+      "Hugging Face",
+      "GitHub"
+    ],
+    "people": [
+      "CyberTofue"
+    ],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Nous Research Ships Hermes Agent v1.1.2 With 343 PRs & Cross-Machine Group Chats!",
+    "summary": "Nous Research released Hermes Agent v1.1.2 on December 28, 2026, bundling 343 merged pull requests across desktop apps, CLI, Docker, and Hermes Cloud. The update introduces local desktop file version history, a review dialog for pending memory changes, zero-setup cross-machine peer group chats, and faster Linux Chrome tab-switching shortcuts that bypass AI model calls.",
+    "engagement": "Medium",
+    "raw_text": "If you're actually running open-source AI agents on your own machine instead of just watching demos, Nous Research dropped a super practical update on December 28. Hermes Agent v1.1.2 bundles 343 merged pull requests since v1.1.1, rolling out across macOS, Windows, Linux AppImages, Microsoft Store, CLI, Docker, and Hermes Cloud. Here's what I really like: you now get local desktop file version history with inline preview, compare, and restore—meaning if an agent messes up a file, you can roll it back effortlessly. They also added a dedicated review dialog before pending memory changes get saved, plus opt-in fallback when your Nous plan limits run dry. On the collaboration side, there are zero-setup cross-machine peer group chats, persistent saved SSH machines on Windows, and hardware-spec reporting back to your agent. Even the small fixes feel thoughtful, like Linux Chrome tab-switching shortcuts that skip calling the AI model altogether and tighter click targeting. Honestly, these boring reliability upgrades are what make local agents usable every day.",
+    "id": "n8r5h2m4v1c9",
+    "category": "AI",
+    "companies": [
+      "Nous Research",
+      "GitHub"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Critical 9.8/10 Cacti Flaw Lets Attackers Mint Permanent Admin Accounts via URL Trick!",
+    "summary": "A GitHub Security Advisory (GHSA-qpc4-4j9q-wc9g) disclosed a CVSS 9.8 critical authentication bypass in open-source network monitoring tool Cacti versions 1.2.0 through 1.2.31 on December 27, 2026. On nginx and PHP-FPM deployments missing explicit file checks, crafted URLs ending in logout.php bypass login checks on admin endpoints like user_admin.php, letting unauthenticated attackers create permanent admin accounts.",
+    "engagement": "Medium",
+    "raw_text": "If you self-host network monitoring tools, check your Cacti config right now, because this bug is almost painfully simple. On December 27, GitHub Security Advisory GHSA-qpc4-4j9q-wc9g flagged a CVSS 9.8 critical authentication bypass affecting Cacti versions 1.2.0 through 1.2.31, plus the dev branch. Here's the trick: Cacti skips authentication for whitelisted pages like logout.php by checking the basename of PHP's script name variable. On nginx plus PHP-FPM setups that don't strictly verify whether a file exists, an attacker can craft a URL like /cacti/user_admin.php/logout.php/—and suddenly the server executes user_admin.php with zero login required. That means anyone on the network can permanently mint admin accounts on your monitoring dashboard. With an official patch still pending at disclosure, we're in mitigation mode. If you're running Cacti behind nginx, add try_files $uri =404;, flip cgi.fix_pathinfo to zero in php.ini, and lock down external access immediately. Honestly, URL-parsing auth bypasses like this never stop surprising me.",
+    "id": "c9a8t1i4q6z3",
+    "category": "Cybersecurity",
+    "companies": [
+      "Cacti",
+      "GitHub"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Rogers Communications Confirms Second Data Breach of 2026 Across Three Provinces!",
+    "summary": "Canadian telecom Rogers Communications disclosed on December 27, 2026, that an unauthorized party accessed an internal employee support system affecting internet and TV customers across Ontario, New Brunswick, and Newfoundland and Labrador. Detected on December 20 with notices starting December 26, the breach exposed contact details and account numbers—but not financial data, passwords, or birth dates—marking Rogers' second disclosed breach of 2026.",
+    "engagement": "Medium",
+    "raw_text": "Another week, another telecom breach—and for Rogers Communications in Canada, it's actually their second publicly disclosed data breach of 2026, following an earlier incident back in March. On December 27, Rogers confirmed that an unauthorized party broke into an internal employee support system used for residential and business internet and TV accounts across Ontario, New Brunswick, and Newfoundland and Labrador. They spotted the intrusion on December 20 and started emailing affected customers on December 26, though they still haven't shared the total number of impacted people. What leaked? Names, postal addresses, emails, phone numbers, and Rogers account numbers. The silver lining is that credit card info, banking details, passwords, and dates of birth weren't stored on that system, so they stayed untouched. Still, we all know what happens next—targeted phishing emails pretending to be Rogers support. They've looped in law enforcement, and honestly, if you're a customer in those three provinces, be extra suspicious of any urgent account texts or calls.",
+    "id": "r6g2s9c4m1v7",
+    "category": "Cybersecurity",
+    "companies": [
+      "Rogers Communications"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-24",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Controlled Robot Benchmark Proves Video-Trained World Models Beat VLAs 62–32!",
+    "summary": "A December 24, 2026 arXiv study (arXiv:2612.41454) compared a Qwen3-VL-8B vision-language-action model (Q-VLA) against a Wan2.2-TI2V-5B world action model (W-WAM) using an identical 638M-parameter action expert across 114 tasks in LIBERO, RoboTwin, and RoboCasa. W-WAM won 62 tasks to Q-VLA's 32, pulled further ahead under visual perturbations and real-world Franka testing, and relied on training-time video prediction co-supervision for a +10.65 to +16.00 percentage-point boost.",
+    "engagement": "Medium",
+    "raw_text": "There's been a huge debate in robotics AI this year: should we build robot brains on vision-language models, or on video-trained world models? A new controlled study posted to arXiv on December 24 finally put both architectures head-to-head without moving the goalposts. Researchers paired a Qwen3-VL-8B Vision-Language-Action model, Q-VLA, against a Wan2.2-TI2V-5B World Action Model, W-WAM, locking both to the exact same 638-million-parameter action expert, training data, and schedules. Across 114 tasks spanning LIBERO, RoboTwin, and RoboCasa, the world model won 62 tasks compared to 32 for the VLA, with 20 ties. And when things got messy under perturbations, the gap exploded—up to +9.08 percentage points on LIBERO-Pro and 40% versus 26.67% on a real Franka arm with visual distractors. Even wilder: doubling RoboCasa data boosted W-WAM to 64.92% while Q-VLA actually dropped to 51.50%. Ablations proved video prediction co-supervision drove a 10 to 16 point jump. Honestly, physics-aware video models are starting to look like the real foundation for robotics.",
+    "id": "w9a4m2v7l6q3",
+    "category": "AI",
+    "companies": [
+      "Peking University"
+    ],
+    "people": [
+      "Ying Wu",
+      "Boxuan Dong",
+      "Heshuai Li",
+      "Xuanchen Liu",
+      "Yuanhao Guo",
+      "Junyi Hu",
+      "Weijia Wu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
+    ],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "Webb Telescope Spots Complex Carbon Molecules Surviving Inside a Dying Star's Glow!",
+    "summary": "Using the James Webb Space Telescope's NIRSpec instrument, astronomers reported on December 28, 2026, the first plausible infrared detection of CN-substituted polycyclic aromatic hydrocarbons (cyano-PAHs) outside cold molecular clouds, inside the planetary nebula NGC 7027. Detailed in companion papers in Nature Communications and Astronomy & Astrophysics Letters, the 4.5-micron signal shows complex organic molecules can persist in harsh, energetic late-stage stellar environments.",
+    "engagement": "Medium",
+    "raw_text": "Here's a genuinely cool space discovery that rewrites what we thought could survive around a dying star. On December 28, researchers led by Dr. Vincent Esposito at Chapman University, alongside Christiaan Boersma at NASA Ames and Piero Ferrari at HFML-FELIX, announced the first plausible infrared detection of cyano-PAHs—complex nitrogen-bearing carbon molecules—using the James Webb Space Telescope. They spotted the signature at 4.5 microns inside planetary nebula NGC 7027, better known as the Jewel Bug Nebula. Why does this matter? Previously, scientists had only ever found these organic molecules hiding in cold, dark molecular clouds using radio telescopes. Seeing them inside a hot, bright, energetic nebula suggests these chemical building blocks are far tougher than we realized and can survive late-stage stellar environments. The team backed it up with two companion studies in Nature Communications and Astronomy & Astrophysics Letters, combining quantum-chemistry lab data with Webb's NIRSpec observations to tell cyano-PAHs apart from deuterated cousins. Honestly, every time we point Webb at a nebula, cosmic chemistry turns out way richer than expected.",
+    "id": "j8w4s7t2p9k5",
+    "category": "Science",
+    "companies": [
+      "NASA Ames Research Center",
+      "Chapman University",
+      "HFML-FELIX",
+      "Nature Communications",
+      "Astronomy & Astrophysics"
+    ],
+    "people": [
+      "Vincent Esposito",
+      "Christiaan Boersma",
+      "Piero Ferrari"
+    ],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-24",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "India Opens Debate on Standalone AI Law With 'Innovation Over Restraint' Draft!",
+    "summary": "India's Ministry of Electronics and Information Technology (MeitY) released a 20-page draft AI regulatory consultation paper built around 'Innovation over Restraint,' outlining 15 foundational principles and 26 public questions—including whether India needs a standalone horizontal AI law or targeted IT Act and DPDP Act amendments. The draft proposes tiered accountability across the AI value chain, addresses deepfakes and a potential India AI Safety Institute, and keeps public feedback open through January 31, 2027.",
+    "engagement": "Medium",
+    "raw_text": "So check this out—India just officially kicked off its biggest policy debate on how to regulate artificial intelligence. The Ministry of Electronics and Information Technology, MeitY, released a 20-page draft consultation paper built around a headline philosophy that stands in sharp contrast to heavier-handed rulebooks: 'Innovation over Restraint.' Inside, there are 15 foundational principles and 26 open questions for the public—most importantly, whether India actually needs a brand-new standalone horizontal AI law, or whether targeted updates to the existing IT Act 2000 and DPDP Act 2023 will do the job. What I find smart is the tiered, proportionate accountability framework: responsibilities shift depending on whether you're building frontier models, shipping apps, integrating systems, deploying inside an enterprise, or running platforms. It also tackles deepfakes, algorithmic bias, fraud, autonomous agent risks, and even floats setting up an India AI Safety Institute. Public comments stay open on MyGov through January 31, 2027. Honestly, if you're building AI startups in India, now is the time to weigh in before those rules harden.",
+    "id": "m5e9i2t7y4k8",
+    "category": "Business",
+    "companies": [
+      "Ministry of Electronics and Information Technology (MeitY)",
+      "Government of India",
+      "MyGov"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 29 Tech News Briefing",
+    "page": 1,
+    "title": "China's Big Three State Banks Hike 2027 Cyber Budgets 10%–15% Over AI Threats!",
+    "summary": "According to a Reuters exclusive reported December 28, 2026, China's largest state-owned lenders—ICBC, Agricultural Bank of China, and China Construction Bank—plan to raise their 2027 cybersecurity budgets by 10% to 15%. One major bank is accelerating budget growth to roughly 15% from under 5% in 2026, prioritizing vendor-link hardening, stricter access controls, and expanded quantum-resistant cryptography trials.",
+    "engagement": "Low",
+    "raw_text": "If you want to know what top bank executives are quietly worried about heading into 2027, just follow the budget lines. A Reuters report out on December 28 says three of China's biggest state-owned banks—ICBC, Agricultural Bank of China, and China Construction Bank—are planning to hike their 2027 cybersecurity spending by roughly 10% to 15%. One major lender is reportedly jumping from under 5% cyber budget growth in 2026 straight up to around 15% next year. Why the sudden urgency? Two main pressures: rising fear over AI-assisted cyberattacks probing third-party software links, and the mounting long-term cost of migrating legacy banking infrastructure away from vulnerable encryption. The fresh money is earmarked for stricter identity and access controls, hardening external vendor integrations, core infrastructure upgrades, and expanding trials of quantum-resistant cryptography. It might sound like dry corporate budgeting at first glance, honestly, but when trillion-dollar state banks triple their security spending growth rate, we can read that as a pretty clear signal for the whole global financial sector.",
+    "id": "c7b3k9s2p6r4",
+    "category": "Business",
+    "companies": [
+      "Industrial and Commercial Bank of China (ICBC)",
+      "Agricultural Bank of China (AgBank)",
+      "China Construction Bank (CCB)"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T01:01:14+05:30"
+  }
+]
