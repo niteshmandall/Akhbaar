@@ -1,0 +1,425 @@
+[
+  {
+    "date": "2026-12-29",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Alphabet Admits Hackers Stole Gemini 4 Hydrogen & Carbon Code in Shock SEC Filing!",
+    "summary": "On December 29, 2026, Alphabet filed an Item 1.05 Form 8-K disclosing that an attacker used a compromised employee credential on December 24–25 to breach an isolated cloud testing environment and copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google reported no model tampering, no insider involvement, and no access to customer, user, or training data—nor to unreleased next-generation models—while noting it is working with law enforcement amid an industry-wide wave of AI IP theft attempts.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge. Alphabet just dropped an emergency SEC Form 8-K admitting that hackers broke into an isolated Google cloud testing environment right over Christmas and actually walked away with model code for versions of Gemini 4 Hydrogen and Gemini 4 Carbon. So check this out—it wasn't some Hollywood movie zero-day. The intruder got in using a compromised employee credential between December 24 and 25, grabbed copies of those model files, and got cut off once Google's security team caught the intrusion. Now here's the reassuring part: Google says there was zero insider involvement, zero model tampering, and no customer data, user chats, training data, or unreleased next-gen models were touched. Still, think about how wild this moment is. We're literally watching mandatory Wall Street disclosures confirm frontier-AI intellectual property theft in real time, and Google explicitly warned the whole industry is facing a massive wave of attempts to steal and distill proprietary models. One leaked employee login nearly handed out crown-jewel AI tech on Christmas morning. Wild times!",
+    "id": "g4h7c2m9k1x5",
+    "category": "Cybersecurity",
+    "companies": [
+      "Alphabet",
+      "Google",
+      "U.S. Securities and Exchange Commission"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Wyoming Declares Cyber State of Emergency & Calls Out the National Guard!",
+    "summary": "On December 28, 2026, Wyoming Governor Mark Gordon signed Executive Order 2026-13 declaring a cyber state of emergency and activating Wyoming National Guard cyber personnel after a month-long wave of attacks culminating on December 20 and Christmas Day at 2:00 AM. State officials confirmed personal data of both employees and residents was stolen, took multiple public portals offline for clean rebuilds, and noted the speed and sophistication pointed toward AI-assisted cyber agents.",
+    "engagement": "High",
+    "raw_text": "So check this out—things just got very real for state governments across the United States. On December 28, Wyoming Governor Mark Gordon signed Executive Order 2026-13, declaring a full-blown cyber state of emergency and activating the Wyoming National Guard to help defend the state's networks. Here's the wild part: this didn't happen overnight. Vendor CGI took payroll and financial systems offline on December 8, CrowdStrike flagged mass exploitation on December 9, and then attackers hit state web servers and encryption keys on December 20 and again at 2:00 AM on Christmas Day. Wyoming confirmed hackers stole personal data belonging to both state employees and everyday residents, forcing portals like business registration and health services offline for clean rebuilds. Officials even said the speed of the attacks suggests AI-assisted cyber agents might be involved. We've already seen Maryland, Missouri, and Kansas declare cyber emergencies in December alone. Honestly, when states are literally deploying the National Guard during the holidays to stop automated hackers, we're entering a completely new era of digital defense.",
+    "id": "w9y2e5n8r3b7",
+    "category": "Cybersecurity",
+    "companies": [
+      "Wyoming Department of Enterprise Technology Services",
+      "Wyoming National Guard",
+      "CISA",
+      "CGI",
+      "CrowdStrike"
+    ],
+    "people": [
+      "Mark Gordon"
+    ],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Red Hat Shuts Down Ansible Galaxy After Zero-Day Exposes Admin & GitHub Tokens!",
+    "summary": "Red Hat took its public Ansible Galaxy registry offline on December 28, 2026, after Lava Security revealed an attacker exploited a zero-day remote code execution flaw in the ansible-doc import worker on December 7. During an approximately 16-minute window, the intruder extracted 31 API tokens (12 with admin privileges), 62 GitHub OAuth tokens, production database password hashes, and AWS key configurations, though StepSecurity's initial scan of 1,000+ recent collection versions found no direct package tampering.",
+    "engagement": "High",
+    "raw_text": "If you run infrastructure or DevOps pipelines, stop what you're doing and listen to this. Red Hat just pulled the plug on Ansible Galaxy after a brutal zero-day breach exposed admin keys and GitHub tokens sitting inside one of the world's biggest IT automation registries. So check this out—the actual break-in happened way back on December 7, and security firm Lava Security discovered and reported it on December 26. All it took was a 16-minute window where an attacker exploited a flaw in the ansible-doc import worker while uploading six collections. In that tiny slice of time, they scraped 31 API tokens—twelve of them full admin—plus 62 GitHub OAuth tokens, database password hashes, and internal AWS key configs. Thankfully, AWS privilege escalation was blocked, and StepSecurity audited over a thousand collection versions without spotting tampered code so far. Still, honestly, this is huge. Red Hat invalidated active sessions and rotated credentials, but if your pipelines touch Galaxy, we should all be checking our keys and tokens right now.",
+    "id": "r6d3h9a4p2k8",
+    "category": "Cybersecurity",
+    "companies": [
+      "Red Hat",
+      "Ansible Galaxy",
+      "Lava Security",
+      "StepSecurity",
+      "GitHub",
+      "Amazon Web Services"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Citrix Endpoint Cloud Breached via Old Apache Axis Flaw—All Admins Told to Rotate Keys!",
+    "summary": "On December 28, 2026, Citrix disclosed that an attacker exploited CVE-2026-90436—a CVSS 9.8 vulnerability in end-of-life Apache Axis 1.x already listed on CISA's KEV catalog—on December 24 to breach Citrix Endpoint Management cloud servers and access customer databases and backups. Citrix migrated cloud customers to fresh infrastructure, patched self-hosted XenMobile Server, and urged all cloud customers to immediately rotate Active Directory, Microsoft Entra ID, API, VPN, and Wi-Fi credentials even if encrypted.",
+    "engagement": "Medium",
+    "raw_text": "Here's another holiday security headache for enterprise IT teams, and honestly, this one hurts because the bug wasn't even new. On December 28, Citrix confirmed hackers broke into its Citrix Endpoint Management cloud service on Christmas Eve by exploiting CVE-2026-90436, a CVSS 9.8 flaw inside end-of-life Apache Axis 1.x that CISA had already flagged as actively exploited back in November. Once inside the production servers, the intruder reached customer databases, backups, and stored service credentials—everything from employee contact info and device histories to certificates and encrypted Active Directory, Microsoft Entra ID, VPN, and Wi-Fi passwords. Now, Citrix moved fast to migrate cloud users onto clean infrastructure, stripped out the vulnerable library, and pushed rolling patches for self-hosted XenMobile Server. But here's the key takeaway for anyone managing device fleets: Citrix is treating every stored secret as potentially compromised, even the encrypted ones. If we're running Citrix Endpoint Management, rotating every single bind credential, API token, and VPN key needs to happen today.",
+    "id": "c8t5x1m4n7q3",
+    "category": "Cybersecurity",
+    "companies": [
+      "Citrix",
+      "Apache Software Foundation",
+      "Microsoft",
+      "CISA"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "CISA Drops Brutal Dec 31 Deadline on 3 Active Flaws—Including a 9.8 SonicWall Bypass!",
+    "summary": "On December 28, 2026, CISA added three actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog under BOD 26-04 with a tight December 31 federal remediation deadline. The list is led by SonicWall SMA 1000 auth bypass CVE-2026-152654 (CVSS 9.8), alongside unauthenticated Perl code injection in Six Apart Movable Type (CVE-2026-139968) and a missing-authentication WebSocket TCP proxy flaw in Rocket Software's RTE Web (CVE-2026-155261).",
+    "engagement": "Medium",
+    "raw_text": "Imagine getting back from the holidays and seeing a three-day patch clock from the U.S. government. On December 28, CISA added three actively exploited flaws straight to its Known Exploited Vulnerabilities catalog, giving federal agencies until December 31 under BOD 26-04 to lock them down. So check this out—at the top of the list is CVE-2026-152654, a critical CVSS 9.8 authentication bypass in SonicWall SMA 1000 VPN appliances that lets unauthenticated attackers slip past the management REST API, tweak security settings, and potentially take over the whole box if SSH is reachable. Then you've got CVE-2026-139968 in Six Apart's Movable Type allowing unauthenticated Perl code injection, and CVE-2026-155261 in Rocket Software's RTE Web turning a WebSocket proxy into an open door to mainframe environments. We see the exact same playbook every single December: attackers love hitting edge gateways and legacy web consoles when security teams are half-staffed. If you manage any of these three platforms, get those patches applied before New Year's Eve.",
+    "id": "s2w9k4c7p6v1",
+    "category": "Cybersecurity",
+    "companies": [
+      "CISA",
+      "SonicWall",
+      "Six Apart",
+      "Rocket Software"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Anthropic Caught Slipping Secret 'Umber Finch' Fingerprinting Binary Into Claude Desktop!",
+    "summary": "Following reverse-engineering by developers via LiteLoaderCC, Anthropic apologized on December 27–28, 2026, and stripped an encrypted binary named umber-finch.bin from Claude Desktop after admitting it ran from December 15 to 27 on fewer than 10% of personal accounts. Engineer Addy Osmani confirmed the anti-fraud experiment ran extensive device-fingerprinting checks to fight account farms and unauthorized resellers—excluding Team, Enterprise, API, and Claude Code users—and pledged Anthropic would delete all collected data.",
+    "engagement": "High",
+    "raw_text": "Oh man, Anthropic just learned the hard way that developers actually inspect what you install on their laptops. So check this out—community reverse-engineers digging through Claude Desktop via LiteLoaderCC discovered an encrypted mystery binary called umber-finch.bin quietly firing off over 150 system checks, grabbing hardware serials, TPM and antivirus status, VPN and proxy configs, and even short-window mouse and keyboard activity counts. Naturally, people freaked out. Between December 27 and 28, Anthropic engineer Addy Osmani stepped up on X, confirmed it was an anti-fraud test targeting account farms and unauthorized resellers, apologized for the zero-transparency rollout, and admitted the script reached way too far. Anthropic says no chats, prompts, or actual keystrokes were collected, it only hit under 10% of personal desktop accounts—skipping Team, Enterprise, API, and Claude Code—and they've now killed the module and pledged to delete every bit of data. Honestly, this is a massive trust wake-up call for every AI lab shipping desktop apps. We shouldn't need reverse-engineers to discover hidden telemetry on our own machines.",
+    "id": "u7f3b8n2m5j9",
+    "category": "Cybersecurity",
+    "companies": [
+      "Anthropic",
+      "LiteLoaderCC"
+    ],
+    "people": [
+      "Addy Osmani"
+    ],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-27",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Massive U.S. AI Chip Law S. 6088 Set to Pass Without Trump's Signature—Chip Stocks Slip!",
+    "summary": "President Donald Trump announced on December 27, 2026, that he will neither sign nor veto the bipartisan Export Controls Modernization Act of 2026 (S. 6088), allowing it to become law automatically after passing the Senate unanimously and the House 331–0. Sponsored by Sen. Tom Cotton, the statute tightens AI chip export licenses, closes remote cloud access loopholes, imposes penalties up to $1.2 million or 4x transaction value, and gives allies like the Netherlands and Japan 150 days to align equipment controls.",
+    "engagement": "High",
+    "raw_text": "Honestly, this is huge for the entire global semiconductor industry. President Donald Trump just announced on December 27 that he's going to let the Export Controls Modernization Act of 2026—S. 6088—become law without his signature. Here's the wild part: he actually trashed the bill on Truth Social, calling it misguided and dangerous for U.S.–China relations and farmers, yet he still refused to veto it after Congress passed it unanimously in the Senate and 331 to zero in the House. So why does this matter so much for us? Because S. 6088 locks tough AI chip restrictions right into permanent statute ahead of January 1. It rolls together remote cloud access loopholes, chip-tracking rules to curb smuggling, fines up to $1.2 million or four times the transaction value, and a 150-day countdown for allies like the Netherlands and Japan to line up lithography equipment controls. Unsurprisingly, Nvidia, AMD, Intel, and Micron slipped roughly two to four percent right after. Love it or hate it, I think the global AI hardware chessboard just got way more rigid.",
+    "id": "e6x8s4t1v9d2",
+    "category": "Business",
+    "companies": [
+      "U.S. Congress",
+      "Bureau of Industry and Security",
+      "Nvidia",
+      "AMD",
+      "Intel",
+      "Micron",
+      "ASML"
+    ],
+    "people": [
+      "Donald Trump",
+      "Tom Cotton"
+    ],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-29",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "India Reveals Bank Cyber Losses Exploded 5x to ₹419 Crore—MeitY Calls Emergency Review!",
+    "summary": "Data tabled in the Rajya Sabha on December 29, 2026, by MoS Finance Pankaj Chaudhary revealed that cybersecurity incidents at RBI-regulated entities rose from 181 in 2025 to 384 in 2026 (through December 21), while financial losses jumped more than fivefold from ₹76.08 crore to ₹419.23 crore. A day earlier, MeitY Secretary S. Krishnan convened an emergency review with financial regulators and cyber agencies after December disclosures spanning roughly 10 to 12 Indian banks, including Axis Bank, Kotak Mahindra Bank, Bandhan Bank, and Bank of India.",
+    "engagement": "High",
+    "raw_text": "So check this out—India's banking regulators just got a massive year-end wake-up call, and the official numbers are jaw-dropping. On December 29, Minister of State for Finance Pankaj Chaudhary told the Rajya Sabha that cyber incidents at RBI-regulated banks and financial firms more than doubled in 2026, jumping from 181 last year to 384 through December 21. Even wilder, actual financial losses surged over fivefold—from ₹76.08 crore in 2025 to a staggering ₹419.23 crore this year. The government pointed straight at malicious AI automation and booming digital finance as key drivers. And get this: just one day earlier on December 28, MeitY Secretary S. Krishnan called an emergency meeting with regulators and security agencies after December breach disclosures hit roughly a dozen Indian banks, including big names like Axis Bank, Kotak Mahindra Bank, Bandhan Bank, Bank of India, and Saraswat Co-operative Bank. Honestly, when regulators put \"secure by design\" at the top of an emergency agenda, we can expect much stricter cybersecurity audits for Indian fintechs and bank vendors heading into 2027.",
+    "id": "i5b2r7k9c4w6",
+    "category": "Business",
+    "companies": [
+      "Reserve Bank of India",
+      "Ministry of Electronics and Information Technology (MeitY)",
+      "Axis Bank",
+      "Kotak Mahindra Bank",
+      "Bandhan Bank",
+      "Bank of India",
+      "Saraswat Co-operative Bank"
+    ],
+    "people": [
+      "Pankaj Chaudhary",
+      "S. Krishnan"
+    ],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-29",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Ant Group-Backed Robbyant Raises Massive $840M+ Series A to Build Universal Robot Brains!",
+    "summary": "Shanghai-based embodied AI startup Robbyant, incubated by Ant Group in December 2024 and led by CEO Zhu Xing, announced on December 29, 2026, that it closed an RMB 6 billion (roughly $840 million–$898 million) Series A from more than 20 investors including Ant Group, China Telecom's AI Fund, Lens Technology, Shenzhen Capital Group, and Legend Capital. According to Reuters-cited sources, the round values Robbyant above RMB 20 billion (~$2.8B–$3B) as it scales its LingBot foundation models and R1 and R2 wheeled humanoid robots.",
+    "engagement": "Medium",
+    "raw_text": "While everybody in Silicon Valley argues over software chatbots, robotics funding in China just hit absolute overdrive. On December 29, Robbyant—an embodied AI startup incubated by Ant Group just two years ago—announced it closed a monstrous RMB 6 billion Series A round, which works out to roughly $840 million to $898 million in one single check. Over 20 heavy-hitting backers piled in, including Ant Group, China Telecom's AI Fund, Apple supplier Lens Technology, Shenzhen Capital Group, Legend Capital, Primavera, and Cathay Capital. Robbyant didn't confirm the price tag, though sources told Reuters the post-money valuation crossed RMB 20 billion, around $3 billion. Here's the smart part about CEO Zhu Xing's pitch: instead of obsessing purely over building bodies, Robbyant is doubling down on a universal \"robot brain\" through its LingBot foundation models—LingBot-VLA, LingBot-Depth, and LingBot-VA—alongside its R1 and R2 wheeled humanoids. I think cross-platform robotics software is where the real long-term moat lives, and investors clearly just put nearly a billion dollars behind that exact bet.",
+    "id": "a3r8b6y2n1t5",
+    "category": "Business",
+    "companies": [
+      "Robbyant",
+      "Ant Group",
+      "China Telecom",
+      "Lens Technology",
+      "Shenzhen Capital Group",
+      "Legend Capital",
+      "Primavera Capital",
+      "Cathay Capital"
+    ],
+    "people": [
+      "Zhu Xing"
+    ],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-29",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "China's New Export Controls on High-Speed Robot Dogs & Joint Modules Just Went Live!",
+    "summary": "Effective December 29, 2026, China's Ministry of Commerce and General Administration of Customs enforced Announcement No. 63 of 2026, requiring export licenses for high-performance quadruped and wheel-legged robots, ultra-high-torque joint modules (>200 N·m and >100 N·m/kg), specialized legged-robot software, and 10 core robotics technology domains. Standard single-legged and bipedal humanoid robots generally fall outside the finished-hardware controls unless modularly reconfigurable into multi-legged systems.",
+    "engagement": "Medium",
+    "raw_text": "If you've been wondering how geopolitics catches up to robotics, today is the day it officially happened. China's new dual-use export licensing rules—Announcement No. 63 of 2026 from MOFCOM and Customs—just went into effect on December 29. Now, this isn't a blanket ban, it's a prior-licensing gate aimed squarely at rugged, high-performance legged and wheel-legged robots. Think robot dogs that can sprint 20 km/h, cover 15 km, jump 60 cm, survive extreme temperatures, or haul heavy payloads—plus wheel-legged machines going even faster and farther. Even tighter, the controls also cover high-torque joint modules over 200 newton-meters and 100 newton-meters per kilogram, specialized training and simulation software, and ten core robotics tech areas including dexterous hands and swarm ops. Interestingly, standard bipedal humanoid hardware is mostly exempt unless it can reconfigure into a multi-legged rig. Honestly, this shows governments now treat agile ground robots like strategic dual-use tech, right alongside chips and drones—so I expect tighter supply chains for global robotics builders in 2027.",
+    "id": "m6f9c3e8r4x2",
+    "category": "Hardware",
+    "companies": [
+      "China Ministry of Commerce (MOFCOM)",
+      "General Administration of Customs of China",
+      "Unitree",
+      "UBTECH"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-29",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Your 2027 Tech Just Got Pricier: TSMC Reportedly Locks In 5%–10% Chip Price Hikes!",
+    "summary": "Supply-chain reports from Taiwan's Commercial Times picked up on December 28–29, 2026, indicate TSMC has finalized plans to raise advanced-node wafer prices—including 2nm and 3nm processes—by 5% to 10% starting in Q1 2027, alongside potential surcharges for HPC clients exceeding committed volume allocations. Backed by roughly 97% capacity utilization amid surging AI and mobile demand, TSMC declined to confirm specific figures, stating its pricing remains \"strategic, not opportunistic.\"",
+    "engagement": "High",
+    "raw_text": "Fair warning if you're planning to upgrade your phone, laptop, or GPU in 2027—prices might be creeping up again. According to fresh supply-chain reporting from Taiwan's Commercial Times on December 28 and 29, TSMC has reportedly finalized a 5% to 10% price hike on its most advanced 2nm and 3nm wafers starting right in Q1 2027. And here's the wild part: high-performance computing customers who beg for extra chips beyond their committed allocations could even get slapped with extra over-allocation surcharges. Why can TSMC pull this off? Because its fabs are sitting around an insane 97% capacity utilization as AI accelerators and flagship smartphone orders completely pack out the lines, all while overseas fab, tool, and material costs climb. TSMC itself stayed tight-lipped on exact numbers, calling its pricing \"strategic, not opportunistic.\" We all know how semiconductor economics work—when the world's dominant foundry raises wafer prices, Apple, Nvidia, AMD, and Qualcomm rarely absorb all of it. Get ready for slightly pricier silicon across the board next year.",
+    "id": "t4s2m8c9p1h7",
+    "category": "Hardware",
+    "companies": [
+      "TSMC",
+      "Commercial Times"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "SpaceX Just Filed for 'Lunarlink': 605 Satellites Bringing Starlink to the Moon!",
+    "summary": "On December 28, 2026, SpaceX subsidiary Space Exploration Holdings filed an FCC application to deploy Lunarlink, a 605-satellite lunar and cislunar communications, navigation, and imaging constellation consisting of 288 lunar-orbiting satellites (300–1,800 km altitude focused on the south pole) and 317 cislunar relay spacecraft. Each roughly 2,500 kg satellite would have a five-year design life, launch aboard Starship, and use optical laser links to backhaul data straight to Earth-orbiting Starlink.",
+    "engagement": "High",
+    "raw_text": "Okay, this sounds straight out of sci-fi, and SpaceX literally just filed the paperwork to make it real. On December 28, Space Exploration Holdings submitted an FCC application for Lunarlink—a 605-satellite communications, navigation, and imaging constellation wrapped around the Moon and the empty stretch between Earth and lunar orbit. So check this out: the network splits into 288 satellites circling the Moon between 300 and 1,800 kilometers up with heavy focus on the lunar south pole, plus another 317 cislunar relays covering the transit highway in between. Each spacecraft weighs roughly 2,500 kilograms, carries a five-year design life, launches on Starship, and shoots optical laser links straight back to Earth's Starlink constellation to wipe out dead zones and blackouts. Honestly, this is huge. We keep talking about astronauts and Moon bases, yet none of that works reliably without constant high-speed internet and GPS-style positioning. Pending FCC approval, SpaceX isn't just trying to drive people to the Moon—it's positioning itself to become the Moon's telecom carrier too.",
+    "id": "l8u5n2a9r4s6",
+    "category": "Science",
+    "companies": [
+      "SpaceX",
+      "Space Exploration Holdings",
+      "Federal Communications Commission"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-29",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "China Shatters Its Record With 99 Space Launches in 2026—66 Were Commercial!",
+    "summary": "China National Space Administration Director Shan Zhongde announced on December 29, 2026, that China completed a record 99 orbital launches during 2026, with commercial operators responsible for 66 of those missions. The total included 11 sea-based launches, crewed Shenzhou-23 and Shenzhou-24 flights to Tiangong, and deployments for GuoWang and Qianfan internet constellations, with CNSA targeting over 100 launches in 2027.",
+    "engagement": "Medium",
+    "raw_text": "Talk about cranking up the launch cadence. On December 29, China National Space Administration Director Shan Zhongde confirmed that China just smashed its all-time annual record with 99 space launches in 2026—and here's the stat that really caught my eye: 66 of those 99 missions were commercial launches. That means two-thirds of China's entire rocket output is now coming from commercial operators instead of purely legacy state programs. Across the year, they pulled off 11 offshore sea-based launches, sent crewed Shenzhou-23 and Shenzhou-24 missions up to the Tiangong space station, kept pushing reusable rocket recovery tests on both land and sea, and ramped up deployments for the GuoWang and Qianfan satellite-internet mega-constellations. And CNSA says it plans to blow past 100 launches in 2027. We spend a lot of time watching SpaceX dominate Western skies, so it's pretty eye-opening to see how fast China is industrializing its own commercial space ecosystem to build rival constellations at serious scale.",
+    "id": "z9c6n4s2a8l1",
+    "category": "Science",
+    "companies": [
+      "China National Space Administration (CNSA)"
+    ],
+    "people": [
+      "Shan Zhongde"
+    ],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-29",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "FDA Accepts Review of Samsung Bioepis' SB27, a Biosimilar Aimed at Merck's Keytruda!",
+    "summary": "Samsung Bioepis announced on December 29, 2026, that the U.S. FDA accepted its Biologics License Application for SB27, an investigational biosimilar referencing Merck's blockbuster cancer immunotherapy Keytruda (pembrolizumab). The filing is backed by Phase 1 pharmacokinetic data and a 555-patient randomized Phase 3 trial (NCT06348199) in metastatic non-squamous non-small cell lung cancer that met its primary endpoint of equivalent overall response rate at Week 24.",
+    "engagement": "Low",
+    "raw_text": "This one isn't flashy gadget news, though in the world of biotech and healthcare costs, it matters a whole lot. On December 29, Samsung Bioepis announced the U.S. FDA officially accepted its Biologics License Application for SB27, an investigational biosimilar to Merck's blockbuster cancer drug Keytruda, also known as pembrolizumab. Now, getting into formal FDA review is a serious milestone. Samsung Bioepis backed the application with analytical and Phase 1 data plus a randomized, double-blind Phase 3 trial involving 555 patients with metastatic non-squamous non-small cell lung cancer. In that study, SB27 hit its primary endpoint, showing equivalent overall response rates at Week 24 compared directly against reference Keytruda alongside standard chemotherapy. For patients, hospitals, and insurers, Keytruda is one of the biggest cancer immunotherapies on the planet, and biosimilars are what eventually bring down costs and expand access once regulatory approval and legal clearances line up. We'll be watching this review closely through 2027 because oncology competition is about to heat up.",
+    "id": "b7s2k9e4y8d3",
+    "category": "Science",
+    "companies": [
+      "Samsung Bioepis",
+      "U.S. Food and Drug Administration",
+      "Merck"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Quantum X Labs Lands Patent Allowance for AI Transformers That Fix Quantum Errors!",
+    "summary": "On December 28, 2026, Quantum X Labs announced a USPTO Notice of Allowance for U.S. Patent Application No. 19/150,211 covering transformer neural networks that decode quantum error correction codes, exclusively licensed from Tel Aviv University's Ramot. Using NVIDIA CUDA-Q and Google quantum data across 108 configurations, the decoder cut logical errors by 12%–13% versus PyMatching—and up to 20% in preliminary IBM dataset tests—as hardware trials begin on IQCC's Arbel superconducting processor.",
+    "engagement": "Medium",
+    "raw_text": "We keep hearing about AI helping build better chips—now transformer neural networks are literally helping keep fragile quantum computers from making mistakes. On December 28, Quantum X Labs announced it got a USPTO Notice of Allowance for a patent covering AI-powered quantum error correction decoding, exclusively licensed from Ramot at Tel Aviv University. So check this out: quantum bits are notoriously noisy, and decoding their errors fast enough is one of the hardest bottlenecks blocking fault-tolerant quantum computing. In benchmarks run with NVIDIA's CUDA-Q platform and experimental Google hardware data across 108 configurations, Quantum X Labs' transformer decoder produced 12% to 13% fewer logical errors than the widely used PyMatching decoder. Preliminary tests on IBM quantum processor datasets showed up to 20% fewer decoding failures. Better yet, they're moving past simulations and starting real physical experiments on the Arbel superconducting quantum processor at the Israeli Quantum Computing Center. It's early days, obviously, yet marrying transformers directly to real-time quantum error decoding looks like a super smart path forward.",
+    "id": "q1x4l8p6t2v9",
+    "category": "Science",
+    "companies": [
+      "Quantum X Labs",
+      "Tel Aviv University",
+      "Ramot",
+      "NVIDIA",
+      "Google",
+      "IBM",
+      "Quantum Machines",
+      "Israeli Quantum Computing Center"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Sand AI Open-Sources MAGI-2: A Monster 482B Audio-Video Generator You Can Self-Host!",
+    "summary": "On December 28, 2026, Sand AI released open weights and inference code for MAGI-2, a 482B-total / 27B-active Mixture-of-Experts diffusion transformer generating synchronized video and 44.1 kHz stereo audio in a single pass from text, images, or multimodal references. Official self-hosting requires 8 GPUs with ~240 GB VRAM each, and the model scored 1150.3 Elo on Artificial Analysis Video Arena v2.1 (+151.8 over Preview) under a restrictive community license barring commercial use or corporate evaluation without a separate license.",
+    "engagement": "High",
+    "raw_text": "Open-source video AI just went absolutely gigantic. On December 28, Sand AI dropped the weights and inference code for MAGI-2, a massive 482-billion-parameter Mixture-of-Experts model that generates synchronized video AND crisp 44.1 kHz stereo audio in one single pass from text prompts, images, or reference clips. Now here's the wild part: thanks to its MoE design across 40 layers, only 27 billion parameters activate per token—yet because it weighs roughly 965 gigabytes in BF16, the official self-hosting setup demands eight beastly 240-gigabyte GPUs. You're definitely not casually running full BF16 on your gaming PC, though tinkerers are already eyeing 4-bit quantization and SSD streaming. Performance-wise, it jumped to 1150.3 Elo on Artificial Analysis Video Arena v2.1—a huge 151.8-point leap over Preview—and hit 1146 Elo on Higgsfield. Just read the fine print before getting too hyped: the MAGI Community License is great for personal and academic research, yet companies need a separate commercial license even for internal evaluation. Still, honestly, I think this is huge for open multimodal video.",
+    "id": "v5g2m9i4a7s3",
+    "category": "AI",
+    "companies": [
+      "Sand AI",
+      "Hugging Face",
+      "GitHub"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "AWS Brings OpenAI's Codex Agent Harness Natively Into Bedrock—No OpenAI API Keys Needed!",
+    "summary": "On December 28, 2026, AWS published public preview architecture details for Amazon Bedrock Managed Agents for OpenAI (BMA), running OpenAI's Codex agent harness natively on Bedrock with managed context compaction, durable multi-hour/multi-day sessions, and parallel subagent orchestration. All inference and session history stay regionally on Bedrock using AWS IAM/SigV4 authentication with zero external OpenAI API keys required, and customers pay no separate BMA management fee during preview.",
+    "engagement": "Medium",
+    "raw_text": "Enterprise AI teams have been screaming about how annoying it is to babysit stateful agent loops and juggle external API keys—and AWS and OpenAI just teamed up to fix both. On December 28, AWS published public preview details for Amazon Bedrock Managed Agents for OpenAI, or BMA, which runs OpenAI's Codex agent harness natively inside Amazon Bedrock. So check this out: instead of hacking together your own memory store and retry pipeline, BMA gives you durable sessions that can run for hours or days, automatic context compaction, mid-turn steering, and parallel multi-agent subagents out of the box. Best part for compliance folks? All inference and session history stay regionally inside Bedrock, tools execute on your own customer-controlled compute or AgentCore Runtime, and authentication runs strictly through AWS IAM, SigV4, and CloudTrail—zero external OpenAI API keys required. Plus there's no extra BMA management fee during preview; you just pay regular inference and compute. Honestly, I think this is a super clean enterprise bridge that makes long-running coding agents way easier for us to deploy safely.",
+    "id": "b8m4a2c7o9x5",
+    "category": "AI",
+    "companies": [
+      "Amazon Web Services",
+      "OpenAI"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Ant Group Open-Sources LLaDA3.0-Live: A Tiny Voice AI That Listens While Talking!",
+    "summary": "On December 28, 2026, Ant Group's inclusionAI team released LLaDA3.0-Live (arXiv:2612.44721), an open-source Chinese and English full-duplex speech-to-speech model combining a 7.9B/1.3B-active MoE \"Thinker\" backbone with a 24 kHz \"Talker\" decoder (~10 ms first-frame latency) and asynchronous background delegation. The team reports a 94.3 score on Artificial Analysis Conversational Dynamics (~600 ms interruption stop latency) and 53.0% Pass@1 on Full-Duplex-Bench v3.",
+    "engagement": "Medium",
+    "raw_text": "Most voice assistants still feel like walkie-talkies—you talk, wait awkwardly, and hope you don't interrupt each other. Well, Ant Group's inclusionAI team just open-sourced something way smoother on December 28: LLaDA3.0-Live. It's a bilingual Chinese-and-English full-duplex speech-to-speech model, meaning it literally listens while it speaks, handles natural interruptions, drops casual backchannels like \"mm-hmm,\" and can even delegate web searches or computer-use tasks to background agents without killing the live conversation. Under the hood, it pairs a streaming 16 kHz audio encoder with a super compact 7.9-billion-parameter MoE \"Thinker\" that activates just 1.3 billion parameters per token, plus a 24 kHz \"Talker\" decoder boasting around 10-millisecond first-frame latency. On self-reported benchmarks, it scored 94.3 on Artificial Analysis Conversational Dynamics—stopping on interruptions in roughly 600 milliseconds—and hit 53.0% Pass@1 on Full-Duplex-Bench v3. For developers like us, I love seeing an open baseline that doesn't lock you into expensive proprietary voice APIs—we can finally build next-gen real-time voice agents freely.",
+    "id": "l3a8d5v2e9c4",
+    "category": "AI",
+    "companies": [
+      "Ant Group",
+      "inclusionAI",
+      "Hugging Face"
+    ],
+    "people": [
+      "Haoxing Chen",
+      "Kun Chen",
+      "Xueyi Chen",
+      "Jinjie Gu"
+    ],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "Tencent Hooks Claude Code & Codex Straight Into Robots—Nearly Doubling Success Rates!",
+    "summary": "On December 28, 2026, Tencent Hunyuan introduced Hypa (Hunyuan Physical Agent), a minimal framework connecting unmodified coding-agent harnesses like Claude Code and OpenAI Codex to robotic arms through five privilege-free endpoints (/spec, /status, /observe, /act, /finish). Paired with its post-trained Hy4-Hypa model and AutoRoboTask synthetic scenes, Tencent reported simulated dual-arm success jumping from 34.0% to 64.7% across RoboDojo and RoboTwin 2.0 while cutting average task cost from $1.28 to $0.52.",
+    "engagement": "Medium",
+    "raw_text": "Here's one of the cleverest robotics ideas we've seen all month. Instead of inventing yet another complicated robot-only brain scaffold from scratch, Tencent Hunyuan just wired everyday coding agents—like Claude Code and OpenAI Codex—straight into simulated robot arms. Announced on December 28, the new Hypa framework exposes just five super clean, privilege-free endpoints: spec, status, observe, act, and finish, deliberately hiding secret simulator coordinates so the agent actually has to judge its progress visually. Pair that with Tencent's post-trained Hy4-Hypa model—trained on 300,000 general agent trajectories plus 100,000 robotics runs—and the synthetic AutoRoboTask scene pipeline, and the jump is wild. Simulated dual-arm tabletop success across RoboDojo and RoboTwin 2.0 nearly doubled from 34.0% to 64.7%, mobile kitchen tasks in RoboCasa365 doubled from 23% to 46%, and token usage fell from about 14 million down to 4.76 million, slashing cost per task from $1.28 to 52 cents. Real-world hardware validation comes next, yet riding the coding-agent wave directly into physical robotics is brilliant.",
+    "id": "h9y4p2a7t6r8",
+    "category": "AI",
+    "companies": [
+      "Tencent",
+      "Tencent Hunyuan",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "NVIDIA Ships C-RADIOv5: One Open Vision Model Replacing Four Separate Backbones!",
+    "summary": "On December 28, 2026, NVIDIA released C-RADIOv5 on Hugging Face in two open checkpoints—flagship C-RADIOv5-H (652M parameters, ViT-H/16) and compact C-RADIOv5-B (86M parameters, ViT-B/16)—under the commercial-friendly NVIDIA Open Model License Agreement. Distilled simultaneously from SigLIP2, DINOv3-7B, SAM ViT-H, and Depth Anything 3 Mono-Large, the unified backbone ships with per-teacher adaptor heads, a caption decoder, mask decoder, and RADSeg open-vocabulary segmentation.",
+    "engagement": "Medium",
+    "raw_text": "If you've ever built a serious computer-vision or robotics pipeline, you know the pain of juggling four separate giant encoders just to get depth, segmentation, captions, and visual features all at once. On December 28, NVIDIA rolled out C-RADIOv5 to solve exactly that mess. There are two open checkpoints live on Hugging Face: the flagship 652-million-parameter C-RADIOv5-H and a lightweight 86-million-parameter C-RADIOv5-B. Here's the cool trick—NVIDIA distilled four heavyweight vision teachers into one single shared backbone: SigLIP2 for language alignment, DINOv3-7B for dense features, SAM ViT-H for segmentation masks, and Depth Anything 3 Mono-Large for monocular depth. It even bundles adaptor heads for each teacher, a caption decoder, a SAM mask decoder, and RADSeg open-vocabulary semantic segmentation right out of the box. Best of all, it drops under the commercial-friendly NVIDIA Open Model License Agreement. It won't grab mainstream headlines like a flashy video generator, yet for ML engineers, I love seeing four heavy vision stacks consolidated into one tight encoder—an instant compute saver.",
+    "id": "n2v7c5r8d1o4",
+    "category": "AI",
+    "companies": [
+      "NVIDIA",
+      "Hugging Face"
+    ],
+    "people": [],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  },
+  {
+    "date": "2026-12-28",
+    "source_file": "December 30 Tech News Briefing",
+    "page": 1,
+    "title": "AI Agents Port CUDA Kernels to Huawei Ascend NPUs—And Beat H100 on 55 of 108 Tasks!",
+    "summary": "A December 28, 2026 study from the University of Chinese Academy of Sciences and Zhejiang University introduced C2A-Kernel-Bench (arXiv:2612.44332), evaluating 10 frontier coding agents across 115 real-world CUDA/Triton-to-Ascend C migration tasks from 65 open-source repos on Huawei Ascend 910B3 NPUs. Gemini Neon achieved a 97.4% pass rate and GPT-6.3 Astra hit 93.9%—generating 2.41x–4.05x geometric-mean speedups via iterative tuning and averaging 1.154x faster than matched NVIDIA H100 SXM5 baselines, winning 55 of 108 passing tasks.",
+    "engagement": "Medium",
+    "raw_text": "Everyone always asks what could possibly crack NVIDIA's legendary CUDA software moat—and this December 28 paper just gave us a wild answer: autonomous AI coding agents. Researchers at the University of Chinese Academy of Sciences and Zhejiang University unveiled C2A-Kernel-Bench, testing 10 frontier coding agents on porting 115 real-world CUDA and Triton kernels from 65 major repos—think vLLM, FlashInfer, PyTorch, and OpenFold—over to Huawei Ascend 910B3 NPUs. They didn't stop at making code compile either; they measured continuous kernel evolution over 20 to 120 minutes of profiler feedback. The numbers are bonkers: Gemini Neon passed 97.4% of tasks, GPT-6.3 Astra passed 93.9%, and top agents drove 2.41x to 4.05x geometric-mean speedups over their own first working drafts. Even crazier, GPT-6.3 Astra ended up averaging 1.154x faster than matched NVIDIA H100 SXM5 baselines, beating H100 on 55 of 108 passing tasks. Honestly, if AI agents can rewrite low-level kernels for rival chips this fast, we're going to see hardware lock-in look completely different in two years.",
+    "id": "k7a3c9h2e5u1",
+    "category": "AI",
+    "companies": [
+      "University of Chinese Academy of Sciences",
+      "Zhejiang University",
+      "Huawei",
+      "NVIDIA"
+    ],
+    "people": [
+      "Xianpan Zhou",
+      "Yin Zhang",
+      "Tao Wu"
+    ],
+    "created_at": "2026-12-29T23:05:00+05:30"
+  }
+]
