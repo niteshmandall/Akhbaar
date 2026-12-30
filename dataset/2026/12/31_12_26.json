@@ -3,10 +3,10 @@
     "date": "2026-12-30",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
-    "title": "Apache Software Foundation Breached via Public Syncope Demo — Backups & Creds Hit!",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo \u2014 Backups & Creds Hit!",
     "summary": "The Apache Software Foundation disclosed that attackers exploited CVE-2026-149407 (CVSS 7.2) in a publicly accessible Apache Syncope demo instance displaying default admin testing credentials on December 8, 2026, executing arbitrary OS commands via its ConnId CMD connector bundle. Intruders reached internal systems, backups, and stored credentials, though ASF found no evidence that project source code or official releases were tampered with, and shipped patched Syncope 4.1.5 and 4.2.0 releases on December 18.",
     "engagement": "High",
-    "raw_text": "Honestly, this is a textbook reminder of how brutal simple demo mistakes can be. So check this out—the Apache Software Foundation just confirmed that hackers broke into some of its internal systems, backups, and stored credentials, all because of a public Apache Syncope demo instance. Here's the wild part: the breach actually happened on December 8, and the attacker didn't even need some crazy secret zero-day to get a foothold. That public sandbox literally displayed admin testing credentials by design, and from there the intruder abused CVE-2026-149407 in the default ConnId CMD connector bundle to run arbitrary OS commands with Syncope Core privileges. Thankfully, ASF says there's zero evidence any project source code or official software releases were compromised, which is a huge relief for the entire internet. Still, we need to treat this seriously—Apache killed the demo, rotated exposed secrets, and dropped Syncope 4.1.5 and 4.2.0 removing that risky bundle by default. If you self-host Syncope, check that JAR right now and lock down your sandboxes!",
+    "raw_text": "Honestly, this is a textbook reminder of how brutal simple demo mistakes can be. So check this out\u2014the Apache Software Foundation just confirmed that hackers broke into some of its internal systems, backups, and stored credentials, all because of a public Apache Syncope demo instance. Here's the wild part: the breach actually happened on December 8, and the attacker didn't even need some crazy secret zero-day to get a foothold. That public sandbox literally displayed admin testing credentials by design, and from there the intruder abused CVE-2026-149407 in the default ConnId CMD connector bundle to run arbitrary OS commands with Syncope Core privileges. Thankfully, ASF says there's zero evidence any project source code or official software releases were compromised, which is a huge relief for the entire internet. Still, we need to treat this seriously\u2014Apache killed the demo, rotated exposed secrets, and dropped Syncope 4.1.5 and 4.2.0 removing that risky bundle by default. If you self-host Syncope, check that JAR right now and lock down your sandboxes!",
     "id": "zjz9xqj8ug1e",
     "category": "Cybersecurity",
     "companies": [
@@ -14,7 +14,9 @@
       "Apache Syncope"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/zjz9xqj8ug1e.png",
+    "image_prompt": "Cinematic cybersecurity news photo: dim server room, glowing breach warning lights, shattered glass overlay, silhouetted hacker near an Apache-like proxy silhouette, shadowy internal network arrows reaching backup drives and credential vault, dramatic blue/orange lighting, realistic, high detail, no text."
   },
   {
     "date": "2026-12-29",
@@ -23,7 +25,7 @@
     "title": "Slovakia's Government Office Confirms Cyberattack & Pulls Systems Offline!",
     "summary": "Slovakia's Government Office confirmed on December 29, 2026, that it suffered a cyberattack and proactively took multiple information systems offline, leaving the official vlada.gov.sk website displaying a maintenance notice while essential public services stayed operational. Authorities did not attribute the incident but noted the attackers' techniques matched known campaigns targeting government agencies and critical infrastructure, weeks after a separate December 1 breach at the Deputy Prime Minister's office.",
     "engagement": "High",
-    "raw_text": "December is honestly becoming a nightmare month for government cybersecurity around the world. So check this out—Slovakia's Government Office, which literally supports the prime minister and cabinet, just confirmed it got hit by a cyberattack and had to pull information systems offline as a precaution. If you tried visiting the official government portal, it went straight to a maintenance screen. Now here's the wild part: officials kept essential public services running for citizens, and they haven't publicly named a suspect yet, but they dropped a chilling clue. They said the techniques and tools used look just like known hacking campaigns that target governments and critical infrastructure across Europe. Even crazier, this is the second strike inside Slovakia's leadership in a single month, after the Deputy Prime Minister's office dealt with a separate complex breach back on December 1 that risked exposing administrative and personnel data. When you zoom out and look at all the European and US state networks getting slammed right now, I'm telling you—2027 government defense budgets are about to skyrocket.",
+    "raw_text": "December is honestly becoming a nightmare month for government cybersecurity around the world. So check this out\u2014Slovakia's Government Office, which literally supports the prime minister and cabinet, just confirmed it got hit by a cyberattack and had to pull information systems offline as a precaution. If you tried visiting the official government portal, it went straight to a maintenance screen. Now here's the wild part: officials kept essential public services running for citizens, and they haven't publicly named a suspect yet, but they dropped a chilling clue. They said the techniques and tools used look just like known hacking campaigns that target governments and critical infrastructure across Europe. Even crazier, this is the second strike inside Slovakia's leadership in a single month, after the Deputy Prime Minister's office dealt with a separate complex breach back on December 1 that risked exposing administrative and personnel data. When you zoom out and look at all the European and US state networks getting slammed right now, I'm telling you\u20142027 government defense budgets are about to skyrocket.",
     "id": "in6v7lef325f",
     "category": "Cybersecurity",
     "companies": [
@@ -31,7 +33,9 @@
       "National Security Authority of Slovakia"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/in6v7lef325f.png",
+    "image_prompt": "Cinematic photo-illustration of Slovakia\u2019s government building at dusk, dim windows and caution lighting; nearby dark server racks with blue cyber-glow cables; a technician in a jacket monitoring offline screens (no text). Foreboding news mood, realistic, sharp, high detail, shallow depth of field."
   },
   {
     "date": "2026-12-29",
@@ -40,7 +44,7 @@
     "title": "New macOS 'RPG Stealer' Hunts Your Claude Code, Cursor & Copilot Keys!",
     "summary": "Jamf Threat Labs disclosed RPG Stealer on December 29, 2026, a two-stage macOS infostealer and remote access trojan spread via ClickFix social engineering that tricks users into running a malicious curl command disguised as Chrome.Updater.app. Signed with a since-revoked Apple Developer ID, the malware steals Keychain items, crypto wallets, and live Chrome or Firefox sessions, while specifically hunting local configs and tokens for Claude Code, GitHub Copilot, Codex, Gemini CLI, and Cursor.",
     "engagement": "High",
-    "raw_text": "If you're coding on a Mac with AI agents right now, stop scrolling and listen closely to this one. Jamf Threat Labs just uncovered a nasty new macOS malware called RPG Stealer, and it is coming straight after developers. So check this out—it doesn't even break in through a browser exploit. It uses that sneaky ClickFix trick where a fake Google Chrome update page convinces you to paste a rogue curl command into Terminal, launching a disguised Chrome Updater app. Here's the wild part: the attackers actually managed to sign it with a real Apple Developer ID to slip past initial checks before Apple revoked it. Once inside, it grabs your Keychain, crypto wallets, and browser cookies so it can hijack active Chrome and Firefox sessions remotely without popping up a single window. And the creepiest twist? It specifically hunts local config files and API tokens for five AI coding tools: Claude Code, GitHub Copilot, Codex, Gemini CLI, and Cursor. Honestly, this is huge—we keep obsessing over Git secret scanners, while attackers are raiding our laptops directly. Never paste random Terminal commands!",
+    "raw_text": "If you're coding on a Mac with AI agents right now, stop scrolling and listen closely to this one. Jamf Threat Labs just uncovered a nasty new macOS malware called RPG Stealer, and it is coming straight after developers. So check this out\u2014it doesn't even break in through a browser exploit. It uses that sneaky ClickFix trick where a fake Google Chrome update page convinces you to paste a rogue curl command into Terminal, launching a disguised Chrome Updater app. Here's the wild part: the attackers actually managed to sign it with a real Apple Developer ID to slip past initial checks before Apple revoked it. Once inside, it grabs your Keychain, crypto wallets, and browser cookies so it can hijack active Chrome and Firefox sessions remotely without popping up a single window. And the creepiest twist? It specifically hunts local config files and API tokens for five AI coding tools: Claude Code, GitHub Copilot, Codex, Gemini CLI, and Cursor. Honestly, this is huge\u2014we keep obsessing over Git secret scanners, while attackers are raiding our laptops directly. Never paste random Terminal commands!",
     "id": "ra93nla5hbwn",
     "category": "Cybersecurity",
     "companies": [
@@ -54,7 +58,9 @@
       "Cursor"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/ra93nla5hbwn.png",
+    "image_prompt": "High-tech newsroom illustration: shadowy macOS interface morphing into a two-stage malware funnel, glowing code fragments, fake Chrome icon/curl command illusion, revoked-signature seal, and subtle macOS keychain/crypto wallet/token glyphs; macOS Finder silhouettes watching. Cybersecurity, moody blue/amber lighting, ultra-realistic, no text."
   },
   {
     "date": "2026-12-30",
@@ -63,7 +69,7 @@
     "title": "10.0/10 Critical Flaw in ByteDance's Archived UI-TARS Agent Is Actively Exploited!",
     "summary": "CVE-2026-81735, a maximum-severity CVSS 10.0 unauthenticated remote code execution flaw in ByteDance's open-source UI-TARS-desktop MCP HTTP server packages, was added to VulnCheck's KEV catalog in late December 2026 amid active exploitation. Although a GitHub commit changed the default bind address from all interfaces to localhost, the repository was archived in November 2026 with vulnerable npm packages still lagging without published fixes, prompting urgent guidance to switch to stdio mode and rotate credentials.",
     "engagement": "High",
-    "raw_text": "Honestly, this is why abandoned open-source AI agent repos scare me so much. So check this out—a literal 10 out of 10 critical vulnerability inside ByteDance's UI-TARS-desktop project, tracked as CVE-2026-81735, just landed on VulnCheck's Known Exploited Vulnerabilities catalog because attackers are actively hitting it in the wild. Here's the wild part: its MCP HTTP server bound to every single network interface by default with authentication left completely optional and unapplied. That means anyone who can reach that port remotely can fire off the run command tool and execute arbitrary shell commands right on the host machine with full user privileges. Now here's the really frustrating twist. Pluto Security originally reported this months ago, and there was a GitHub commit that changed the default bind address to localhost. But the repo got archived in November 2026 without pushing updated fixes out across the live npm packages, leaving tons of dev boxes wide open. If you ever spun up UI-TARS or those agent-infra MCP packages, switch to stdio mode, block external ports, and rotate your API keys immediately!",
+    "raw_text": "Honestly, this is why abandoned open-source AI agent repos scare me so much. So check this out\u2014a literal 10 out of 10 critical vulnerability inside ByteDance's UI-TARS-desktop project, tracked as CVE-2026-81735, just landed on VulnCheck's Known Exploited Vulnerabilities catalog because attackers are actively hitting it in the wild. Here's the wild part: its MCP HTTP server bound to every single network interface by default with authentication left completely optional and unapplied. That means anyone who can reach that port remotely can fire off the run command tool and execute arbitrary shell commands right on the host machine with full user privileges. Now here's the really frustrating twist. Pluto Security originally reported this months ago, and there was a GitHub commit that changed the default bind address to localhost. But the repo got archived in November 2026 without pushing updated fixes out across the live npm packages, leaving tons of dev boxes wide open. If you ever spun up UI-TARS or those agent-infra MCP packages, switch to stdio mode, block external ports, and rotate your API keys immediately!",
     "id": "jgz88la74iib",
     "category": "Cybersecurity",
     "companies": [
@@ -74,16 +80,18 @@
       "npm"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/jgz88la74iib.png",
+    "image_prompt": "Breaking news cyber scene: dim control-room lighting, glitchy code fragments, glowing network graph around a stylized \u201cagent\u201d server icon with red alarm halos, subtle exploit arrows, archived folder motif, urgent protective shield visuals; cinematic, photorealistic, high contrast, ultra-detailed, no text."
   },
   {
     "date": "2026-12-29",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
-    "title": "1X Ships First NEO Home Humanoids — And Kills Remote Human Teleoperation!",
-    "summary": "OpenAI-backed 1X Technologies began shipping its first NEO home humanoid robots on December 29, 2026—two days ahead of its year-end deadline—starting with a soft beta for employees' friends and family in the San Francisco Bay Area. Crucially, CEO Bernt Børnich scrapped the robot's remote VR 'Expert Mode' teleoperation fallback over privacy concerns, relying instead on an onboard World Model running at 4 Hz on an Nvidia Thor chip as NEO carries a $20,000 purchase or $499/month price tag.",
+    "title": "1X Ships First NEO Home Humanoids \u2014 And Kills Remote Human Teleoperation!",
+    "summary": "OpenAI-backed 1X Technologies began shipping its first NEO home humanoid robots on December 29, 2026\u2014two days ahead of its year-end deadline\u2014starting with a soft beta for employees' friends and family in the San Francisco Bay Area. Crucially, CEO Bernt B\u00f8rnich scrapped the robot's remote VR 'Expert Mode' teleoperation fallback over privacy concerns, relying instead on an onboard World Model running at 4 Hz on an Nvidia Thor chip as NEO carries a $20,000 purchase or $499/month price tag.",
     "engagement": "High",
-    "raw_text": "Wait—home humanoid robots are officially shipping, and the company just pulled off the boldest gamble in robotics! So check this out: OpenAI-backed 1X Technologies beat its end-of-2026 deadline by two days and started sending out the first batch of NEO home robots to employees' friends and family around the San Francisco Bay Area. And here's the wild part that totally caught me off guard—1X completely scrapped Expert Mode, which was the remote human VR teleoperation fallback. CEO Bernt Børnich literally said they decided to burn the ships on teleoperation because nobody wants a stranger peering through cameras inside their living room. Instead, NEO now has to stand on its own digital brain, running a slimmed-down World Model and navigation stack directly on an Nvidia Thor chip inside its head at four hertz. At twenty thousand dollars outright or 499 bucks a month, with over ten thousand reservations from the first five days alone, the stakes couldn't be higher. Honestly, this is huge—if pure onboard autonomy actually works in messy homes, 1X just changed the entire consumer robotics game.",
+    "raw_text": "Wait\u2014home humanoid robots are officially shipping, and the company just pulled off the boldest gamble in robotics! So check this out: OpenAI-backed 1X Technologies beat its end-of-2026 deadline by two days and started sending out the first batch of NEO home robots to employees' friends and family around the San Francisco Bay Area. And here's the wild part that totally caught me off guard\u20141X completely scrapped Expert Mode, which was the remote human VR teleoperation fallback. CEO Bernt B\u00f8rnich literally said they decided to burn the ships on teleoperation because nobody wants a stranger peering through cameras inside their living room. Instead, NEO now has to stand on its own digital brain, running a slimmed-down World Model and navigation stack directly on an Nvidia Thor chip inside its head at four hertz. At twenty thousand dollars outright or 499 bucks a month, with over ten thousand reservations from the first five days alone, the stakes couldn't be higher. Honestly, this is huge\u2014if pure onboard autonomy actually works in messy homes, 1X just changed the entire consumer robotics game.",
     "id": "d3s5qmmg6k3f",
     "category": "Hardware",
     "companies": [
@@ -92,9 +100,11 @@
       "Nvidia"
     ],
     "people": [
-      "Bernt Børnich"
+      "Bernt B\u00f8rnich"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/d3s5qmmg6k3f.png",
+    "image_prompt": "Photorealistic newsroom-style scene in a San Francisco Bay Area home: a sleek NEO humanoid robot standing near a doorway, softly lit by sunset, employee friends/family watching from a safe distance, subtle tech glow, warm human expressions, modern interior, shallow depth of field, high detail, no text."
   },
   {
     "date": "2026-12-29",
@@ -103,23 +113,25 @@
     "title": "AGIBOT Unveils NORA: A 103-DoF Humanoid AI Idol That Plays Piano & Remembers Faces!",
     "summary": "Robotics maker AGIBOT unveiled NORA on December 29, 2026, pitching the 1.74-meter, 49-kilogram technical concept humanoid as the world's first embodied AI idol for live entertainment, theme parks, and retail activations. Built with up to 103 degrees of freedom, 40+ artificial facial muscle groups capable of 30+ micro-expressions under 200 ms latency, MyoDrive actuation, and WITA-Omni multimodal AI, NORA can play piano, dance, sing, and recall prior chats with returning visitors ahead of a planned 2027 commercial model.",
     "engagement": "High",
-    "raw_text": "Okay, forget boring factory robots carrying boxes—someone just built an actual humanoid pop star. So check this out: AGIBOT just unveiled NORA, pitching it as the world's very first embodied AI idol meant for theme parks, malls, brand launches, and live stage shows. Stand her next to a person and she looks straight out of sci-fi—1.74 meters tall, 49 kilograms, adult human proportions so she literally fits into regular clothes. Here's the wild part: we're talking up to 103 degrees of freedom across the body, plus over 40 artificial facial muscle groups pulling off more than 30 subtle micro-expressions with under 200 milliseconds of latency. Powered by AGIBOT's MyoDrive actuators and WITA-Omni multimodal AI, NORA can apparently play the piano, sing, dance ballet and waltz, lock eye contact in a crowd, and even remember conversations with returning visitors. Right now it's still a concept debut, with a commercial version planned for 2027. Honestly, this is either the coolest live entertainment tech ever or slightly uncanny—either way, you know we're going to see these crowds go crazy over her.",
+    "raw_text": "Okay, forget boring factory robots carrying boxes\u2014someone just built an actual humanoid pop star. So check this out: AGIBOT just unveiled NORA, pitching it as the world's very first embodied AI idol meant for theme parks, malls, brand launches, and live stage shows. Stand her next to a person and she looks straight out of sci-fi\u20141.74 meters tall, 49 kilograms, adult human proportions so she literally fits into regular clothes. Here's the wild part: we're talking up to 103 degrees of freedom across the body, plus over 40 artificial facial muscle groups pulling off more than 30 subtle micro-expressions with under 200 milliseconds of latency. Powered by AGIBOT's MyoDrive actuators and WITA-Omni multimodal AI, NORA can apparently play the piano, sing, dance ballet and waltz, lock eye contact in a crowd, and even remember conversations with returning visitors. Right now it's still a concept debut, with a commercial version planned for 2027. Honestly, this is either the coolest live entertainment tech ever or slightly uncanny\u2014either way, you know we're going to see these crowds go crazy over her.",
     "id": "qjr1130qaalt",
     "category": "Hardware",
     "companies": [
       "AGIBOT"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/qjr1130qaalt.png",
+    "image_prompt": "Realistic high-tech news photo: AGIBOT NORA, 1.74m 103-DoF humanoid idol, performing at a sleek stage with an illuminated piano. Expressive face with lifelike micro-expressions, subtle motion blur, soft studio lighting, futuristic venue, shallow depth of field, crisp details, cinematic color grading."
   },
   {
     "date": "2026-12-30",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
-    "title": "Alibaba Drops Qwen-Audio-4 Voice Suite — Post-Trained on Its Own Zhenwu AI Chips!",
-    "summary": "On December 30, 2026, Alibaba launched Qwen-Audio-4 as three hosted DashScope API models: Qwen-Audio-4-Live for sub-second full-duplex voice calls with mid-call task delegation (starting at ¥0.18 or ~$0.027/min), Qwen-Audio-4-TTS spanning 138 languages and 24 dialects (~1,370 Elo on Artificial Analysis), and Qwen-Audio-4-ASR covering 153 languages with a reported 42.2% error-rate drop. Notably, Alibaba disclosed that portions of post-training ran in-house on its proprietary T-Head Zhenwu AI chips rather than relying solely on external GPUs.",
+    "title": "Alibaba Drops Qwen-Audio-4 Voice Suite \u2014 Post-Trained on Its Own Zhenwu AI Chips!",
+    "summary": "On December 30, 2026, Alibaba launched Qwen-Audio-4 as three hosted DashScope API models: Qwen-Audio-4-Live for sub-second full-duplex voice calls with mid-call task delegation (starting at \u00a50.18 or ~$0.027/min), Qwen-Audio-4-TTS spanning 138 languages and 24 dialects (~1,370 Elo on Artificial Analysis), and Qwen-Audio-4-ASR covering 153 languages with a reported 42.2% error-rate drop. Notably, Alibaba disclosed that portions of post-training ran in-house on its proprietary T-Head Zhenwu AI chips rather than relying solely on external GPUs.",
     "engagement": "High",
-    "raw_text": "Alibaba just dropped a double punch for voice AI—and snuck in a massive chip flex that almost everyone is talking about! So check this out: on December 30, they rolled out Qwen-Audio-4 as three specialized hosted APIs on DashScope. First, Qwen-Audio-4-Live gives you full-duplex streaming voice that handles interruptions naturally, senses tone and pauses, and can even kick off or cancel coding and workflow tasks mid-call—starting at less than three US cents a minute. Then there's Qwen-Audio-4-TTS covering 138 languages and 24 dialects, debuting around 1,370 Elo on Artificial Analysis blind rankings, plus an ASR model supporting 153 languages with a claimed 42 percent drop in error rates. Here's the wild part though: Alibaba quietly revealed that parts of the post-training didn't run on Nvidia GPUs at all—they ran on its own in-house T-Head Zhenwu AI chips! Honestly, this is huge. We're not just watching cheaper, smarter voice agents arrive; we're watching Chinese labs prove their domestic silicon can handle real frontier post-training right now.",
+    "raw_text": "Alibaba just dropped a double punch for voice AI\u2014and snuck in a massive chip flex that almost everyone is talking about! So check this out: on December 30, they rolled out Qwen-Audio-4 as three specialized hosted APIs on DashScope. First, Qwen-Audio-4-Live gives you full-duplex streaming voice that handles interruptions naturally, senses tone and pauses, and can even kick off or cancel coding and workflow tasks mid-call\u2014starting at less than three US cents a minute. Then there's Qwen-Audio-4-TTS covering 138 languages and 24 dialects, debuting around 1,370 Elo on Artificial Analysis blind rankings, plus an ASR model supporting 153 languages with a claimed 42 percent drop in error rates. Here's the wild part though: Alibaba quietly revealed that parts of the post-training didn't run on Nvidia GPUs at all\u2014they ran on its own in-house T-Head Zhenwu AI chips! Honestly, this is huge. We're not just watching cheaper, smarter voice agents arrive; we're watching Chinese labs prove their domestic silicon can handle real frontier post-training right now.",
     "id": "or4o11ei0q45",
     "category": "AI",
     "companies": [
@@ -129,7 +141,9 @@
       "Artificial Analysis"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/or4o11ei0q45.png",
+    "image_prompt": "Futuristic newsroom scene: a sleek Alibaba-style AI voice interface hologram split into three panels (live call, waveform TTS, multilingual ASR), floating over a modern chip-circuit landscape. Subtle blue glow, realistic lighting, high detail, corporate tech mood, shallow depth of field, no text, ultra sharp."
   },
   {
     "date": "2026-12-30",
@@ -138,7 +152,7 @@
     "title": "Alibaba Launches Qwen-Image-3.5 With 100+ Round Consistent Editing & Native RGBA!",
     "summary": "Alibaba released Qwen-Image-3.5 on December 30, 2026, shifting to a proprietary hosted-only API that unifies text-to-image generation and iterative editing across 100+ consecutive rounds (demonstrated up to 500) with minimal degradation. The model supports up to 10 reference images, 2K output (4.2 MP editing), native RGBA transparency, and multilingual text, ranking tied #3/#4 on Image Edit Arena (Elo 1,481) at $0.012 per 1K output image plus $0.008 per input image.",
     "engagement": "High",
-    "raw_text": "Okay, designers and creators, we need to talk about what Alibaba just shipped with Qwen-Image-3.5! So check this out—normally when you keep editing an AI image over and over, by round five your subject's face melts and the background turns into soup. Alibaba says Qwen-Image-3.5 can handle over 100 consecutive edit rounds—they even demoed up to 500—while leaving untouched regions almost spotless. Here's the wild part: it accepts up to 10 reference images at once, renders 2K outputs and 4.2-megapixel edits, nails multilingual typography, and finally gives us native RGBA transparent backgrounds right out of the box! The blind-test scores back up the hype too: tied third and fourth on Image Edit Arena at 1,481 Elo, and fifth on Artificial Analysis Image Editing. The only catch? Unlike older open-weight Qwen-Image drops, this one is proprietary and hosted-only—1.2 cents per 1K image, 2.4 cents for 2K, plus 0.8 cents per reference image. Honestly, at two cents an edit, chaining long Photoshop-style workflows just got super cheap.",
+    "raw_text": "Okay, designers and creators, we need to talk about what Alibaba just shipped with Qwen-Image-3.5! So check this out\u2014normally when you keep editing an AI image over and over, by round five your subject's face melts and the background turns into soup. Alibaba says Qwen-Image-3.5 can handle over 100 consecutive edit rounds\u2014they even demoed up to 500\u2014while leaving untouched regions almost spotless. Here's the wild part: it accepts up to 10 reference images at once, renders 2K outputs and 4.2-megapixel edits, nails multilingual typography, and finally gives us native RGBA transparent backgrounds right out of the box! The blind-test scores back up the hype too: tied third and fourth on Image Edit Arena at 1,481 Elo, and fifth on Artificial Analysis Image Editing. The only catch? Unlike older open-weight Qwen-Image drops, this one is proprietary and hosted-only\u20141.2 cents per 1K image, 2.4 cents for 2K, plus 0.8 cents per reference image. Honestly, at two cents an edit, chaining long Photoshop-style workflows just got super cheap.",
     "id": "a5h5az4qflao",
     "category": "AI",
     "companies": [
@@ -148,7 +162,9 @@
       "QwenCloud"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/a5h5az4qflao.png",
+    "image_prompt": "Realistic tech news photo: Alibaba-style modern office at dusk, soft neon reflections, a glossy server rack glowing with subtle UI-like light (no text), holographic image-editing frames swirling in motion around a central camera icon, vibrant but natural colors, shallow depth of field, cinematic lighting, ultra-detailed, clean composition."
   },
   {
     "date": "2026-12-29",
@@ -157,7 +173,7 @@
     "title": "Open-Source 'Droidmony' Runs Huawei HarmonyOS 7 on Non-Rooted Android Phones!",
     "summary": "Developer NarYuki released Droidmony under AGPL-3.0, updating to v0.2.0 on December 29, 2026, to run official Huawei HarmonyOS 7 builds (such as Pura 70 Pro+ and MateBook Pro containers) directly as a user-space app layer on non-rooted arm64 Android 12+ devices without a heavy VM. It supports GPU acceleration, 120 Hz displays, cameras, audio, and experimental Immortalis GPU compatibility alongside Snapdragon/Adreno, though cellular, Bluetooth, NFC, GPS, and AppGallery downloads remain unavailable.",
     "engagement": "High",
-    "raw_text": "Okay, Android enthusiasts are going to absolutely lose their minds over this project. So check this out—an independent developer named NarYuki just dropped an open-source tool called Droidmony under AGPL-3.0, and it lets you run official Huawei HarmonyOS 7 right inside your normal, non-rooted Android phone! Here's the wild part: there's no bootloader unlocking, no root, and no sluggish full virtual machine eating your battery. Instead, a custom user-space runtime stands in for the kernel so HarmonyOS processes execute directly on your arm64 CPU—even booting Pura 70 Pro Plus mobile or MateBook Pro desktop containers! You just need Android 12 or newer, Linux kernel 4.19+, and around 13 gigs of spare storage. With version 0.2.0 landing on December 29, it even added experimental Immortalis GPU support alongside Snapdragon Adreno chips. GPU acceleration, 120 hertz refresh rates, cameras, and audio already work, though obviously no cellular calls, Bluetooth, NFC, GPS, or AppGallery downloads yet—you have to sideload local HAP files. Honestly, I love this kind of wild hacker energy.",
+    "raw_text": "Okay, Android enthusiasts are going to absolutely lose their minds over this project. So check this out\u2014an independent developer named NarYuki just dropped an open-source tool called Droidmony under AGPL-3.0, and it lets you run official Huawei HarmonyOS 7 right inside your normal, non-rooted Android phone! Here's the wild part: there's no bootloader unlocking, no root, and no sluggish full virtual machine eating your battery. Instead, a custom user-space runtime stands in for the kernel so HarmonyOS processes execute directly on your arm64 CPU\u2014even booting Pura 70 Pro Plus mobile or MateBook Pro desktop containers! You just need Android 12 or newer, Linux kernel 4.19+, and around 13 gigs of spare storage. With version 0.2.0 landing on December 29, it even added experimental Immortalis GPU support alongside Snapdragon Adreno chips. GPU acceleration, 120 hertz refresh rates, cameras, and audio already work, though obviously no cellular calls, Bluetooth, NFC, GPS, or AppGallery downloads yet\u2014you have to sideload local HAP files. Honestly, I love this kind of wild hacker energy.",
     "id": "eeurywixkfw7",
     "category": "Mobile",
     "companies": [
@@ -169,16 +185,18 @@
     "people": [
       "NarYuki"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/eeurywixkfw7.png",
+    "image_prompt": "Realistic tech news scene: sleek smartphone on desk with a transparent \u201ccontainer\u201d UI glow overlaying an Android 12+ arm64 skyline; subtle ARM64 chip traces and GPU 120Hz scanlines. Cool blue lighting, shallow depth of field, moody newsroom background, high-detail, photorealistic, no text, no logos."
   },
   {
     "date": "2026-12-29",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
-    "title": "Broadcom Revealed Behind $15.7B Loan to Oracle for OpenAI's 'Jalapeño' AI Chips!",
-    "summary": "According to a December 29, 2026 report from The Information matching separate corporate regulatory disclosures, Broadcom is the lender behind Oracle's up-to-$15.7 billion delayed-draw term loan carrying a 5.5% fixed interest rate and a five-year repayment schedule through March 29, 2029 drawdowns. Secured by a first-priority lien on the hardware, the credit facility funds Oracle's purchase of custom 'Jalapeño' AI inference chips co-developed by OpenAI and Broadcom, which Oracle will own and lease back to OpenAI.",
+    "title": "Broadcom Revealed Behind $15.7B Loan to Oracle for OpenAI's 'Jalape\u00f1o' AI Chips!",
+    "summary": "According to a December 29, 2026 report from The Information matching separate corporate regulatory disclosures, Broadcom is the lender behind Oracle's up-to-$15.7 billion delayed-draw term loan carrying a 5.5% fixed interest rate and a five-year repayment schedule through March 29, 2029 drawdowns. Secured by a first-priority lien on the hardware, the credit facility funds Oracle's purchase of custom 'Jalape\u00f1o' AI inference chips co-developed by OpenAI and Broadcom, which Oracle will own and lease back to OpenAI.",
     "engagement": "High",
-    "raw_text": "Follow the money in AI right now, because this deal is straight-up financial engineering on another level! So check this out—The Information just revealed that Broadcom is the mystery lender sitting behind Oracle's massive 15.7 billion dollar credit facility disclosed in recent corporate filings. Here's the wild part: notice how this giant triangle works. Broadcom lends Oracle up to 15.7 billion bucks at a fixed 5.5 percent interest rate, with drawdowns open through March 2029 and a first-priority lien on the hardware itself. Oracle takes that cash, buys custom Jalapeño AI inference chips—which OpenAI and Broadcom literally co-developed together—owns the racks outright, and then leases all that compute capacity straight back to OpenAI! Honestly, this is huge. We keep hearing everyone debate who's going to pay for multi-billion-dollar AI infrastructure, and now we're watching custom chipmakers actively finance the cloud buyers so frontier labs can keep gigantic CapEx off their own balance sheets. Smart, creative, and slightly intense—let's see how long circular AI vendor financing keeps scaling.",
+    "raw_text": "Follow the money in AI right now, because this deal is straight-up financial engineering on another level! So check this out\u2014The Information just revealed that Broadcom is the mystery lender sitting behind Oracle's massive 15.7 billion dollar credit facility disclosed in recent corporate filings. Here's the wild part: notice how this giant triangle works. Broadcom lends Oracle up to 15.7 billion bucks at a fixed 5.5 percent interest rate, with drawdowns open through March 2029 and a first-priority lien on the hardware itself. Oracle takes that cash, buys custom Jalape\u00f1o AI inference chips\u2014which OpenAI and Broadcom literally co-developed together\u2014owns the racks outright, and then leases all that compute capacity straight back to OpenAI! Honestly, this is huge. We keep hearing everyone debate who's going to pay for multi-billion-dollar AI infrastructure, and now we're watching custom chipmakers actively finance the cloud buyers so frontier labs can keep gigantic CapEx off their own balance sheets. Smart, creative, and slightly intense\u2014let's see how long circular AI vendor financing keeps scaling.",
     "id": "oyqv904ctck6",
     "category": "Business",
     "companies": [
@@ -188,7 +206,9 @@
       "The Information"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/oyqv904ctck6.png",
+    "image_prompt": "Futuristic business news photo: sleek data center at dusk, glowing racks with custom AI inference chips, subtle hardware close-up in foreground, corporate silhouettes and financial district skyline reflections, cool blue lighting, realistic high-detail, cinematic depth of field, no text, no logos."
   },
   {
     "date": "2026-12-30",
@@ -197,7 +217,7 @@
     "title": "Horizon Robotics Beats NVIDIA for #1 in China's ADAS Chip Market!",
     "summary": "Monthly vehicle installation rankings from NE Times for November 2026, reported December 30, 2026, show Horizon Robotics overtaking NVIDIA for the first time in China's high-level ADAS domain controller chip market with 282,002 units (29.65% share). NVIDIA placed second with 179,000 units (18.8%) and Huawei took third (13.6%), propelled by Horizon's Journey 6 series scaling across mainstream BYD and Volkswagen models toward roughly 17 million cumulative Journey shipments.",
     "engagement": "Medium",
-    "raw_text": "Nvidia just lost a crown in the world's biggest EV market, and almost nobody outside auto tech noticed yet. So check this out—new November installation data from NE Times, reported on December 30, shows Chinese chipmaker Horizon Robotics just beat Nvidia for the number one spot in China's high-level ADAS domain controller market for the very first time! Here's the scoreboard: Horizon logged 282,002 installations for a massive 29.65 percent market share. Nvidia came in second at 179,000 units, or 18.8 percent, while Huawei grabbed third place at 13.6 percent. Now, how did a domestic challenger pull that off? It's all about scaling affordable, mainstream cars—specifically mass production of Horizon's Journey 6 chips like the 6M and 6H landing inside high-volume models from giants like BYD and Volkswagen. Add it all up and Horizon has now shipped roughly 17 million Journey-series chips across nearly 500 vehicle models. Honestly, I think this is a concrete inflection point. When it comes to automotive AI silicon in China, local chips aren't just catching up—they're winning the volume war.",
+    "raw_text": "Nvidia just lost a crown in the world's biggest EV market, and almost nobody outside auto tech noticed yet. So check this out\u2014new November installation data from NE Times, reported on December 30, shows Chinese chipmaker Horizon Robotics just beat Nvidia for the number one spot in China's high-level ADAS domain controller market for the very first time! Here's the scoreboard: Horizon logged 282,002 installations for a massive 29.65 percent market share. Nvidia came in second at 179,000 units, or 18.8 percent, while Huawei grabbed third place at 13.6 percent. Now, how did a domestic challenger pull that off? It's all about scaling affordable, mainstream cars\u2014specifically mass production of Horizon's Journey 6 chips like the 6M and 6H landing inside high-volume models from giants like BYD and Volkswagen. Add it all up and Horizon has now shipped roughly 17 million Journey-series chips across nearly 500 vehicle models. Honestly, I think this is a concrete inflection point. When it comes to automotive AI silicon in China, local chips aren't just catching up\u2014they're winning the volume war.",
     "id": "n1ff6ycfjkw0",
     "category": "Hardware",
     "companies": [
@@ -209,16 +229,18 @@
       "NE Times"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/n1ff6ycfjkw0.png",
+    "image_prompt": "Realistic news photo, modern Chinese smart-vehicle ADAS control room: sleek dashboard with holographic chip/map overlays, warm sunrise glow, subtle circuitry background, two rival chip silhouettes facing off (Horizon vs NVIDIA) without logos, factory vehicles in motion, depth of field, high detail, cinematic lighting, no text."
   },
   {
     "date": "2026-12-29",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
     "title": "Moore Threads Unveils MTT S6000 AI GPU & 256-Chip Supernode to Challenge Nvidia!",
-    "summary": "At MDC 2026 in Beijing on December 29, 2026, Moore Threads unveiled its flagship MTT S6000 AI GPU (144GB HBM3e, 1.2 PFLOPS FP16/BF16, 4.32 TB/s bandwidth, FP4–FP64 support), claiming 3x AI compute over its MTT S5000, alongside a 256-GPU liquid-cooled MTT C256 supernode (610 PFLOPS) and 100,000-GPU KUAE 3.0 cluster blueprint. The company also introduced the 96GB consumer MTT S180 GPU and domestic 'Lushan' supply-chain initiative, though filings note zero commercial sales revenue yet ahead of early 2027 shipments.",
+    "summary": "At MDC 2026 in Beijing on December 29, 2026, Moore Threads unveiled its flagship MTT S6000 AI GPU (144GB HBM3e, 1.2 PFLOPS FP16/BF16, 4.32 TB/s bandwidth, FP4\u2013FP64 support), claiming 3x AI compute over its MTT S5000, alongside a 256-GPU liquid-cooled MTT C256 supernode (610 PFLOPS) and 100,000-GPU KUAE 3.0 cluster blueprint. The company also introduced the 96GB consumer MTT S180 GPU and domestic 'Lushan' supply-chain initiative, though filings note zero commercial sales revenue yet ahead of early 2027 shipments.",
     "engagement": "Medium",
-    "raw_text": "Right before tighter US chip export rules kick in for 2027, China's Moore Threads just stepped on stage in Beijing and swung big. So check this out—at its MUSA Developer Conference on December 29, the company unveiled its flagship MTT S6000 AI GPU. On paper, the specs look pretty serious: 144 gigs of HBM3e memory, up to 1.2 petaflops of FP16/BF16 compute, 4.32 terabytes per second of memory bandwidth, and native FP4 all the way to FP64—claiming triple the AI compute of last gen's S5000. They didn't stop at one card either. Moore Threads showed off a 256-GPU liquid-cooled supernode hitting 610 petaflops, a 100,000-GPU cluster blueprint, a 96-gig consumer local-AI card called the MTT S180, and its fully domestic Lushan supply-chain project. Here's the catch we always need to remember though: regulatory disclosures admit there's zero commercial sales revenue yet, with early partners like JD.com still testing ahead of early 2027 shipments. Still, CEO Zhang Jianzhong says China trails the US roughly 7-to-1 in AI compute—and you can feel how badly they're racing to close that gap.",
+    "raw_text": "Right before tighter US chip export rules kick in for 2027, China's Moore Threads just stepped on stage in Beijing and swung big. So check this out\u2014at its MUSA Developer Conference on December 29, the company unveiled its flagship MTT S6000 AI GPU. On paper, the specs look pretty serious: 144 gigs of HBM3e memory, up to 1.2 petaflops of FP16/BF16 compute, 4.32 terabytes per second of memory bandwidth, and native FP4 all the way to FP64\u2014claiming triple the AI compute of last gen's S5000. They didn't stop at one card either. Moore Threads showed off a 256-GPU liquid-cooled supernode hitting 610 petaflops, a 100,000-GPU cluster blueprint, a 96-gig consumer local-AI card called the MTT S180, and its fully domestic Lushan supply-chain project. Here's the catch we always need to remember though: regulatory disclosures admit there's zero commercial sales revenue yet, with early partners like JD.com still testing ahead of early 2027 shipments. Still, CEO Zhang Jianzhong says China trails the US roughly 7-to-1 in AI compute\u2014and you can feel how badly they're racing to close that gap.",
     "id": "ozfh46h0o7zp",
     "category": "Hardware",
     "companies": [
@@ -228,7 +250,9 @@
     "people": [
       "Zhang Jianzhong"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/ozfh46h0o7zp.png",
+    "image_prompt": "Photorealistic newsroom-style tech photo at MDC 2026 Beijing: sleek Moore Threads MTT S6000 GPU on open lab workbench, liquid-cooled MTT C256 supernode racks behind, blue LED glow, cool vapor, engineers in background, dramatic depth of field, high detail, realistic lighting, no text."
   },
   {
     "date": "2026-12-29",
@@ -237,7 +261,7 @@
     "title": "Hyderabad Startup Launches 'Planck 2': A 336-Qubit Room-Temperature Quantum Computer!",
     "summary": "Bootstrapped Hyderabad startup Ojanvu Quantum Labs launched Planck 2 on its public cloud platform on December 29, 2026, packing 336 programmable qubits via 1,008 optical qumodes with all-to-all connectivity inside a standard 1U data-center rack at ambient room temperature. Supporting Qiskit and OpenQASM, the photonic hybrid system has already executed over 5,800 circuits for 70+ global users as the company seeks ~$2 million in pre-seed funding ahead of logical-qubit Planck 3 targeted for Q4 2027.",
     "engagement": "Medium",
-    "raw_text": "Forget giant golden chandeliers submerged in liquid helium—an Indian startup just squeezed a quantum computer into a regular server rack! So check this out: bootstrapped Hyderabad deep-tech firm Ojanvu Quantum Labs just launched Planck 2 on its public cloud platform. Here's the wild part: it's a continuous-variable photonic hybrid system delivering 336 programmable qubits using 1,008 optical qumodes with all-to-all connectivity, and it runs at completely ambient room temperature. No dilution refrigerators, no vacuum chambers, just a standard 1U data-center chassis that already speaks Qiskit and OpenQASM so developers can plug right in. At launch, over 70 global users had already run more than 5,800 quantum circuits on it, tackling optimization workloads with 512 fully connected variables. Now, to be fair, full fault-tolerant logical qubits are still down the road—CEO Siddhu Chelluru is raising around 2 million dollars in pre-seed funding to push toward Planck 3 by late 2027. Honestly, I'm pumped to watch Indian quantum startups chase practical, rack-mountable photonics right alongside superconducting chips.",
+    "raw_text": "Forget giant golden chandeliers submerged in liquid helium\u2014an Indian startup just squeezed a quantum computer into a regular server rack! So check this out: bootstrapped Hyderabad deep-tech firm Ojanvu Quantum Labs just launched Planck 2 on its public cloud platform. Here's the wild part: it's a continuous-variable photonic hybrid system delivering 336 programmable qubits using 1,008 optical qumodes with all-to-all connectivity, and it runs at completely ambient room temperature. No dilution refrigerators, no vacuum chambers, just a standard 1U data-center chassis that already speaks Qiskit and OpenQASM so developers can plug right in. At launch, over 70 global users had already run more than 5,800 quantum circuits on it, tackling optimization workloads with 512 fully connected variables. Now, to be fair, full fault-tolerant logical qubits are still down the road\u2014CEO Siddhu Chelluru is raising around 2 million dollars in pre-seed funding to push toward Planck 3 by late 2027. Honestly, I'm pumped to watch Indian quantum startups chase practical, rack-mountable photonics right alongside superconducting chips.",
     "id": "vivcsma8pd72",
     "category": "Science",
     "companies": [
@@ -246,16 +270,18 @@
     "people": [
       "Siddhu Chelluru"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/vivcsma8pd72.png",
+    "image_prompt": "Create a realistic news photo: a sleek, modern 1U rack in a cool Hyderabad data center, glowing fiber-optic and photonic components, subtle holographic qubit/network light trails, engineers in background with laptops, ambient room-temperature lab lighting, cinematic high detail, sharp focus, no text."
   },
   {
     "date": "2026-12-29",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
-    "title": "PixelWorld: LLMs Write Python to Render Raw Video — Beating Diffusion on All 9 Benchmarks!",
-    "summary": "A December 29, 2026 paper (arXiv:2612.47147) by researchers from CUHK SphereLab, ByteDance, Westlake University, Zhejiang University, and NVIDIA introduced PixelWorld, a training-free 'pixel programming' framework where LLMs write Python code to simulate dynamics and render raw RGB video frames directly with no physics engine, 3D renderer, or diffusion model. Tested across 9 benchmarks and 14 LLM backbones, PixelWorld paired with GPT-6.3-Astra beat all compared diffusion and hybrid baselines on primary metrics—and even outperformed Blender-guided diffusion.",
+    "title": "PixelWorld: LLMs Write Python to Render Raw Video \u2014 Beating Diffusion on All 9 Benchmarks!",
+    "summary": "A December 29, 2026 paper (arXiv:2612.47147) by researchers from CUHK SphereLab, ByteDance, Westlake University, Zhejiang University, and NVIDIA introduced PixelWorld, a training-free 'pixel programming' framework where LLMs write Python code to simulate dynamics and render raw RGB video frames directly with no physics engine, 3D renderer, or diffusion model. Tested across 9 benchmarks and 14 LLM backbones, PixelWorld paired with GPT-6.3-Astra beat all compared diffusion and hybrid baselines on primary metrics\u2014and even outperformed Blender-guided diffusion.",
     "engagement": "Medium",
-    "raw_text": "Whoa, hold on—what if the future of physically accurate AI video isn't diffusion models at all, but literally Python code? So check this out: a new December 29 paper called PixelWorld from researchers across CUHK, ByteDance, Westlake, Zhejiang, and Nvidia flips video generation completely upside down. Instead of dreaming up blurry pixels directly, an LLM writes and executes Python code that calculates the scene dynamics and outputs raw RGB video frames straight up—zero external physics engines, zero 3D renderers, and zero diffusion models! Here's the wild part: they tested this training-free 'pixel programming' setup across 9 physical and embodied benchmarks with 14 different LLM backbones. When they hooked it up to GPT-6.3-Astra, PixelWorld beat every single compared diffusion and hybrid baseline on primary metrics across all nine benchmarks—and even topped Blender and Blender-guided diffusion in controlled matchups! Look, diffusion still rules photorealistic cinema, obviously, but when we need physics that doesn't hallucinate gravity, I think writing worlds directly in code is a seriously smart shift.",
+    "raw_text": "Whoa, hold on\u2014what if the future of physically accurate AI video isn't diffusion models at all, but literally Python code? So check this out: a new December 29 paper called PixelWorld from researchers across CUHK, ByteDance, Westlake, Zhejiang, and Nvidia flips video generation completely upside down. Instead of dreaming up blurry pixels directly, an LLM writes and executes Python code that calculates the scene dynamics and outputs raw RGB video frames straight up\u2014zero external physics engines, zero 3D renderers, and zero diffusion models! Here's the wild part: they tested this training-free 'pixel programming' setup across 9 physical and embodied benchmarks with 14 different LLM backbones. When they hooked it up to GPT-6.3-Astra, PixelWorld beat every single compared diffusion and hybrid baseline on primary metrics across all nine benchmarks\u2014and even topped Blender and Blender-guided diffusion in controlled matchups! Look, diffusion still rules photorealistic cinema, obviously, but when we need physics that doesn't hallucinate gravity, I think writing worlds directly in code is a seriously smart shift.",
     "id": "fl5ljzdblq8p",
     "category": "AI",
     "companies": [
@@ -271,16 +297,18 @@
       "Zhen Liu",
       "Yandong Wen"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/fl5ljzdblq8p.png",
+    "image_prompt": "Futuristic newsroom hero image: a luminous pixel-art world map and floating RGB frames as a glowing Python code stream animates into raw video render grids; split-screen of \u201cdiffusion-like\u201d haze fading, replaced by crisp frames; neon blue/teal lighting, cinematic depth, realistic high-tech atmosphere."
   },
   {
     "date": "2026-12-29",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
-    "title": "Why Long-Thinking AI Loses 24 Points on Big Prompts — And the 0.23% Cache Fix!",
-    "summary": "Researchers from Tsinghua University and Nanyang Technological University published 'Think Long, Read Once' (arXiv:2612.46915) on December 29, 2026, showing that freezing a reasoning model's KV cache after prefill causes multi-hop accuracy to fall 10.4 to 24.0 percentage points as candidate fact pools grow from 60 to 1,000–2,000 items. Equal-length controls proved distractor count—not raw length—drove stale rows to absorb over 56% of attention, while sparsely refreshing just ~0.23% of referenced cache rows repaired 86.6% of misreads with zero net cache growth.",
+    "title": "Why Long-Thinking AI Loses 24 Points on Big Prompts \u2014 And the 0.23% Cache Fix!",
+    "summary": "Researchers from Tsinghua University and Nanyang Technological University published 'Think Long, Read Once' (arXiv:2612.46915) on December 29, 2026, showing that freezing a reasoning model's KV cache after prefill causes multi-hop accuracy to fall 10.4 to 24.0 percentage points as candidate fact pools grow from 60 to 1,000\u20132,000 items. Equal-length controls proved distractor count\u2014not raw length\u2014drove stale rows to absorb over 56% of attention, while sparsely refreshing just ~0.23% of referenced cache rows repaired 86.6% of misreads with zero net cache growth.",
     "engagement": "Medium",
-    "raw_text": "If you've ever wondered why a fancy reasoning AI suddenly forgets one tiny fact buried in a huge prompt, this paper just nailed the exact bug. So check this out—researchers at Tsinghua and NTU dropped 'Think Long, Read Once' on December 29, pointing out that long chain-of-thought models freeze their input KV cache after prefill. Basically, they read the prompt once before they even know which facts matter! When you scale candidate facts from 60 up to 2,000, multi-hop accuracy craters by 10.4 to 24 percentage points. Here's the wild part: it's not even raw context length breaking the model—equal-length controls proved distractor count is the real villain, with stale background rows soaking up over 56 percent of attention. And their fix is brilliantly tiny: do a sparse mid-trace key-and-value refresh on roughly 0.23 percent of cache rows that the model actually mentions while reasoning. That repaired 86.6 percent of misreads with zero net cache growth. Honestly, we're going to see this baked straight into inference engines fast.",
+    "raw_text": "If you've ever wondered why a fancy reasoning AI suddenly forgets one tiny fact buried in a huge prompt, this paper just nailed the exact bug. So check this out\u2014researchers at Tsinghua and NTU dropped 'Think Long, Read Once' on December 29, pointing out that long chain-of-thought models freeze their input KV cache after prefill. Basically, they read the prompt once before they even know which facts matter! When you scale candidate facts from 60 up to 2,000, multi-hop accuracy craters by 10.4 to 24 percentage points. Here's the wild part: it's not even raw context length breaking the model\u2014equal-length controls proved distractor count is the real villain, with stale background rows soaking up over 56 percent of attention. And their fix is brilliantly tiny: do a sparse mid-trace key-and-value refresh on roughly 0.23 percent of cache rows that the model actually mentions while reasoning. That repaired 86.6 percent of misreads with zero net cache growth. Honestly, we're going to see this baked straight into inference engines fast.",
     "id": "vs9htm7hpudd",
     "category": "AI",
     "companies": [
@@ -292,16 +320,18 @@
       "Zhirui Fang",
       "Xiu Li"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/vs9htm7hpudd.png",
+    "image_prompt": "Futuristic newsroom-style scene: an elegant AI brain made of glowing matrix nodes, overlaid with translucent cache \u201cmemory rows.\u201d A split-screen shows \u201cstable\u201d vs \u201cdegraded\u201d multi-hop reasoning, with attention beams dimming and stale rows lighting up. Small corrective sparks refresh 0.23%. Dark blue, cinematic lighting."
   },
   {
     "date": "2026-12-28",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
     "title": "Can AI Agents Rewrite Model Weights Without Gradients? New Audit Checks the Hype!",
-    "summary": "A December 28, 2026 audit (arXiv:2612.44245) by Zhejiang University, ShanghaiTech University, and MaxLoop AI evaluated weight-space programming—LLM agents directly editing model weights without backpropagation. Researchers found a viral claim jumping Qwen3.5-0.8B MATH-500 scores from 7.8% to 51.1% mostly fixed truncation and repetition bugs (retrying the unedited model hit 50.0%), whereas GPT-6.3 genuinely achieved 95.6% mean gated compliance across five unprompted rules by editing roughly 1,000 weights in an 800M-parameter model.",
+    "summary": "A December 28, 2026 audit (arXiv:2612.44245) by Zhejiang University, ShanghaiTech University, and MaxLoop AI evaluated weight-space programming\u2014LLM agents directly editing model weights without backpropagation. Researchers found a viral claim jumping Qwen3.5-0.8B MATH-500 scores from 7.8% to 51.1% mostly fixed truncation and repetition bugs (retrying the unedited model hit 50.0%), whereas GPT-6.3 genuinely achieved 95.6% mean gated compliance across five unprompted rules by editing roughly 1,000 weights in an 800M-parameter model.",
     "engagement": "Medium",
-    "raw_text": "I love a good hype-check paper, and this new audit on AI agents rewriting model weights is pure gold. So check this out—late last week everyone was buzzing about weight-space programming, where coding agents edit a neural network's weights directly with zero gradients or training runs. There was even a viral claim that an agent boosted Qwen3.5-0.8B on MATH-500 from 7.8 percent straight up to 51.1 percent! Here's the wild part when researchers from Zhejiang, ShanghaiTech, and MaxLoop AI actually audited it: that crazy math jump was mostly just fixing truncation and repetition bugs. Simply retrying truncated outputs on the untouched model already hit 50 percent. Wait—don't write the idea off yet, because it genuinely crushes targeted patching! GPT-6.3 edited roughly 1,000 weights inside an 800-million-parameter model to hit 95.6 percent compliance on five unprompted rules, even beating prompting and LoRA, while older GPT-5.6 totally flopped. Honestly, think of agentic weight editing as hot-fixing production bugs between training runs—not magic free intelligence.",
+    "raw_text": "I love a good hype-check paper, and this new audit on AI agents rewriting model weights is pure gold. So check this out\u2014late last week everyone was buzzing about weight-space programming, where coding agents edit a neural network's weights directly with zero gradients or training runs. There was even a viral claim that an agent boosted Qwen3.5-0.8B on MATH-500 from 7.8 percent straight up to 51.1 percent! Here's the wild part when researchers from Zhejiang, ShanghaiTech, and MaxLoop AI actually audited it: that crazy math jump was mostly just fixing truncation and repetition bugs. Simply retrying truncated outputs on the untouched model already hit 50 percent. Wait\u2014don't write the idea off yet, because it genuinely crushes targeted patching! GPT-6.3 edited roughly 1,000 weights inside an 800-million-parameter model to hit 95.6 percent compliance on five unprompted rules, even beating prompting and LoRA, while older GPT-5.6 totally flopped. Honestly, think of agentic weight editing as hot-fixing production bugs between training runs\u2014not magic free intelligence.",
     "id": "fpkij0d2g4zz",
     "category": "AI",
     "companies": [
@@ -315,16 +345,18 @@
       "Mingshuai Chen",
       "Tiancheng Zhao"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/fpkij0d2g4zz.png",
+    "image_prompt": "Futuristic tech newsroom scene: a glowing neural network \u201cweight-space\u201d grid hovering above a circuit board, split into two panels showing \u201chype\u201d vs \u201caudit\u201d via color contrast. Subtle audit magnifying glass beams, holographic sliders marking ~1,000 edited weights, moody blue/teal lighting, photoreal, high detail, no text."
   },
   {
     "date": "2026-12-28",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
     "title": "Shanghai Innovation Institute Open-Sources GWM-Elysium-v1: 720p World Model With Audio!",
-    "summary": "The Shanghai Innovation Institute's SII-OpenGWM Elysium team open-sourced GWM-Elysium-v1 (arXiv:2612.45408), combining an Omni Planner and causal streaming renderer on top of MiniMax-H3 (Ref2VA) via a 16.6 GB LoRA adapter and decoder. Using 4 causal denoising steps per 17-frame chunk, the model streams up to 1344×768 (720p) video at 24 fps with synchronized 32 kHz stereo audio across seven unified tasks, releasing inference code under Apache 2.0 and weights under the MiniMax-H3 Community License.",
+    "summary": "The Shanghai Innovation Institute's SII-OpenGWM Elysium team open-sourced GWM-Elysium-v1 (arXiv:2612.45408), combining an Omni Planner and causal streaming renderer on top of MiniMax-H3 (Ref2VA) via a 16.6 GB LoRA adapter and decoder. Using 4 causal denoising steps per 17-frame chunk, the model streams up to 1344\u00d7768 (720p) video at 24 fps with synchronized 32 kHz stereo audio across seven unified tasks, releasing inference code under Apache 2.0 and weights under the MiniMax-H3 Community License.",
     "engagement": "Medium",
-    "raw_text": "If you're into open-source world models, bookmark GWM-Elysium-v1 right now. So check this out—the SII-OpenGWM team at the Shanghai Innovation Institute just released a streaming omni world model that pumps out up to 720p video—specifically 1344 by 768—at 24 frames per second with synchronized 32 kilohertz stereo audio! Here's the cool technical hook: instead of starting from scratch, they built an Omni Planner and causal streaming renderer on top of MiniMax-H3 using a compact 16.6-gigabyte LoRA adapter and decoder, using boundary-aligned distillation to keep mid-stream chunk transitions seamless in just four denoising steps per 17-frame chunk. And it doesn't just do text-to-video—it packs seven unified tasks into one architecture, from live video editing and conversational avatars to reference-guided generation and spatial streaming. Inference code is Apache 2.0, while the weights sit under the MiniMax-H3 Community License on Hugging Face and GitHub. Honestly, we're steadily getting closer to real-time, interactive audiovisual worlds you can actually run and tweak on your own stack.",
+    "raw_text": "If you're into open-source world models, bookmark GWM-Elysium-v1 right now. So check this out\u2014the SII-OpenGWM team at the Shanghai Innovation Institute just released a streaming omni world model that pumps out up to 720p video\u2014specifically 1344 by 768\u2014at 24 frames per second with synchronized 32 kilohertz stereo audio! Here's the cool technical hook: instead of starting from scratch, they built an Omni Planner and causal streaming renderer on top of MiniMax-H3 using a compact 16.6-gigabyte LoRA adapter and decoder, using boundary-aligned distillation to keep mid-stream chunk transitions seamless in just four denoising steps per 17-frame chunk. And it doesn't just do text-to-video\u2014it packs seven unified tasks into one architecture, from live video editing and conversational avatars to reference-guided generation and spatial streaming. Inference code is Apache 2.0, while the weights sit under the MiniMax-H3 Community License on Hugging Face and GitHub. Honestly, we're steadily getting closer to real-time, interactive audiovisual worlds you can actually run and tweak on your own stack.",
     "id": "ekvbq69osekr",
     "category": "AI",
     "companies": [
@@ -333,16 +365,18 @@
       "GitHub"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/ekvbq69osekr.png",
+    "image_prompt": "Realistic news photo style: Shanghai skyline at dusk, neon reflections on the Huangpu River, sleek tech ambience. In foreground, a holographic city map and streaming video/audio waveforms emanate from a glowing GPU server rack, scientists in lab coats observing, cinematic lighting, high detail, natural colors, sharp focus."
   },
   {
     "date": "2026-12-30",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
     "title": "NAVER's HyperCLOVA X OMNI Hits 88.3% Live Web-Agent Success for Under Half a Cent!",
-    "summary": "NAVER Cloud published its HyperCLOVA X OMNI technical report (arXiv:2612.43893) detailing a hybrid state-space and attention MoE multimodal agent equipped with a 637M vision encoder and 842M audio encoder trained on 236,000+ hours of speech. In vision-based testing on K-OnlineWebArena (692 tasks across 24 live Korean websites), it scored 88.3% task completion at roughly $0.0046 per task—close to GPT-6.1 Terra's 92.2%—alongside an Edge Decisions variant running 3–4x faster for drones and robots.",
+    "summary": "NAVER Cloud published its HyperCLOVA X OMNI technical report (arXiv:2612.43893) detailing a hybrid state-space and attention MoE multimodal agent equipped with a 637M vision encoder and 842M audio encoder trained on 236,000+ hours of speech. In vision-based testing on K-OnlineWebArena (692 tasks across 24 live Korean websites), it scored 88.3% task completion at roughly $0.0046 per task\u2014close to GPT-6.1 Terra's 92.2%\u2014alongside an Edge Decisions variant running 3\u20134x faster for drones and robots.",
     "engagement": "Medium",
-    "raw_text": "Everybody talks about expensive frontier models doing browser automation—meanwhile, Korea's NAVER just quietly made live web agents dirt cheap. So check this out: NAVER Cloud dropped the technical report for HyperCLOVA X OMNI on arXiv, showing off a hybrid state-space and attention Mixture-of-Experts agent with a 637-million-parameter vision encoder and an 842-million-parameter audio encoder trained on over 236,000 hours of speech. Here's the wild part: on K-OnlineWebArena—that's 692 real tasks across 24 live Korean websites—it nailed an 88.3 percent success rate purely through vision, trailing GPT-6.1 Terra's 92.2 percent by just a few points. And the estimated cost? Less than half a penny per task—0.46 US cents! They even revealed a stripped-down Edge Decisions variant that runs three to four times faster to output spatial coordinates for drones and industrial robots. It's rolling out internally across NAVER services and NAVER Cloud without public open weights yet, but honestly, sub-cent web agents completely change the unit-economics conversation for enterprise automation.",
+    "raw_text": "Everybody talks about expensive frontier models doing browser automation\u2014meanwhile, Korea's NAVER just quietly made live web agents dirt cheap. So check this out: NAVER Cloud dropped the technical report for HyperCLOVA X OMNI on arXiv, showing off a hybrid state-space and attention Mixture-of-Experts agent with a 637-million-parameter vision encoder and an 842-million-parameter audio encoder trained on over 236,000 hours of speech. Here's the wild part: on K-OnlineWebArena\u2014that's 692 real tasks across 24 live Korean websites\u2014it nailed an 88.3 percent success rate purely through vision, trailing GPT-6.1 Terra's 92.2 percent by just a few points. And the estimated cost? Less than half a penny per task\u20140.46 US cents! They even revealed a stripped-down Edge Decisions variant that runs three to four times faster to output spatial coordinates for drones and industrial robots. It's rolling out internally across NAVER services and NAVER Cloud without public open weights yet, but honestly, sub-cent web agents completely change the unit-economics conversation for enterprise automation.",
     "id": "vb1s3cpa7bap",
     "category": "AI",
     "companies": [
@@ -350,7 +384,9 @@
       "NAVER"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/vb1s3cpa7bap.png",
+    "image_prompt": "Photoreal news photo: sleek AI data-center at night, glowing server racks and holographic multimodal streams (vision + audio waveforms), robotic drone/robot silhouette near a translucent agent \u201cnetwork\u201d diagram, journalists-style shallow depth of field, vivid blue/teal lighting, cinematic realism, high detail, no text."
   },
   {
     "date": "2026-12-29",
@@ -359,7 +395,7 @@
     "title": "FDA Approves Smart Spinal Cord Implant That Tracks Daily Activity Automatically!",
     "summary": "The U.S. FDA approved BIOTRONIK Neuro's Prospera RM+ spinal cord stimulator on December 29, 2026, making it the first and only SCS system capable of automatic, objective daily physical activity tracking without external wearables or manual patient logging. Using an integrated 3-axis accelerometer, the implant records total active minutes and moderate-or-higher intensity time and transmits trends securely via the Prospera remote monitoring platform ahead of a limited early-2027 commercial rollout.",
     "engagement": "Medium",
-    "raw_text": "Here's a genuinely cool piece of medical hardware news that deserves way more attention than it's getting. So check this out—the U.S. FDA just approved BIOTRONIK Neuro's Prospera RM+ spinal cord stimulator on December 29, and it's the first implantable pain-relief device of its kind that tracks your daily physical activity completely automatically. Before now, if a doctor wanted to know whether a chronic-pain implant was actually helping a patient walk more and move around between visits, they had to rely on patient diaries or strapping on extra fitness trackers. Prospera RM+ fixes that by baking a 3-axis accelerometer straight inside the implant itself. It measures total active minutes per day plus moderate-or-higher intensity movement, then sends those objective numbers securely to clinicians through the remote monitoring platform. A limited commercial rollout starts in early 2027. Honestly, I love seeing implants move past blind therapy toward real, passive feedback loops—because better data means doctors can actually dial pain relief to real-life mobility.",
+    "raw_text": "Here's a genuinely cool piece of medical hardware news that deserves way more attention than it's getting. So check this out\u2014the U.S. FDA just approved BIOTRONIK Neuro's Prospera RM+ spinal cord stimulator on December 29, and it's the first implantable pain-relief device of its kind that tracks your daily physical activity completely automatically. Before now, if a doctor wanted to know whether a chronic-pain implant was actually helping a patient walk more and move around between visits, they had to rely on patient diaries or strapping on extra fitness trackers. Prospera RM+ fixes that by baking a 3-axis accelerometer straight inside the implant itself. It measures total active minutes per day plus moderate-or-higher intensity movement, then sends those objective numbers securely to clinicians through the remote monitoring platform. A limited commercial rollout starts in early 2027. Honestly, I love seeing implants move past blind therapy toward real, passive feedback loops\u2014because better data means doctors can actually dial pain relief to real-life mobility.",
     "id": "q1lcqn85wv0s",
     "category": "Science",
     "companies": [
@@ -367,7 +403,9 @@
       "U.S. Food and Drug Administration"
     ],
     "people": [],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/q1lcqn85wv0s.png",
+    "image_prompt": "Realistic high-tech news image: close-up of a modern implantable spinal cord stimulator device beside a subtle spine silhouette and soft medical HUD glow. In the background, calm clinic lighting, abstract motion trails suggesting daily activity tracking. Secure, futuristic mood, high-detail, photorealistic, no text."
   },
   {
     "date": "2026-12-29",
@@ -376,7 +414,7 @@
     "title": "Entrust Reportedly Pays ~$250M for PlainID to Police Rogue AI Agents!",
     "summary": "Identity-security firm Entrust announced on December 29, 2026, the acquisition of Israeli-founded authorization startup PlainID (founded 2014) to build an 'agentic trust layer' enforcing Zero Standing Privileges for humans, machines, and autonomous AI agents. While financial terms were undisclosed, industry reports estimate the deal at roughly $250 million, bringing PlainID's ~100 employees and sub-millisecond Policy-Based Access Control engine under Entrust's cryptographic identity stack.",
     "engagement": "Low",
-    "raw_text": "This isn't a flashy consumer gadget launch, but if you work in enterprise security, keep an eye on this acquisition. So check this out—identity-security veteran Entrust just announced it's acquiring Israeli-founded startup PlainID, with industry reports putting the undisclosed price tag around 250 million dollars. Why does a legacy identity giant buy a 100-person policy startup right at the end of 2026? Two words: AI agents. PlainID specializes in sub-millisecond runtime authorization and Policy-Based Access Control—processing billions of permission checks a day to enforce Zero Standing Privileges. By bolting that straight onto Entrust's cryptographic verification stack, they're pitching an 'agentic trust layer' that controls exactly what autonomous software agents can touch in real time. Honestly, it makes total corporate sense. Right now enterprises are genuinely terrified of giving AI agents broad admin keys that stay open forever, and we've already seen surveys showing how many production agents operate without human approval—so expect plenty more M&A deals around runtime agent permissions throughout 2027.",
+    "raw_text": "This isn't a flashy consumer gadget launch, but if you work in enterprise security, keep an eye on this acquisition. So check this out\u2014identity-security veteran Entrust just announced it's acquiring Israeli-founded startup PlainID, with industry reports putting the undisclosed price tag around 250 million dollars. Why does a legacy identity giant buy a 100-person policy startup right at the end of 2026? Two words: AI agents. PlainID specializes in sub-millisecond runtime authorization and Policy-Based Access Control\u2014processing billions of permission checks a day to enforce Zero Standing Privileges. By bolting that straight onto Entrust's cryptographic verification stack, they're pitching an 'agentic trust layer' that controls exactly what autonomous software agents can touch in real time. Honestly, it makes total corporate sense. Right now enterprises are genuinely terrified of giving AI agents broad admin keys that stay open forever, and we've already seen surveys showing how many production agents operate without human approval\u2014so expect plenty more M&A deals around runtime agent permissions throughout 2027.",
     "id": "j6sxrh4re58u",
     "category": "Business",
     "companies": [
@@ -387,16 +425,18 @@
       "Oren Ohayon Harel",
       "Gal Helemski"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/j6sxrh4re58u.png",
+    "image_prompt": "Futuristic newsroom photo-illustration: cryptographic identity web linking humans, devices, and autonomous AI agents with glowing access-control gates; subtle Israeli-tech and corporate merger motifs; sleek dark-blue palette, high realism, dramatic lighting, shallow depth of field, no text."
   },
   {
     "date": "2026-12-29",
     "source_file": "December 31 Tech News Briefing",
     "page": 1,
-    "title": "PhysicsWallah Moves to Buy 65.85% of SmartSchool — Entering 6,000+ Classrooms!",
-    "summary": "PhysicsWallah's board approved a definitive agreement on December 29, 2026, to acquire up to 65.85% of Noida-based SmartSchool Education Limited across six tranches through FY32 at an approximate ₹169 crore enterprise valuation, starting with up to 25.85% for ₹43.72 crore plus a ₹100 crore Axis Bank corporate guarantee. SmartSchool generated ₹151.96 crore in FY26 revenue and ₹15.82 crore in profit across 6,000+ schools and over 1 million students.",
+    "title": "PhysicsWallah Moves to Buy 65.85% of SmartSchool \u2014 Entering 6,000+ Classrooms!",
+    "summary": "PhysicsWallah's board approved a definitive agreement on December 29, 2026, to acquire up to 65.85% of Noida-based SmartSchool Education Limited across six tranches through FY32 at an approximate \u20b9169 crore enterprise valuation, starting with up to 25.85% for \u20b943.72 crore plus a \u20b9100 crore Axis Bank corporate guarantee. SmartSchool generated \u20b9151.96 crore in FY26 revenue and \u20b915.82 crore in profit across 6,000+ schools and over 1 million students.",
     "engagement": "Medium",
-    "raw_text": "Indian edtech has had a wild rollercoaster few years, so seeing PhysicsWallah make a profitable, calculated acquisition is pretty interesting! So check this out—according to a December 29 BSE filing, PhysicsWallah's board approved buying up to 65.85 percent of Noida-based SmartSchool Education across six tranches through FY32, valuing the company around 169 crore rupees. Tranche one locks in up to 25.85 percent for 43.72 crore rupees in cash within three months, backed by a corporate guarantee up to 100 crore rupees with Axis Bank, while the rest ties directly to profit multiples. Here's the smart part: SmartSchool isn't burning cash—it posted 151.96 crore rupees in FY26 revenue and 15.82 crore in profit, already plugged into over 6,000 schools and more than a million students with interactive panels, LMS, ERP, and multilingual video libraries. Honestly, I think this gives Alakh Pandey, Prateek Maheshwari, and the PhysicsWallah team a direct K-12 pipeline to drop their AI tools into real classrooms years before competitive exam season even begins.",
+    "raw_text": "Indian edtech has had a wild rollercoaster few years, so seeing PhysicsWallah make a profitable, calculated acquisition is pretty interesting! So check this out\u2014according to a December 29 BSE filing, PhysicsWallah's board approved buying up to 65.85 percent of Noida-based SmartSchool Education across six tranches through FY32, valuing the company around 169 crore rupees. Tranche one locks in up to 25.85 percent for 43.72 crore rupees in cash within three months, backed by a corporate guarantee up to 100 crore rupees with Axis Bank, while the rest ties directly to profit multiples. Here's the smart part: SmartSchool isn't burning cash\u2014it posted 151.96 crore rupees in FY26 revenue and 15.82 crore in profit, already plugged into over 6,000 schools and more than a million students with interactive panels, LMS, ERP, and multilingual video libraries. Honestly, I think this gives Alakh Pandey, Prateek Maheshwari, and the PhysicsWallah team a direct K-12 pipeline to drop their AI tools into real classrooms years before competitive exam season even begins.",
     "id": "rcu2liqytujr",
     "category": "Business",
     "companies": [
@@ -408,6 +448,8 @@
       "Alakh Pandey",
       "Prateek Maheshwari"
     ],
-    "created_at": "2026-12-30T23:05:00+05:30"
+    "created_at": "2026-12-30T23:05:00+05:30",
+    "image_url": "images/31_12_26/rcu2liqytujr.png",
+    "image_prompt": "Realistic high-quality news photo: Indian education scene\u2014classroom with bright students, teacher silhouette, large glowing board, subtle corporate skyline in background, modern fintech/cloud motif, cinematic lighting, depth of field, conveying school expansion and acquisition, no text."
   }
 ]
