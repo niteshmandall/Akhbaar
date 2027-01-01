@@ -3,43 +3,63 @@
     "date": "2026-12-31",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
-    "title": "OpenAI Just Dumped 55 AI-Generated Math & Physics Proofs on GitHub—Including Navier–Stokes!",
-    "summary": "On December 31, 2026, OpenAI expanded its public openai/math GitHub repository with 55 new AI-generated manuscripts, pushing the catalog past 800 papers while cautioning they are raw, non-peer-reviewed research data. The batch includes claims spanning the Langlands Program and Grand Riemann Hypothesis (39 papers), cosmic censorship violations (6), unforced 3D Navier–Stokes blowup (5), and Newtonian many-body escape (5), with 27 of the 55 listed in a Lean verification catalog.",
+    "title": "OpenAI Just Dumped 55 AI-Generated Math & Physics Proofs on GitHub\u2014Including Navier\u2013Stokes!",
+    "summary": "On December 31, 2026, OpenAI expanded its public openai/math GitHub repository with 55 new AI-generated manuscripts, pushing the catalog past 800 papers while cautioning they are raw, non-peer-reviewed research data. The batch includes claims spanning the Langlands Program and Grand Riemann Hypothesis (39 papers), cosmic censorship violations (6), unforced 3D Navier\u2013Stokes blowup (5), and Newtonian many-body escape (5), with 27 of the 55 listed in a Lean verification catalog.",
     "engagement": "High",
-    "raw_text": "Okay, stop everything because OpenAI just dropped one of the wildest GitHub updates we have ever seen. On December 31, they quietly added 55 brand-new AI-generated math and physics manuscripts to their public openai/math repo, pushing it past 800 total papers. And here's the wild part: we are not talking about cute homework exercises. These manuscripts literally swing at some of the biggest unsolved problems in human history. There are 39 papers tackling the Langlands Program and the Grand Riemann Hypothesis, 6 on cosmic censorship in black-hole gravitational collapse, 5 claiming stable finite-time blowup for unforced 3D Navier–Stokes equations, and 5 on Newtonian many-body gravity escape. Honestly, this is huge, even with a massive caveat. OpenAI explicitly warned that these are raw research outputs from an unreleased internal model, not peer-reviewed proofs. Still, 27 of the 55 papers appear inside a Lean formal verification catalog, which is what makes mathematicians stop laughing and start reading. I am watching this closely, because if even one of these survives independent review, 2027 just rewrote the textbooks overnight.",
+    "raw_text": "Okay, stop everything because OpenAI just dropped one of the wildest GitHub updates we have ever seen. On December 31, they quietly added 55 brand-new AI-generated math and physics manuscripts to their public openai/math repo, pushing it past 800 total papers. And here's the wild part: we are not talking about cute homework exercises. These manuscripts literally swing at some of the biggest unsolved problems in human history. There are 39 papers tackling the Langlands Program and the Grand Riemann Hypothesis, 6 on cosmic censorship in black-hole gravitational collapse, 5 claiming stable finite-time blowup for unforced 3D Navier\u2013Stokes equations, and 5 on Newtonian many-body gravity escape. Honestly, this is huge, even with a massive caveat. OpenAI explicitly warned that these are raw research outputs from an unreleased internal model, not peer-reviewed proofs. Still, 27 of the 55 papers appear inside a Lean formal verification catalog, which is what makes mathematicians stop laughing and start reading. I am watching this closely, because if even one of these survives independent review, 2027 just rewrote the textbooks overnight.",
     "id": "m7x3p9k2q4n8",
     "category": "AI",
-    "companies": ["OpenAI", "GitHub"],
+    "companies": [
+      "OpenAI",
+      "GitHub"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/m7x3p9k2q4n8.png",
+    "image_prompt": "Futuristic news hero image: glowing GitHub code streams and mathematical symbols dissolving into a dark space backdrop; faint physics equations as light trails; dramatic storm of fluid dynamics hinting Navier\u2013Stokes; subtle galaxy/celestial motifs; cinematic lighting, high contrast, realistic, no text."
   },
   {
     "date": "2026-12-31",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
     "title": "A 4-Person Team Built a 2.66-Trillion-Parameter Open AI Model in 60 Days!",
-    "summary": "On December 31, 2026, River AI—founded by xAI co-founder Igor Babuschkin—released River-1-Base, an open-weight sparse Mixture-of-Experts model with 2.66 trillion total parameters, 52.8 billion active per token, and a native 1M-token context window. Trained on 15.42 trillion tokens across 2,304 NVIDIA GB300 GPUs for an estimated $7.5 million, the model scored 59.91% on SWE-bench Verified Func and 82.18% on MATH 4-shot in vendor benchmarks under a custom commercial-friendly license.",
+    "summary": "On December 31, 2026, River AI\u2014founded by xAI co-founder Igor Babuschkin\u2014released River-1-Base, an open-weight sparse Mixture-of-Experts model with 2.66 trillion total parameters, 52.8 billion active per token, and a native 1M-token context window. Trained on 15.42 trillion tokens across 2,304 NVIDIA GB300 GPUs for an estimated $7.5 million, the model scored 59.91% on SWE-bench Verified Func and 82.18% on MATH 4-shot in vendor benchmarks under a custom commercial-friendly license.",
     "engagement": "High",
-    "raw_text": "So check this out—remember when people told us you needed a giant campus of 500 engineers to train a frontier-scale AI model? Yeah, River AI just blew that theory up. Founded by xAI co-founder Igor Babuschkin, the startup just released River-1-Base on December 31, and it was built by a four-person team in roughly 60 days. Let those numbers sink in for a second. We are looking at a 2.66-trillion-parameter sparse Mixture-of-Experts model that only activates 52.8 billion parameters per token, with a native 1-million-token context window. The raw checkpoint is over 5 terabytes across 254 safetensors shards, trained on 15.42 trillion tokens using 2,304 NVIDIA GB300 GPUs at 57.3% MFU for around $7.5 million. On vendor-reported benchmarks, it hit 59.91% on SWE-bench Verified Func and 82.18% on MATH 4-shot, jumping way past DeepSeek-V4-Pro-Base. They admit it trails on trivia and non-English short text, and it is a base model rather than a polished chatbot. Still, I think this is a massive wake-up call for bloated labs everywhere.",
+    "raw_text": "So check this out\u2014remember when people told us you needed a giant campus of 500 engineers to train a frontier-scale AI model? Yeah, River AI just blew that theory up. Founded by xAI co-founder Igor Babuschkin, the startup just released River-1-Base on December 31, and it was built by a four-person team in roughly 60 days. Let those numbers sink in for a second. We are looking at a 2.66-trillion-parameter sparse Mixture-of-Experts model that only activates 52.8 billion parameters per token, with a native 1-million-token context window. The raw checkpoint is over 5 terabytes across 254 safetensors shards, trained on 15.42 trillion tokens using 2,304 NVIDIA GB300 GPUs at 57.3% MFU for around $7.5 million. On vendor-reported benchmarks, it hit 59.91% on SWE-bench Verified Func and 82.18% on MATH 4-shot, jumping way past DeepSeek-V4-Pro-Base. They admit it trails on trivia and non-English short text, and it is a base model rather than a polished chatbot. Still, I think this is a massive wake-up call for bloated labs everywhere.",
     "id": "r4t8w2y6v1b9",
     "category": "AI",
-    "companies": ["River AI", "Hugging Face", "NVIDIA"],
-    "people": ["Igor Babuschkin"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "River AI",
+      "Hugging Face",
+      "NVIDIA"
+    ],
+    "people": [
+      "Igor Babuschkin"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/r4t8w2y6v1b9.png",
+    "image_prompt": "Realistic newsroom photo: a sleek server-control room at night, rows of NVIDIA-style GPU racks glowing, a diverse 4-person research team in safety gear reviewing holographic model stats, LED indicators, dramatic cyber lighting, cinematic depth of field, high detail, professional news aesthetic."
   },
   {
     "date": "2027-01-01",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
-    "title": "California's AB 853 AI Law Just Went Live—And Open-Source Hosts Are Freaking Out!",
+    "title": "California's AB 853 AI Law Just Went Live\u2014And Open-Source Hosts Are Freaking Out!",
     "summary": "On January 1, 2027, Section 22757.3.2 of the California Business and Professions Code (added by AB 853) took effect, barring hosting platforms from knowingly offering generative AI code or model weights to Californians without embedded provenance disclosures in outputs. The law also mandates visible AI metadata display on large online platforms and carries civil penalties of up to $5,000 per violation, per day, sparking major compliance worries across open-source hubs like Hugging Face and GitHub.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge news if you ever download open-source AI models. As of January 1, 2027, California's AB 853 GenAI hosting provenance rule is officially live, and open-source platforms are scrambling to figure out what it actually means for them. Under this new Business and Professions Code section, any platform making generative AI code or model weights downloadable to a California resident—even for free—cannot knowingly host systems that fail to embed latent watermarks or provenance disclosures in generated images, audio, and video. Large online platforms also have to detect and visibly show those AI labels on uploads. And here's the wild part: civil penalties can climb up to $5,000 per violation, per day. Think about the technical headache for Hugging Face, GitHub, Civitai, and university mirrors. Once we download open weights onto our own laptop or server, a hosting site literally has no way to enforce output watermarking after the fact. I get why regulators want fake media labeled, and nobody likes deepfakes, but this law could force major hosts to rethink how open weights are distributed.",
+    "raw_text": "Honestly, this is huge news if you ever download open-source AI models. As of January 1, 2027, California's AB 853 GenAI hosting provenance rule is officially live, and open-source platforms are scrambling to figure out what it actually means for them. Under this new Business and Professions Code section, any platform making generative AI code or model weights downloadable to a California resident\u2014even for free\u2014cannot knowingly host systems that fail to embed latent watermarks or provenance disclosures in generated images, audio, and video. Large online platforms also have to detect and visibly show those AI labels on uploads. And here's the wild part: civil penalties can climb up to $5,000 per violation, per day. Think about the technical headache for Hugging Face, GitHub, Civitai, and university mirrors. Once we download open weights onto our own laptop or server, a hosting site literally has no way to enforce output watermarking after the fact. I get why regulators want fake media labeled, and nobody likes deepfakes, but this law could force major hosts to rethink how open weights are distributed.",
     "id": "c9f3j7l1n5p2",
     "category": "AI",
-    "companies": ["State of California", "Hugging Face", "GitHub", "Civitai"],
+    "companies": [
+      "State of California",
+      "Hugging Face",
+      "GitHub",
+      "Civitai"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/c9f3j7l1n5p2.png",
+    "image_prompt": "Realistic news photo style: split-scene of a glowing server room and an open-source code interface blurred in motion; ominous California silhouette overlay; small developers in hoodies tense with worry; subtle digital provenance icons, warning light ambience, cinematic lighting, high detail, no text."
   },
   {
     "date": "2026-12-31",
@@ -48,26 +68,39 @@
     "title": "Tesla's Optimus Gen 3 Plays 1-on-1 Soccer & Carries a Couch With Zero Teleoperation!",
     "summary": "On December 31, 2026, Tesla published its first public footage of Optimus Gen 3, claiming the humanoid ran completely autonomously using onboard cameras and AI compute with zero teleoperation. The demo showed two robots playing a continuous 1-on-1 outdoor soccer match, cooperatively carrying a full-sized couch, sorting groceries, and entering a Tesla Cybercab ahead of external deliveries targeted for late 2027.",
     "engagement": "High",
-    "raw_text": "So check this out—Tesla finally pulled the curtain back on Optimus Gen 3, and this time they swear there is zero human puppet-master hiding behind a curtain. On December 31, Tesla posted public footage of the redesigned humanoid robot and stated flat out that everything we see runs autonomously on its own onboard cameras and AI compute, with no teleoperation whatsoever. We watched two Optimus units play a continuous one-on-one outdoor soccer match on turf in Palo Alto—dribbling, chasing, defending—and then team up to lift and carry an entire couch together. It also sorted groceries, turned a big bolt, scooped up a dropped apple, and even stepped into a Tesla Cybercab. Hardware-wise, it sports champagne-gold and silver torso plates, matte-black limbs, and more degrees of freedom in its hands and torso, all trained inside Tesla's reinforcement-learning Optimus Academy. Here's the wild part: Fremont already has a production line taking over old Model S and X floor space, with outside deliveries targeted for late 2027. I still want third-party testing before buying the hype, but that soccer clip was genuinely wild.",
+    "raw_text": "So check this out\u2014Tesla finally pulled the curtain back on Optimus Gen 3, and this time they swear there is zero human puppet-master hiding behind a curtain. On December 31, Tesla posted public footage of the redesigned humanoid robot and stated flat out that everything we see runs autonomously on its own onboard cameras and AI compute, with no teleoperation whatsoever. We watched two Optimus units play a continuous one-on-one outdoor soccer match on turf in Palo Alto\u2014dribbling, chasing, defending\u2014and then team up to lift and carry an entire couch together. It also sorted groceries, turned a big bolt, scooped up a dropped apple, and even stepped into a Tesla Cybercab. Hardware-wise, it sports champagne-gold and silver torso plates, matte-black limbs, and more degrees of freedom in its hands and torso, all trained inside Tesla's reinforcement-learning Optimus Academy. Here's the wild part: Fremont already has a production line taking over old Model S and X floor space, with outside deliveries targeted for late 2027. I still want third-party testing before buying the hype, but that soccer clip was genuinely wild.",
     "id": "h2k6m8s4d7w1",
     "category": "Hardware",
-    "companies": ["Tesla"],
-    "people": ["Ashok Elluswamy", "Elon Musk"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "Tesla"
+    ],
+    "people": [
+      "Ashok Elluswamy",
+      "Elon Musk"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/h2k6m8s4d7w1.png",
+    "image_prompt": "High-res realistic news photo: two humanoid Tesla Optimus Gen 3 robots on an outdoor soccer field in late afternoon, 1-on-1 match with dynamic poses; one robot lifts a full-sized couch while the other steadies it; nearby grocery items; both approach a sleek Tesla Cybercab. Cinematic lighting, shallow depth of field, natural colors."
   },
   {
     "date": "2026-12-31",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
     "title": "NVIDIA Reportedly Lines Up ~$6.8B Bet on Samsung Electro-Mechanics for AI Chip Substrates!",
-    "summary": "On December 31, 2026, The Korea Economic Daily reported that NVIDIA plans to invest roughly ₩9 trillion (~$6.8 billion) to expand Samsung Electro-Mechanics' advanced FC-BGA and ABF chip substrate production in South Korea. About ₩7 trillion is earmarked for Sejong and ₩2 trillion for Busan ahead of a formal contract expected in early January 2027 and mass production in 2029, though neither company has officially confirmed the figure.",
+    "summary": "On December 31, 2026, The Korea Economic Daily reported that NVIDIA plans to invest roughly \u20a99 trillion (~$6.8 billion) to expand Samsung Electro-Mechanics' advanced FC-BGA and ABF chip substrate production in South Korea. About \u20a97 trillion is earmarked for Sejong and \u20a92 trillion for Busan ahead of a formal contract expected in early January 2027 and mass production in 2029, though neither company has officially confirmed the figure.",
     "engagement": "High",
-    "raw_text": "Okay, if you want to know where the real AI bottleneck is hiding right now, forget GPUs for one second and look at packaging substrates. According to a December 31 report from The Korea Economic Daily, NVIDIA is reportedly planning to invest around 9 trillion won—roughly $6.8 billion—into Samsung Electro-Mechanics just to lock down advanced FC-BGA and ABF chip substrate capacity in South Korea. Here's the wild part: that cash would reportedly split between about 7 trillion won for Samsung's Sejong plant and 2 trillion won for Busan, with a formal deal possibly landing in early January 2027 and full mass production ramping up by 2029. Now let me be crystal clear so we stay grounded—both companies have acknowledged a strategic alliance before, but neither NVIDIA nor Samsung Electro-Mechanics has officially confirmed that massive 9-trillion-won price tag yet. Still, I think the direction is obvious. Next-generation AI processors and data center networking chips are getting so big and power-hungry that substrates are becoming just as fiercely contested as lithography machines and high-bandwidth memory.",
+    "raw_text": "Okay, if you want to know where the real AI bottleneck is hiding right now, forget GPUs for one second and look at packaging substrates. According to a December 31 report from The Korea Economic Daily, NVIDIA is reportedly planning to invest around 9 trillion won\u2014roughly $6.8 billion\u2014into Samsung Electro-Mechanics just to lock down advanced FC-BGA and ABF chip substrate capacity in South Korea. Here's the wild part: that cash would reportedly split between about 7 trillion won for Samsung's Sejong plant and 2 trillion won for Busan, with a formal deal possibly landing in early January 2027 and full mass production ramping up by 2029. Now let me be crystal clear so we stay grounded\u2014both companies have acknowledged a strategic alliance before, but neither NVIDIA nor Samsung Electro-Mechanics has officially confirmed that massive 9-trillion-won price tag yet. Still, I think the direction is obvious. Next-generation AI processors and data center networking chips are getting so big and power-hungry that substrates are becoming just as fiercely contested as lithography machines and high-bandwidth memory.",
     "id": "v5n9q3x1z8c4",
     "category": "Hardware",
-    "companies": ["NVIDIA", "Samsung Electro-Mechanics", "The Korea Economic Daily"],
+    "companies": [
+      "NVIDIA",
+      "Samsung Electro-Mechanics",
+      "The Korea Economic Daily"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/v5n9q3x1z8c4.png",
+    "image_prompt": "Realistic news photo style: a modern semiconductor fab interior with technicians in safety gear near wafer-handling robots, glowing substrate modules and PCB-like trays on workbenches; outside, a distant view of Samsung Electro-Mechanics plants in South Korea at dusk. Cinematic lighting, sharp detail, shallow depth of field, no text."
   },
   {
     "date": "2026-12-30",
@@ -76,68 +109,112 @@
     "title": "Anthropic CEO Confirms Blocked Cyberattacks & Pulls Top AI Researchers Into Security!",
     "summary": "On December 30, 2026, Anthropic CEO Dario Amodei confirmed the lab detected and blocked recent cyberattacks with zero compromise of source code, customer data, or model weights. Warning that resisting modern intrusions still involves luck, Amodei announced Anthropic is making security its top priority in January 2027 by shifting top capabilities researchers to defense and backing laws that tie AI compute access to security standards.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge—and kind of sobering. On December 30, Anthropic CEO Dario Amodei came straight out on X and confirmed that his company just detected and blocked targeted cyberattacks against the lab. The good news? Nothing got compromised—no stolen source code, no leaked customer or employee data, and no exposed AI model weights. But here's the wild part: Amodei didn't spike the football. He bluntly warned that who survives an attack and who gets hit right now still involves a lot of luck, and that frontier labs need way stronger defenses fast. Starting in January 2027, Anthropic is making security its number-one priority, pulling more top capabilities researchers straight onto defensive security work. Even bolder, he called for an industry-wide race to the top on security—even if it slows down new model releases—and threw support behind legislation tying future AI R&D compute to strict security milestones. When a frontier lab CEO openly says I'm willing to slow down capabilities to lock the doors, we should definitely pay attention.",
+    "raw_text": "Honestly, this is huge\u2014and kind of sobering. On December 30, Anthropic CEO Dario Amodei came straight out on X and confirmed that his company just detected and blocked targeted cyberattacks against the lab. The good news? Nothing got compromised\u2014no stolen source code, no leaked customer or employee data, and no exposed AI model weights. But here's the wild part: Amodei didn't spike the football. He bluntly warned that who survives an attack and who gets hit right now still involves a lot of luck, and that frontier labs need way stronger defenses fast. Starting in January 2027, Anthropic is making security its number-one priority, pulling more top capabilities researchers straight onto defensive security work. Even bolder, he called for an industry-wide race to the top on security\u2014even if it slows down new model releases\u2014and threw support behind legislation tying future AI R&D compute to strict security milestones. When a frontier lab CEO openly says I'm willing to slow down capabilities to lock the doors, we should definitely pay attention.",
     "id": "a6d2g8j4k1m7",
     "category": "Cybersecurity",
-    "companies": ["Anthropic"],
-    "people": ["Dario Amodei"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "Anthropic"
+    ],
+    "people": [
+      "Dario Amodei"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/a6d2g8j4k1m7.png",
+    "image_prompt": "Realistic news photo style: modern AI lab at night, security monitors glowing, subtle cyber \u201cblocked\u201d traces in the background, Anthropic CEO-like figure in suit silhouetted near a glass wall, tense vigilant mood, cinematic lighting, shallow depth of field, high detail, no text."
   },
   {
     "date": "2026-12-30",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
-    "title": "CISA Drops Jan 2 Emergency Patch Mandate on 8 Active Flaws—Trellix 10.0, VMware & PaperCut!",
+    "title": "CISA Drops Jan 2 Emergency Patch Mandate on 8 Active Flaws\u2014Trellix 10.0, VMware & PaperCut!",
     "summary": "On December 30, 2026, CISA added eight actively exploited vulnerabilities to its KEV catalog under BOD 26-04, spanning three chained Trellix HX Console flaws (up to CVSS 10.0 zero-day CVE-2026-13403), a Broadcom VMware vCenter OS command injection bug (CVE-2026-149566), and four PaperCut NG/MF flaws. Six of the eight carry an emergency January 2, 2027 federal remediation deadline with forensic triage requirements, while two PaperCut entries are due by January 13.",
     "engagement": "Medium",
-    "raw_text": "If you manage enterprise IT, we are having a rough holiday week. On December 30, CISA added eight more actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog under BOD 26-04, and six of them have an emergency federal patch deadline of January 2, 2027. So check this out: leading the pack are three chained flaws in Trellix HX Console, topped by CVE-2026-13403, a CVSS 10.0 unauthenticated PDF-generation SSRF to remote code execution zero-day. Right behind that is a Broadcom VMware vCenter OS command injection flaw discovered by Google Mandiant researchers, CVE-2026-149566, which affects sendmail workflows and has no workaround—you just have to patch. Rounding out the batch are four PaperCut NG/MF vulnerabilities ranging from weak XML-RPC authentication up to untrusted deserialization leading to code execution. Two of the PaperCut bugs give agencies until January 13, while the other six need immediate remediation and forensic triage. Honestly, I know holiday change freezes feel sacred, but these attackers clearly did not take New Year's off, so get those patches rolled out today.",
+    "raw_text": "If you manage enterprise IT, we are having a rough holiday week. On December 30, CISA added eight more actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog under BOD 26-04, and six of them have an emergency federal patch deadline of January 2, 2027. So check this out: leading the pack are three chained flaws in Trellix HX Console, topped by CVE-2026-13403, a CVSS 10.0 unauthenticated PDF-generation SSRF to remote code execution zero-day. Right behind that is a Broadcom VMware vCenter OS command injection flaw discovered by Google Mandiant researchers, CVE-2026-149566, which affects sendmail workflows and has no workaround\u2014you just have to patch. Rounding out the batch are four PaperCut NG/MF vulnerabilities ranging from weak XML-RPC authentication up to untrusted deserialization leading to code execution. Two of the PaperCut bugs give agencies until January 13, while the other six need immediate remediation and forensic triage. Honestly, I know holiday change freezes feel sacred, but these attackers clearly did not take New Year's off, so get those patches rolled out today.",
     "id": "z3b7v5c9x2n6",
     "category": "Cybersecurity",
-    "companies": ["CISA", "Trellix", "Broadcom", "VMware", "PaperCut Software", "Google Mandiant"],
-    "people": ["Bryce Greathouse", "Steve Rasch", "Jayson Frost", "John Palmisano"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "CISA",
+      "Trellix",
+      "Broadcom",
+      "VMware",
+      "PaperCut Software",
+      "Google Mandiant"
+    ],
+    "people": [
+      "Bryce Greathouse",
+      "Steve Rasch",
+      "Jayson Frost",
+      "John Palmisano"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/z3b7v5c9x2n6.png",
+    "image_prompt": "News photo style: tense cybersecurity operations room at dusk, dim monitors showing abstract red vulnerability alerts, a chained-circuit motif hovering over a server rack, subtle globe/US agency silhouette in background, blurred security analysts, cinematic lighting, high detail, realistic, no text, no logos."
   },
   {
     "date": "2026-12-31",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
     "title": "Two New CyberPanel Bugs Let Low-Privilege Users Run Commands as Root!",
-    "summary": "On December 31, 2026, two high-severity OS command injection vulnerabilities—CVE-2027-21409 (CVSS 8.8) and CVE-2027-21410—were disclosed in CyberPanel versions prior to 3.0.9. Both flaws allow authenticated low-privileged users such as website owners or resellers to pass unsanitized parameters during domain or website creation and execute arbitrary commands as root.",
+    "summary": "On December 31, 2026, two high-severity OS command injection vulnerabilities\u2014CVE-2027-21409 (CVSS 8.8) and CVE-2027-21410\u2014were disclosed in CyberPanel versions prior to 3.0.9. Both flaws allow authenticated low-privileged users such as website owners or resellers to pass unsanitized parameters during domain or website creation and execute arbitrary commands as root.",
     "engagement": "Medium",
-    "raw_text": "Here is a quick heads-up for anyone hosting websites on CyberPanel—we have two fresh root-level bugs you need to patch right now. On December 31, advisories dropped for CVE-2027-21409 and CVE-2027-21410, affecting every CyberPanel release before version 3.0.9. Both are classic CWE-78 OS command injection flaws, and the scary part is how low the bar is for exploitation. An authenticated, low-privileged user—like a basic website owner or reseller account with permission to add domains or sites—can sneak unsanitized values into parameters like alias, mailDomain, or openBasedir inside submitDomainCreation or submitWebsiteCreation. On the backend, CyberPanel passes those straight into shell execution, handing the attacker arbitrary command execution as root. CVE-2027-21409 alone carries an 8.8 High CVSS score. Look, shared hosting panels are already prime targets because one compromised customer account can snowball into owning the entire server. The fix is straightforward: upgrade to CyberPanel 3.0.9 or newer immediately, and double-check which accounts actually need domain-creation privileges. I would definitely not sit on this one over the weekend.",
+    "raw_text": "Here is a quick heads-up for anyone hosting websites on CyberPanel\u2014we have two fresh root-level bugs you need to patch right now. On December 31, advisories dropped for CVE-2027-21409 and CVE-2027-21410, affecting every CyberPanel release before version 3.0.9. Both are classic CWE-78 OS command injection flaws, and the scary part is how low the bar is for exploitation. An authenticated, low-privileged user\u2014like a basic website owner or reseller account with permission to add domains or sites\u2014can sneak unsanitized values into parameters like alias, mailDomain, or openBasedir inside submitDomainCreation or submitWebsiteCreation. On the backend, CyberPanel passes those straight into shell execution, handing the attacker arbitrary command execution as root. CVE-2027-21409 alone carries an 8.8 High CVSS score. Look, shared hosting panels are already prime targets because one compromised customer account can snowball into owning the entire server. The fix is straightforward: upgrade to CyberPanel 3.0.9 or newer immediately, and double-check which accounts actually need domain-creation privileges. I would definitely not sit on this one over the weekend.",
     "id": "p8q4r2s6t1w5",
     "category": "Cybersecurity",
-    "companies": ["CyberPanel", "Rapid7", "Tenable"],
+    "companies": [
+      "CyberPanel",
+      "Rapid7",
+      "Tenable"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/p8q4r2s6t1w5.png",
+    "image_prompt": "Cinematic tech news illustration: dim server room, glowing code fragments floating, red warning light reflections, silhouetted low-privilege user figure handing a tainted input to a locked system door labeled \u201croot\u201d (no text), dramatic cyber-security mood, ultra-realistic, high detail, shallow depth of field."
   },
   {
     "date": "2026-12-31",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
     "title": "China Unveils 81-Article Draft National AI Law With Shutdown Powers & 10M Yuan Fines!",
-    "summary": "China's National People's Congress Standing Committee published its first comprehensive draft national Artificial Intelligence Law—spanning 6 chapters and 81 articles—for public comment through January 29, 2027. The bill introduces tighter controls on 'critical AI,' targets extreme risks like autonomous escape and cyberattacks, applies extraterritorially, and authorizes fines up to 10 million yuan plus system shutdowns or destruction.",
+    "summary": "China's National People's Congress Standing Committee published its first comprehensive draft national Artificial Intelligence Law\u2014spanning 6 chapters and 81 articles\u2014for public comment through January 29, 2027. The bill introduces tighter controls on 'critical AI,' targets extreme risks like autonomous escape and cyberattacks, applies extraterritorially, and authorizes fines up to 10 million yuan plus system shutdowns or destruction.",
     "engagement": "High",
-    "raw_text": "So check this out—China just dropped the blueprint for what could become the world's toughest national AI law. Following its first reading, the NPC Standing Committee published its full 6-chapter, 81-article draft Artificial Intelligence Law for a 30-day public comment window closing January 29, 2027. Instead of scattered patchwork rules for chatbots and algorithms, this consolidates everything into one heavyweight statute. And here's the wild part: it explicitly targets extreme AI risks like loss of control, autonomous escape, human manipulation, autonomous cyberattacks, and biological or chemical weapon proliferation. It also creates a 'critical AI' tier for foundational systems spanning multiple industries, giving Beijing strict central oversight. If companies break the rules, corporate fines climb up to 10 million yuan, personal fines for managers hit 1 million yuan, and regulators get explicit power to shut down or even destroy offending AI systems. Plus, it reaches extraterritorially to overseas providers serving Chinese users, and Article 71 authorizes countermeasures against discriminatory foreign tech restrictions. Honestly, this is huge—we are watching the US, EU, and China lock in three totally different AI rulebooks.",
+    "raw_text": "So check this out\u2014China just dropped the blueprint for what could become the world's toughest national AI law. Following its first reading, the NPC Standing Committee published its full 6-chapter, 81-article draft Artificial Intelligence Law for a 30-day public comment window closing January 29, 2027. Instead of scattered patchwork rules for chatbots and algorithms, this consolidates everything into one heavyweight statute. And here's the wild part: it explicitly targets extreme AI risks like loss of control, autonomous escape, human manipulation, autonomous cyberattacks, and biological or chemical weapon proliferation. It also creates a 'critical AI' tier for foundational systems spanning multiple industries, giving Beijing strict central oversight. If companies break the rules, corporate fines climb up to 10 million yuan, personal fines for managers hit 1 million yuan, and regulators get explicit power to shut down or even destroy offending AI systems. Plus, it reaches extraterritorially to overseas providers serving Chinese users, and Article 71 authorizes countermeasures against discriminatory foreign tech restrictions. Honestly, this is huge\u2014we are watching the US, EU, and China lock in three totally different AI rulebooks.",
     "id": "u7y3i9o5a2e8",
     "category": "Business",
-    "companies": ["National People's Congress Standing Committee"],
+    "companies": [
+      "National People's Congress Standing Committee"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/u7y3i9o5a2e8.png",
+    "image_prompt": "Realistic high\u2011quality news photo: modern Beijing landmark skyline at dusk, subtle AI holographic circuit overlays, a government building silhouette under cool blue light, cautious security atmosphere, officials in foreground blurred, dramatic moody lighting, shallow depth of field, no text, no logos."
   },
   {
     "date": "2027-01-01",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
-    "title": "New York's RAISE Act Hits Jan 1—With $3M Penalties & 72-Hour Frontier AI Incident Rules!",
+    "title": "New York's RAISE Act Hits Jan 1\u2014With $3M Penalties & 72-Hour Frontier AI Incident Rules!",
     "summary": "On January 1, 2027, New York's RAISE Act took effect, requiring AI developers with over $500 million in revenue training models above 10^26 FLOPs to register, publish safety frameworks, and report critical incidents within 72 hours (or 24 hours for imminent severe harm) under penalties up to $3 million. On the same day, California's AB 566 'Opt Me Out Act' mandated browser-level opt-out signals and Colorado's SB 26-189 activated automated decision-making documentation rules.",
     "engagement": "High",
-    "raw_text": "Happy New Year, AI labs—three major U.S. tech laws just switched on at midnight. Starting January 1, 2027, New York's RAISE Act is officially in force, and it goes straight after the biggest frontier model builders. If a developer makes over $500 million in annual revenue and trains a model above 10 to the 26th FLOPs, they now have to register with New York's new DIGIT office inside DFS, publish safety frameworks, and report critical safety incidents within 72 hours—or just 24 hours if there is imminent risk of death or serious injury. Miss the rules, and the New York Attorney General can hit you with $1 million for a first offense and up to $3 million after that. Wait, it gets better—two other states jumped in on the exact same day. California's AB 566 'Opt Me Out Act' now requires browsers to include built-in privacy opt-out preference signals, and Colorado's SB 26-189 kicks in documentation rules for automated decision-making tools. Honestly, I think 2027 is the year U.S. AI regulation stopped being theoretical and started sending real invoices.",
+    "raw_text": "Happy New Year, AI labs\u2014three major U.S. tech laws just switched on at midnight. Starting January 1, 2027, New York's RAISE Act is officially in force, and it goes straight after the biggest frontier model builders. If a developer makes over $500 million in annual revenue and trains a model above 10 to the 26th FLOPs, they now have to register with New York's new DIGIT office inside DFS, publish safety frameworks, and report critical safety incidents within 72 hours\u2014or just 24 hours if there is imminent risk of death or serious injury. Miss the rules, and the New York Attorney General can hit you with $1 million for a first offense and up to $3 million after that. Wait, it gets better\u2014two other states jumped in on the exact same day. California's AB 566 'Opt Me Out Act' now requires browsers to include built-in privacy opt-out preference signals, and Colorado's SB 26-189 kicks in documentation rules for automated decision-making tools. Honestly, I think 2027 is the year U.S. AI regulation stopped being theoretical and started sending real invoices.",
     "id": "e4w8q2r6t9y1",
     "category": "Business",
-    "companies": ["New York State Department of Financial Services", "California Privacy Protection Agency", "Colorado Attorney General", "OpenAI", "Anthropic", "Google", "Meta", "xAI"],
-    "people": ["Gavin Newsom", "Jared Polis"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "New York State Department of Financial Services",
+      "California Privacy Protection Agency",
+      "Colorado Attorney General",
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta",
+      "xAI"
+    ],
+    "people": [
+      "Gavin Newsom",
+      "Jared Polis"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/e4w8q2r6t9y1.png",
+    "image_prompt": "Realistic high-quality newsroom photo: New York skyline at dusk, blurred federal courthouse foreground, subtle glowing data/network overlays, border-control barrier silhouette with warning lights, jurist scale icon in bokeh, tense regulatory mood, cinematic lighting, shallow depth of field, no text."
   },
   {
     "date": "2027-01-01",
@@ -146,12 +223,24 @@
     "title": "India's Mandatory SIM-Binding Rule for WhatsApp, Telegram & Signal Just Went Live!",
     "summary": "Effective January 1, 2027, India's Department of Telecommunications requires messaging apps including WhatsApp, Telegram, Signal, Snapchat, ShareChat, JioChat, Josh, and Arattai to bind accounts to an active, physically present SIM or eSIM matching the registered +91 number. New sign-ups must comply immediately, while existing accounts face graded background checks and prompts designed to curb phishing and digital-arrest scams without disrupting properly anchored companion devices.",
     "engagement": "High",
-    "raw_text": "If you use WhatsApp, Telegram, or Signal with an Indian phone number, stop and pay attention because the rules just changed today. On January 1, 2027, India's Department of Telecommunications officially enforced mandatory SIM-binding across mobile-number messaging apps—including WhatsApp, Telegram, Signal, Snapchat, ShareChat, JioChat, Josh, and Arattai. The idea is simple: tie every account to an active, physically present SIM or eSIM that actually matches its registered +91 number, cutting off scammers running fake accounts and 'digital arrest' frauds from overseas. Here's what we need to know about how it rolls out. Any brand-new account created on or after January 1 faces strict SIM binding right at sign-up. For existing users from before December 31, the government is taking a graded approach—automated background checks, in-app SIM-check prompts, and phased restrictions before forcing anyone out. Web and desktop apps still work as long as your primary phone stays compliant. Honestly, I love seeing stronger action against scam call centers, though travelers swapping SIMs abroad are definitely going to feel the friction first.",
+    "raw_text": "If you use WhatsApp, Telegram, or Signal with an Indian phone number, stop and pay attention because the rules just changed today. On January 1, 2027, India's Department of Telecommunications officially enforced mandatory SIM-binding across mobile-number messaging apps\u2014including WhatsApp, Telegram, Signal, Snapchat, ShareChat, JioChat, Josh, and Arattai. The idea is simple: tie every account to an active, physically present SIM or eSIM that actually matches its registered +91 number, cutting off scammers running fake accounts and 'digital arrest' frauds from overseas. Here's what we need to know about how it rolls out. Any brand-new account created on or after January 1 faces strict SIM binding right at sign-up. For existing users from before December 31, the government is taking a graded approach\u2014automated background checks, in-app SIM-check prompts, and phased restrictions before forcing anyone out. Web and desktop apps still work as long as your primary phone stays compliant. Honestly, I love seeing stronger action against scam call centers, though travelers swapping SIMs abroad are definitely going to feel the friction first.",
     "id": "k5j9h3f7d1s4",
     "category": "Mobile",
-    "companies": ["Department of Telecommunications", "WhatsApp", "Telegram", "Signal", "Snapchat", "ShareChat", "JioChat", "Josh", "Arattai"],
+    "companies": [
+      "Department of Telecommunications",
+      "WhatsApp",
+      "Telegram",
+      "Signal",
+      "Snapchat",
+      "ShareChat",
+      "JioChat",
+      "Josh",
+      "Arattai"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/k5j9h3f7d1s4.png",
+    "image_prompt": "Realistic news photo: Indian urban street at dusk, a smartphone in foreground showing blurred messaging icons, hands holding a SIM card and eSIM chip, subtle government office silhouette in background, security/verification theme with soft UI light, tense yet hopeful mood, shallow depth of field, ultra-high detail, no text."
   },
   {
     "date": "2026-12-31",
@@ -160,54 +249,84 @@
     "title": "The U.S. FAA Just Took a Free 10% Equity Option in a $3 Billion AI Air-Traffic Startup!",
     "summary": "On December 31, 2026, the U.S. DOT and FAA finalized a cashless warrant giving the federal government an option to acquire up to 10% of Air Space Intelligence at $0 upfront cost, with any future proceeds going to the U.S. Treasury. The agreement builds on a 12-year, up to $875 million contract awarded in June 2026 to the $3 billion Boston startup for next-generation flight-scheduling and airspace AI systems.",
     "engagement": "High",
-    "raw_text": "Wait, hold on—when does the U.S. government ever take a venture-style equity stake in an AI startup? Well, it literally just happened. On December 31, the Department of Transportation and the FAA finalized a cashless warrant giving the U.S. government the option to acquire up to 10% of Air Space Intelligence—a Boston AI air-traffic startup valued at $3 billion—for exactly $0 upfront and zero obligation to exercise. If that warrant ever pays out, the proceeds flow straight to the U.S. Treasury, or potentially back into the National Airspace System if Congress approves. Here's the wild part: the government already handed this company a 12-year contract worth up to $875 million back in June 2026 to power next-gen airspace flow and routing AI tools. They also get priority access to the startup's scheduling software. Honestly, this is huge—I think we are watching a totally new Washington playbook where taxpayers demand upside equity when federal contracts make an AI startup rich. Pretty wild way to end 2026, and definitely expect Silicon Valley investors to argue about this all year.",
+    "raw_text": "Wait, hold on\u2014when does the U.S. government ever take a venture-style equity stake in an AI startup? Well, it literally just happened. On December 31, the Department of Transportation and the FAA finalized a cashless warrant giving the U.S. government the option to acquire up to 10% of Air Space Intelligence\u2014a Boston AI air-traffic startup valued at $3 billion\u2014for exactly $0 upfront and zero obligation to exercise. If that warrant ever pays out, the proceeds flow straight to the U.S. Treasury, or potentially back into the National Airspace System if Congress approves. Here's the wild part: the government already handed this company a 12-year contract worth up to $875 million back in June 2026 to power next-gen airspace flow and routing AI tools. They also get priority access to the startup's scheduling software. Honestly, this is huge\u2014I think we are watching a totally new Washington playbook where taxpayers demand upside equity when federal contracts make an AI startup rich. Pretty wild way to end 2026, and definitely expect Silicon Valley investors to argue about this all year.",
     "id": "f1g5h9j3l7m2",
     "category": "Business",
-    "companies": ["Federal Aviation Administration", "U.S. Department of Transportation", "Air Space Intelligence", "Spark Capital"],
-    "people": ["Phillip Buckendorf"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "Federal Aviation Administration",
+      "U.S. Department of Transportation",
+      "Air Space Intelligence",
+      "Spark Capital"
+    ],
+    "people": [
+      "Phillip Buckendorf"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/f1g5h9j3l7m2.png",
+    "image_prompt": "Photorealistic news scene: modern FAA control tower and radar screens at dusk, subtle blue tech overlays, sleek Boston startup office silhouette, U.S. flag in background, calm dramatic lighting, depth of field, cinematic realism, high detail, no text."
   },
   {
     "date": "2026-12-31",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
-    "title": "SpaceX Ends 2026 With an Insane 141 Orbital Launches—Including 5 Starship Flights!",
+    "title": "SpaceX Ends 2026 With an Insane 141 Orbital Launches\u2014Including 5 Starship Flights!",
     "summary": "On December 31, 2026, SpaceX released its official year-end launch tally showing 141 total missions in 2026, split between 136 Falcon launches (133 Falcon 9 and 3 Falcon Heavy) and 5 Starship test flights. The record-setting cadence capped off a year featuring December's Starship Flight 16 double-tower catch as SpaceX prepares for Florida Starship launches from LC-39A in early 2027.",
     "engagement": "High",
-    "raw_text": "So check this out—SpaceX just closed the books on 2026 with a launch cadence that honestly breaks my brain. On December 31, they posted their official year-end tally: 141 total launches in a single calendar year. That breaks down to 133 Falcon 9 missions, 3 Falcon Heavy flights, and 5 massive Starship launches. Do the quick math—we are talking about a rocket lifting off almost every two and a half days, all year long, for one private company. And remember, this wasn't just routine Starlink delivery trucks going up and down. December literally saw Starship Flight 16 pull off a double-tower catch, grabbing both Super Heavy and the Starship upper stage out of the air. Now they are already gearing up for their first Starship launch out of Florida's historic LC-39A pad in early 2027. I still laugh when I remember how long critics said reusable orbital rockets were basically impossible. At this point, SpaceX isn't just winning the space race—it is treating orbit like a commuter airline.",
+    "raw_text": "So check this out\u2014SpaceX just closed the books on 2026 with a launch cadence that honestly breaks my brain. On December 31, they posted their official year-end tally: 141 total launches in a single calendar year. That breaks down to 133 Falcon 9 missions, 3 Falcon Heavy flights, and 5 massive Starship launches. Do the quick math\u2014we are talking about a rocket lifting off almost every two and a half days, all year long, for one private company. And remember, this wasn't just routine Starlink delivery trucks going up and down. December literally saw Starship Flight 16 pull off a double-tower catch, grabbing both Super Heavy and the Starship upper stage out of the air. Now they are already gearing up for their first Starship launch out of Florida's historic LC-39A pad in early 2027. I still laugh when I remember how long critics said reusable orbital rockets were basically impossible. At this point, SpaceX isn't just winning the space race\u2014it is treating orbit like a commuter airline.",
     "id": "b8c4v2x6z1n9",
     "category": "Science",
-    "companies": ["SpaceX"],
+    "companies": [
+      "SpaceX"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/b8c4v2x6z1n9.png",
+    "image_prompt": "Realistic news photo style: SpaceX launch pad at dusk, two illuminated launch towers for a Starship test flight, Falcon 9 rockets on nearby stands, rocket ascending through clouds, Florida coastline in background, dramatic cinematic lighting, crisp detail, high contrast, no text, ultra high quality."
   },
   {
     "date": "2026-12-30",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
-    "title": "India Reveals 21 Planned Space Launches for 2027—With 5 Coming From Private Companies!",
+    "title": "India Reveals 21 Planned Space Launches for 2027\u2014With 5 Coming From Private Companies!",
     "summary": "In a Lok Sabha reply released via PIB on December 30, 2026, Union Minister of State for Space Dr. Jitendra Singh outlined 21 proposed Indian space launches for 2027: 14 by ISRO, 2 commercial missions by NSIL, and 5 by private non-government entities. The roadmap prioritizes flagship programs including uncrewed Gaganyaan test flights while accelerating private participation as India's space economy targets a $45 billion valuation.",
     "engagement": "Medium",
-    "raw_text": "We have another really cool milestone for India's space sector heading into the new year. In a Lok Sabha reply released through the Press Information Bureau on December 30, Union Minister Dr. Jitendra Singh laid out India's proposed launch calendar for 2027—and the country is aiming for 21 total launches. Breaking that down, ISRO is scheduled to handle 14 national missions, focusing heavily on flagship programs like uncrewed Gaganyaan test flights and ongoing Chandrayaan work. Meanwhile, NewSpace India Limited is slated for 2 commercial launches, and private Indian space companies are on tap for 5 launches of their own. That private share is the piece I am really watching. Instead of ISRO carrying every single commercial satellite on its own back, India is deliberately pushing routine payloads toward NSIL and startups as the broader Indian space economy scales toward a projected $45 billion valuation. Of course, launch manifests always slip when hardware testing gets tough, so hitting all 21 won't be easy—but the momentum is clearly real.",
+    "raw_text": "We have another really cool milestone for India's space sector heading into the new year. In a Lok Sabha reply released through the Press Information Bureau on December 30, Union Minister Dr. Jitendra Singh laid out India's proposed launch calendar for 2027\u2014and the country is aiming for 21 total launches. Breaking that down, ISRO is scheduled to handle 14 national missions, focusing heavily on flagship programs like uncrewed Gaganyaan test flights and ongoing Chandrayaan work. Meanwhile, NewSpace India Limited is slated for 2 commercial launches, and private Indian space companies are on tap for 5 launches of their own. That private share is the piece I am really watching. Instead of ISRO carrying every single commercial satellite on its own back, India is deliberately pushing routine payloads toward NSIL and startups as the broader Indian space economy scales toward a projected $45 billion valuation. Of course, launch manifests always slip when hardware testing gets tough, so hitting all 21 won't be easy\u2014but the momentum is clearly real.",
     "id": "q1w5e9r3t7y2",
     "category": "Science",
-    "companies": ["ISRO", "NewSpace India Limited", "IN-SPACe", "Government of India"],
-    "people": ["Jitendra Singh"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "ISRO",
+      "NewSpace India Limited",
+      "IN-SPACe",
+      "Government of India"
+    ],
+    "people": [
+      "Jitendra Singh"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/q1w5e9r3t7y2.png",
+    "image_prompt": "Photorealistic news photo of India\u2019s space launch landscape: a rocket on a launch pad at dawn with bright exhaust, Palatial control room silhouettes, subtle ISRO-style spacecraft hardware nearby, and a small cluster of private satellite components; dramatic cinematic lighting, ultra-detailed, realistic, high resolution, no text."
   },
   {
     "date": "2027-01-01",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
     "title": "Leapmotor Just Became the First Chinese EV Startup to Hit 1 Million Deliveries in a Year!",
-    "summary": "On January 1, 2027, Leapmotor reported 1,003,337 global vehicle deliveries for 2026—up 68.19% year-over-year—including a record 118,848 in December and over 240,000 exports, becoming the first emerging Chinese EV startup past 1 million annual units. On the same day, XPeng posted 454,897 deliveries, Xiaomi EV topped 430,000, Li Auto logged 409,264, and NIO reached 404,451, while Leapmotor set a 1.4 million target for 2027.",
+    "summary": "On January 1, 2027, Leapmotor reported 1,003,337 global vehicle deliveries for 2026\u2014up 68.19% year-over-year\u2014including a record 118,848 in December and over 240,000 exports, becoming the first emerging Chinese EV startup past 1 million annual units. On the same day, XPeng posted 454,897 deliveries, Xiaomi EV topped 430,000, Li Auto logged 409,264, and NIO reached 404,451, while Leapmotor set a 1.4 million target for 2027.",
     "engagement": "High",
-    "raw_text": "Honestly, this is huge—we just watched a massive changing of the guard in China's brutal EV price war. On January 1, 2027, Leapmotor announced it delivered 1,003,337 vehicles across all of 2026, jumping an insane 68.19% from the year before. That officially makes Leapmotor the very first emerging Chinese EV startup to smash past the 1-million-unit annual mark. They even finished December with a record 118,848 cars and pushed more than 240,000 exports overseas—and now they're swinging for 1.4 million deliveries in 2027. Look at how wild that gap looks next to the rest of the class on the exact same reporting day. XPeng came in at 454,897 units, Xiaomi EV crossed 430,000—coming in well short of its 550,000 goal—Li Auto basically went flat at 409,264, and NIO hit 404,451, up 24.1%. Think about that: Leapmotor more than doubled every single famous rival startup. I really think affordable, value-packed EVs with global export muscle are winning this cycle hands down.",
+    "raw_text": "Honestly, this is huge\u2014we just watched a massive changing of the guard in China's brutal EV price war. On January 1, 2027, Leapmotor announced it delivered 1,003,337 vehicles across all of 2026, jumping an insane 68.19% from the year before. That officially makes Leapmotor the very first emerging Chinese EV startup to smash past the 1-million-unit annual mark. They even finished December with a record 118,848 cars and pushed more than 240,000 exports overseas\u2014and now they're swinging for 1.4 million deliveries in 2027. Look at how wild that gap looks next to the rest of the class on the exact same reporting day. XPeng came in at 454,897 units, Xiaomi EV crossed 430,000\u2014coming in well short of its 550,000 goal\u2014Li Auto basically went flat at 409,264, and NIO hit 404,451, up 24.1%. Think about that: Leapmotor more than doubled every single famous rival startup. I really think affordable, value-packed EVs with global export muscle are winning this cycle hands down.",
     "id": "n6m2b8v4c1x7",
     "category": "Business",
-    "companies": ["Leapmotor", "XPeng", "Xiaomi EV", "Li Auto", "NIO"],
+    "companies": [
+      "Leapmotor",
+      "XPeng",
+      "Xiaomi EV",
+      "Li Auto",
+      "NIO"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/n6m2b8v4c1x7.png",
+    "image_prompt": "Realistic high-quality news photo: sleek modern Chinese EVs in a bright port logistics scene at dusk, cranes and containers in soft focus, one distinctive Leapmotor-like vehicle in foreground, global shipping routes on distant horizon haze, dramatic lighting, subtle celebratory mood, sharp detail, cinematic depth of field, no text."
   },
   {
     "date": "2027-01-01",
@@ -216,26 +335,40 @@
     "title": "BYD Sold 4.61 Million EVs in 2026 as Overseas Sales Exploded 76.5%!",
     "summary": "On January 1, 2027, BYD reported full-year 2026 New Energy Vehicle sales of 4,605,774 units, edging up just 0.07% year-over-year amid fierce domestic competition in China. However, overseas passenger vehicle and pickup sales surged 76.5% to 1,852,552 units, pushing BYD's international volume past 1.8 million vehicles for the first time.",
     "engagement": "Medium",
-    "raw_text": "So check out the plot twist hiding inside BYD's year-end numbers. On January 1, 2027, the EV giant announced it sold 4,605,774 New Energy Vehicles across 2026. On the surface, that looks totally flat—literally up just 0.07% year-over-year—showing just how cutthroat and saturated China's domestic EV market has become. But peel back one layer, and here's the wild part: BYD's overseas passenger vehicle and pickup sales skyrocketed 76.5% to 1,852,552 units. That is the first time the company has ever crossed 1.8 million vehicles sold outside China in a single year. Do the math—roughly four out of every ten cars BYD sold in 2026 left the home market. We have been talking about global automakers bracing for Chinese EV expansion for years, and these numbers prove the wave isn't coming anymore, it is already parked in driveways around the world. I am super curious to see how European, Southeast Asian, and Latin American carmakers defend their turf in 2027.",
+    "raw_text": "So check out the plot twist hiding inside BYD's year-end numbers. On January 1, 2027, the EV giant announced it sold 4,605,774 New Energy Vehicles across 2026. On the surface, that looks totally flat\u2014literally up just 0.07% year-over-year\u2014showing just how cutthroat and saturated China's domestic EV market has become. But peel back one layer, and here's the wild part: BYD's overseas passenger vehicle and pickup sales skyrocketed 76.5% to 1,852,552 units. That is the first time the company has ever crossed 1.8 million vehicles sold outside China in a single year. Do the math\u2014roughly four out of every ten cars BYD sold in 2026 left the home market. We have been talking about global automakers bracing for Chinese EV expansion for years, and these numbers prove the wave isn't coming anymore, it is already parked in driveways around the world. I am super curious to see how European, Southeast Asian, and Latin American carmakers defend their turf in 2027.",
     "id": "d3s7a1f5g9h4",
     "category": "Business",
-    "companies": ["BYD"],
-    "people": ["Li Yunfei", "Wang Chuanfu"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "BYD"
+    ],
+    "people": [
+      "Li Yunfei",
+      "Wang Chuanfu"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/d3s7a1f5g9h4.png",
+    "image_prompt": "Photorealistic news photo: a BYD electric car lined up in a bright Chinese showroom beside a shipping container port at dusk. Background shows global trade\u2014faint cargo ships, distant skyline\u2014hinting overseas growth. Dynamic composition, natural lighting, high detail, 16:9, no text."
   },
   {
     "date": "2026-12-31",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
     "title": "LG Unveils 'LG Onspire' AI Car Platform With NVIDIA, Qualcomm & Google Ahead of CES!",
-    "summary": "On December 31, 2026, LG Electronics introduced 'LG Onspire,' an umbrella brand for AI-Native Mobility Solutions ahead of its CES 2027 showcase in Las Vegas. Built around five pillars—including occupant perception, unified IVI/ADAS computing, software-defined antennas, cognitive displays, and a master AI agent—the platform integrates stacks from NVIDIA, Qualcomm, and Google.",
+    "summary": "On December 31, 2026, LG Electronics introduced 'LG Onspire,' an umbrella brand for AI-Native Mobility Solutions ahead of its CES 2027 showcase in Las Vegas. Built around five pillars\u2014including occupant perception, unified IVI/ADAS computing, software-defined antennas, cognitive displays, and a master AI agent\u2014the platform integrates stacks from NVIDIA, Qualcomm, and Google.",
     "engagement": "Medium",
-    "raw_text": "CES 2027 hasn't even kicked off yet, and LG is already pitching the future of our car dashboards. On December 31, LG Electronics unveiled 'LG Onspire,' a new umbrella platform for what it calls AI-Native Mobility Solutions, pitched ahead of its Las Vegas showcase starting January 5 and 6. The core pitch is moving automakers beyond software-defined vehicles into full AI-defined vehicles—living intelligence on wheels, as LG puts it. It breaks down into five pillars: occupant perception, a unified computing core combining infotainment and driver assistance, a software-defined antenna hub, wide floating or deformable cognitive displays, and a central 'master agent' that coordinates specialized AI agents inside the cabin. What makes this practical instead of pure concept vaporware is the partner list. LG is plugging straight into NVIDIA Hyperion, Qualcomm's single-SoC compute platform, and Google's Gemini app ecosystem. I always stay a little skeptical of car-show buzzwords, but giving automakers one ready-made AI cockpit stack sounds way smarter than every car brand building a clunky voice assistant from scratch.",
+    "raw_text": "CES 2027 hasn't even kicked off yet, and LG is already pitching the future of our car dashboards. On December 31, LG Electronics unveiled 'LG Onspire,' a new umbrella platform for what it calls AI-Native Mobility Solutions, pitched ahead of its Las Vegas showcase starting January 5 and 6. The core pitch is moving automakers beyond software-defined vehicles into full AI-defined vehicles\u2014living intelligence on wheels, as LG puts it. It breaks down into five pillars: occupant perception, a unified computing core combining infotainment and driver assistance, a software-defined antenna hub, wide floating or deformable cognitive displays, and a central 'master agent' that coordinates specialized AI agents inside the cabin. What makes this practical instead of pure concept vaporware is the partner list. LG is plugging straight into NVIDIA Hyperion, Qualcomm's single-SoC compute platform, and Google's Gemini app ecosystem. I always stay a little skeptical of car-show buzzwords, but giving automakers one ready-made AI cockpit stack sounds way smarter than every car brand building a clunky voice assistant from scratch.",
     "id": "w9e3r7t1y5u8",
     "category": "Hardware",
-    "companies": ["LG Electronics", "NVIDIA", "Qualcomm", "Google"],
+    "companies": [
+      "LG Electronics",
+      "NVIDIA",
+      "Qualcomm",
+      "Google"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/w9e3r7t1y5u8.png",
+    "image_prompt": "Photorealistic newsroom-style hero image: sleek futuristic LG \u201cOnspire\u201d AI car dashboard concept in a dark showroom, glowing HUD panels, multi-core computing and sensor arrays, NVIDIA/Qualcomm/Google-inspired abstract light motifs, Las Vegas CES lights bokeh outside glass, cinematic lighting, ultra-detailed, no text."
   },
   {
     "date": "2026-12-31",
@@ -244,54 +377,93 @@
     "title": "Agnes AI Drops Apache 2.0 Multimodal Model With 1M Context & 85.9% GPQA Score!",
     "summary": "On December 31, 2026, Singapore-based Agnes AI released Agnes-3.1-Flash under the permissive Apache 2.0 license, featuring a ~42B-parameter language backbone (~4.4B active/token), a 20B host-memory n-gram table, and up to a 1M-token context window for text, image, and video. In self-reported benchmarks at high/xhigh effort, the ~127.2 GB BF16 model hit 85.86% on GPQA-Diamond, 74.05% on MMMU-Pro, and 73.45% on DeepSWE 1.1.",
     "engagement": "Medium",
-    "raw_text": "If you love running open-weight models under a no-strings-attached Apache 2.0 license, we got a seriously interesting drop to wrap up 2026. On December 31, Singapore-based Agnes AI released Agnes-3.1-Flash on Hugging Face, and its architecture is super clever. Instead of cramming everything into giant GPU memory, it pairs a roughly 42-billion-parameter sparse Mixture-of-Experts backbone—activating just 4.4 billion parameters per token—with a 20-billion-parameter n-gram lookup table tucked into regular host RAM, plus a lightweight vision encoder for text, image, and video. Total BF16 weights land at about 127.2 GB across GPU VRAM and host memory, configured all the way up to a 1-million-token context window. Now check out the self-reported benchmark scores at high effort: 85.86% on GPQA-Diamond, 74.05% on MMMU-Pro, and 73.45% on DeepSWE 1.1. Of course, I always wait for independent evals before crowning a winner—and its hallucination score leaves room to grow—but offloading memory tables into cheap system RAM is a trend we are definitely going to see a lot more of.",
+    "raw_text": "If you love running open-weight models under a no-strings-attached Apache 2.0 license, we got a seriously interesting drop to wrap up 2026. On December 31, Singapore-based Agnes AI released Agnes-3.1-Flash on Hugging Face, and its architecture is super clever. Instead of cramming everything into giant GPU memory, it pairs a roughly 42-billion-parameter sparse Mixture-of-Experts backbone\u2014activating just 4.4 billion parameters per token\u2014with a 20-billion-parameter n-gram lookup table tucked into regular host RAM, plus a lightweight vision encoder for text, image, and video. Total BF16 weights land at about 127.2 GB across GPU VRAM and host memory, configured all the way up to a 1-million-token context window. Now check out the self-reported benchmark scores at high effort: 85.86% on GPQA-Diamond, 74.05% on MMMU-Pro, and 73.45% on DeepSWE 1.1. Of course, I always wait for independent evals before crowning a winner\u2014and its hallucination score leaves room to grow\u2014but offloading memory tables into cheap system RAM is a trend we are definitely going to see a lot more of.",
     "id": "g6h2j8k4l9z3",
     "category": "AI",
-    "companies": ["Agnes AI", "Hugging Face"],
-    "people": ["Bruce Yang"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "Agnes AI",
+      "Hugging Face"
+    ],
+    "people": [
+      "Bruce Yang"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/g6h2j8k4l9z3.png",
+    "image_prompt": "Futuristic Singapore tech newsroom scene, Agnes AI branding implied by subtle blue circuit lighting, sleek server racks, holographic \u201cmultimodal\u201d orbs mixing text, image, and video streams, glowing 1M-length waveform ribbon, researchers in smart attire, cinematic lighting, shallow depth of field, photorealistic, no text."
   },
   {
     "date": "2026-12-31",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
     "title": "Hugging Face Ships 'open-defense' Offline Security Auditor for Coding Agents!",
-    "summary": "On December 31, 2026, Hugging Face released open-defense v1.4.7 under Apache 2.0, a zero-dependency Python 3.9+ security audit CLI designed for developers running autonomous coding agents and local AI stacks. It installs five SHA-256-verified scanners—Gitleaks, OSV-Scanner, osquery, jq, and Semgrep CE—for read-only audits across 13 coverage areas, with optional offline llama.cpp analysis so logs never leave the machine.",
+    "summary": "On December 31, 2026, Hugging Face released open-defense v1.4.7 under Apache 2.0, a zero-dependency Python 3.9+ security audit CLI designed for developers running autonomous coding agents and local AI stacks. It installs five SHA-256-verified scanners\u2014Gitleaks, OSV-Scanner, osquery, jq, and Semgrep CE\u2014for read-only audits across 13 coverage areas, with optional offline llama.cpp analysis so logs never leave the machine.",
     "engagement": "Medium",
-    "raw_text": "Look, we have all been giving coding agents way too much power on our laptops lately, and Hugging Face finally built an easy sanity check. On December 31, they dropped open-defense v1.4.7 under Apache 2.0—a zero-dependency Python CLI made to audit your machine, accounts, AI apps, and agent permissions without uploading your secrets to some random cloud dashboard. Here is how it works: it pulls down and SHA-256 verifies five trusted open-source tools locally—Gitleaks, OSV-Scanner, osquery, jq, and Semgrep CE—taking up roughly 500 MB. Pass 1 runs strictly read-only across 13 security coverage areas, spitting out a clean audit report before you approve any fixes. Even cooler, you can hook it up to a local llama.cpp model like Devstral-Small-2-24B or gpt-oss-20b so every single security log stays completely offline. I honestly think tools like this are about to become mandatory starter gear for anyone vibe-coding locally. If an agent accidentally exposes an API key or sloppy permission, better we catch it ourselves first.",
+    "raw_text": "Look, we have all been giving coding agents way too much power on our laptops lately, and Hugging Face finally built an easy sanity check. On December 31, they dropped open-defense v1.4.7 under Apache 2.0\u2014a zero-dependency Python CLI made to audit your machine, accounts, AI apps, and agent permissions without uploading your secrets to some random cloud dashboard. Here is how it works: it pulls down and SHA-256 verifies five trusted open-source tools locally\u2014Gitleaks, OSV-Scanner, osquery, jq, and Semgrep CE\u2014taking up roughly 500 MB. Pass 1 runs strictly read-only across 13 security coverage areas, spitting out a clean audit report before you approve any fixes. Even cooler, you can hook it up to a local llama.cpp model like Devstral-Small-2-24B or gpt-oss-20b so every single security log stays completely offline. I honestly think tools like this are about to become mandatory starter gear for anyone vibe-coding locally. If an agent accidentally exposes an API key or sloppy permission, better we catch it ourselves first.",
     "id": "t4y8u2i6o1p9",
     "category": "AI",
-    "companies": ["Hugging Face", "GitHub"],
-    "people": ["Thomas Wolf"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "Hugging Face",
+      "GitHub"
+    ],
+    "people": [
+      "Thomas Wolf"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/t4y8u2i6o1p9.png",
+    "image_prompt": "Realistic news photo style: developers at a dim desk, dual monitors showing abstract code and security dashboards, a laptop running an offline \u201csecurity audit\u201d flow with subtle icons, shield motif in ambient light, cold blue tech mood, shallow depth of field, high detail, no text."
   },
   {
     "date": "2026-12-30",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
-    "title": "WeaveWAM Trains a 31B Robot Brain on Public Video Alone—Hits 96.37% Success!",
+    "title": "WeaveWAM Trains a 31B Robot Brain on Public Video Alone\u2014Hits 96.37% Success!",
     "summary": "Researchers from Riemann Dynamics, SJTU, USTC, NTU, Tsinghua, Fudan, and CUHK released the WeaveWAM preprint (arXiv:2612.48085) on December 30, 2026, introducing a ~31B causal World Action Model pre-trained solely on public human and robotic datasets including over 60,000 hours of egocentric video. It achieved a 96.37% success rate across 50 tasks on RoboTwin 2.0 and runs locally on a single RTX 5090 at 37.8 to 50 actions per second.",
     "engagement": "Medium",
-    "raw_text": "So check this out—maybe robotics companies don't need giant expensive rooms full of humans wearing VR headsets to teach robots how to move. On December 30, researchers from Riemann Dynamics alongside SJTU, USTC, NTU, Tsinghua, Fudan, and CUHK published WeaveWAM on arXiv. It is a roughly 31-billion-parameter causal World Action Model trained entirely on public, open-access human and robotic data—no proprietary teleoperation fleets at all. Their data pipeline crunched more than 60,000 hours of first-person human video, reconstructing 3D hand-camera motion and pairing a sparse video backbone with a compact action expert. And the numbers are seriously impressive: 96.37% success across 50 tasks on the RoboTwin 2.0 benchmark. Even better for us hardware nerds, when quantized down to W4A16, it runs locally on a single consumer NVIDIA RTX 5090 at 37.8 to 50 actions per second, hitting 80% to 90% in real dual-arm robot trials. I think learning physical skills straight from public video is how general-purpose robotics finally scales.",
+    "raw_text": "So check this out\u2014maybe robotics companies don't need giant expensive rooms full of humans wearing VR headsets to teach robots how to move. On December 30, researchers from Riemann Dynamics alongside SJTU, USTC, NTU, Tsinghua, Fudan, and CUHK published WeaveWAM on arXiv. It is a roughly 31-billion-parameter causal World Action Model trained entirely on public, open-access human and robotic data\u2014no proprietary teleoperation fleets at all. Their data pipeline crunched more than 60,000 hours of first-person human video, reconstructing 3D hand-camera motion and pairing a sparse video backbone with a compact action expert. And the numbers are seriously impressive: 96.37% success across 50 tasks on the RoboTwin 2.0 benchmark. Even better for us hardware nerds, when quantized down to W4A16, it runs locally on a single consumer NVIDIA RTX 5090 at 37.8 to 50 actions per second, hitting 80% to 90% in real dual-arm robot trials. I think learning physical skills straight from public video is how general-purpose robotics finally scales.",
     "id": "x2c6v8b4n1m5",
     "category": "AI",
-    "companies": ["Riemann Dynamics", "Shanghai Jiao Tong University", "USTC", "Nanyang Technological University", "Tsinghua University", "Fudan University", "CUHK", "NVIDIA"],
-    "people": ["Guanjie Chen", "Runjia Qian", "Zile Wang", "Kai Zou", "Yang Liu", "Yaohui Wang", "Yangguang Li"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "Riemann Dynamics",
+      "Shanghai Jiao Tong University",
+      "USTC",
+      "Nanyang Technological University",
+      "Tsinghua University",
+      "Fudan University",
+      "CUHK",
+      "NVIDIA"
+    ],
+    "people": [
+      "Guanjie Chen",
+      "Runjia Qian",
+      "Zile Wang",
+      "Kai Zou",
+      "Yang Liu",
+      "Yaohui Wang",
+      "Yangguang Li"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/x2c6v8b4n1m5.png",
+    "image_prompt": "Photoreal newsroom scene: diverse researchers in a modern lab around a sleek humanoid robot, screens glow with abstract motion graphs (no text), wide-angle cinematic lighting, subtle futuristic cables, focus on collaborative teamwork and AI breakthrough, high detail, natural skin tones, depth of field, news photo style."
   },
   {
     "date": "2026-12-29",
     "source_file": "January 2 Tech News Briefing",
     "page": 1,
-    "title": "Telegram's TinyASR Switches to Apache 2.0 & Hits #1 on Hugging Face—75 Languages in 38 MB!",
-    "summary": "After relicensing from GPL-3.0 to permissive Apache 2.0 on December 29, 2026, Telegram's open-source TinyASR engine surged to the top of Hugging Face Trending entering January 1, 2027. The quantized ~60M-parameter INT4 Zipformer suite covers 75 languages across 30–38 MiB packs, runs completely offline in Rust/WASM up to 48x real-time on phones and 155x on Apple Silicon, and achieved 3.3% WER on VoxPopuli.",
+    "title": "Telegram's TinyASR Switches to Apache 2.0 & Hits #1 on Hugging Face\u201475 Languages in 38 MB!",
+    "summary": "After relicensing from GPL-3.0 to permissive Apache 2.0 on December 29, 2026, Telegram's open-source TinyASR engine surged to the top of Hugging Face Trending entering January 1, 2027. The quantized ~60M-parameter INT4 Zipformer suite covers 75 languages across 30\u201338 MiB packs, runs completely offline in Rust/WASM up to 48x real-time on phones and 155x on Apple Silicon, and achieved 3.3% WER on VoxPopuli.",
     "engagement": "Medium",
-    "raw_text": "Okay, this is easily my favorite tiny open-source drop heading into January. Telegram originally put its on-device speech-to-text engine TinyASR under GPL-3.0, which scared off a lot of commercial app builders—but on December 29, they flipped the license to Apache 2.0, and the project immediately rocketed to number one on Hugging Face Trending entering New Year's Day. Why is everyone freaking out over a 60-million-parameter model? Because each quantized INT4 pack is just 30 to 38 megabytes compressed, uses around 100 to 120 megabytes of RAM, and together 38 packs cover 75 languages and script variants. It ships with a zero-dependency Rust runtime that runs offline on phones, desktops, and straight inside your browser via WebAssembly—hitting 39x to 48x real-time on a Galaxy Z Fold7, 120x to 155x on an M5 Pro Mac, and even scoring a 3.3% word error rate on VoxPopuli. Throw in built-in voice activity detection and a 4-megabyte language detector, and honestly, we just got Whisper-class transcription that fits in a rounding error.",
+    "raw_text": "Okay, this is easily my favorite tiny open-source drop heading into January. Telegram originally put its on-device speech-to-text engine TinyASR under GPL-3.0, which scared off a lot of commercial app builders\u2014but on December 29, they flipped the license to Apache 2.0, and the project immediately rocketed to number one on Hugging Face Trending entering New Year's Day. Why is everyone freaking out over a 60-million-parameter model? Because each quantized INT4 pack is just 30 to 38 megabytes compressed, uses around 100 to 120 megabytes of RAM, and together 38 packs cover 75 languages and script variants. It ships with a zero-dependency Rust runtime that runs offline on phones, desktops, and straight inside your browser via WebAssembly\u2014hitting 39x to 48x real-time on a Galaxy Z Fold7, 120x to 155x on an M5 Pro Mac, and even scoring a 3.3% word error rate on VoxPopuli. Throw in built-in voice activity detection and a 4-megabyte language detector, and honestly, we just got Whisper-class transcription that fits in a rounding error.",
     "id": "l9k5j1h7g3f2",
     "category": "AI",
-    "companies": ["Telegram Messenger", "Hugging Face", "GitHub"],
+    "companies": [
+      "Telegram Messenger",
+      "Hugging Face",
+      "GitHub"
+    ],
     "people": [],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/l9k5j1h7g3f2.png",
+    "image_prompt": "News-style photoreal scene: sleek mobile phone showing abstract sound waves and an AI waveform, subtle globe with multi-language dots, open-source code symbols as soft overlays, dark tech background, bright cool rim light, depth of field, high detail, realistic, no text."
   },
   {
     "date": "2026-12-31",
@@ -300,12 +472,23 @@
     "title": "Scientists Discover Green Tea's EGCG Triggers GLP-1 Through Gut Bitter-Taste Receptors!",
     "summary": "A December 31, 2026 Frontiers in Nutrition study from Shibaura Institute of Technology and ITO EN found that green tea's EGCG raises plasma GLP-1 and improves glucose tolerance in mice by activating gut bitter-taste receptors rather than entering the bloodstream. Those acute metabolic effects vanished in Skn-1a knockout mice lacking bitter-taste signaling, while chronic EGCG reduced weight gain and hippocampal neuroinflammation in high-fat-diet rats.",
     "engagement": "Medium",
-    "raw_text": "Wait—scientists may have just cracked a mystery that puzzled nutrition researchers for decades, and it involves your morning green tea. On December 31, researchers from Japan's Shibaura Institute of Technology and ITO EN published a study in Frontiers in Nutrition looking at EGCG, green tea's famous antioxidant. For years, we knew EGCG barely gets absorbed into the bloodstream, yet it still somehow delivers metabolic benefits. Here's the wild part: the answer is literally bitter taste receptors inside the gut. In wild-type mice, oral EGCG triggered higher plasma GLP-1—yes, the same hormone family behind popular weight-loss drugs—while blunting blood sugar spikes. But when they gave EGCG to Skn-1a knockout mice missing that gut-brain bitter-taste pathway, those GLP-1 benefits completely disappeared. In longer-term rat tests on a high-fat, high-sugar diet, repeated EGCG also cut weight gain and adiposity while lowering brain inflammation markers. Now, I am definitely not telling anyone a cup of matcha equals Ozempic—these are animal studies—but understanding the gut-brain shortcut could inspire seriously smart metabolic research.",
+    "raw_text": "Wait\u2014scientists may have just cracked a mystery that puzzled nutrition researchers for decades, and it involves your morning green tea. On December 31, researchers from Japan's Shibaura Institute of Technology and ITO EN published a study in Frontiers in Nutrition looking at EGCG, green tea's famous antioxidant. For years, we knew EGCG barely gets absorbed into the bloodstream, yet it still somehow delivers metabolic benefits. Here's the wild part: the answer is literally bitter taste receptors inside the gut. In wild-type mice, oral EGCG triggered higher plasma GLP-1\u2014yes, the same hormone family behind popular weight-loss drugs\u2014while blunting blood sugar spikes. But when they gave EGCG to Skn-1a knockout mice missing that gut-brain bitter-taste pathway, those GLP-1 benefits completely disappeared. In longer-term rat tests on a high-fat, high-sugar diet, repeated EGCG also cut weight gain and adiposity while lowering brain inflammation markers. Now, I am definitely not telling anyone a cup of matcha equals Ozempic\u2014these are animal studies\u2014but understanding the gut-brain shortcut could inspire seriously smart metabolic research.",
     "id": "s8d4f2g6h1j9",
     "category": "Science",
-    "companies": ["Shibaura Institute of Technology", "ITO EN"],
-    "people": ["Yamato Yoshida", "Naomi Osakabe", "Makoto Ohmoto", "Keiko Abe", "Vittorio Calabrese"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "Shibaura Institute of Technology",
+      "ITO EN"
+    ],
+    "people": [
+      "Yamato Yoshida",
+      "Naomi Osakabe",
+      "Makoto Ohmoto",
+      "Keiko Abe",
+      "Vittorio Calabrese"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/s8d4f2g6h1j9.png",
+    "image_prompt": "Realistic high-quality news photo: scientist in lab coat examining green tea leaves and EGCG extract in glass vials; background shows mouse on sterile research platform and subtle gut/villus silhouette overlay with glowing receptors; mood clinical, bright, natural green accents, shallow depth of field, no text."
   },
   {
     "date": "2026-12-30",
@@ -314,11 +497,18 @@
     "title": "Judge Rejects Emergency Block in Meta AI-Layoff Bias Suit, Sends Claims to Arbitration",
     "summary": "On December 30, 2026, U.S. District Judge William H. Orrick denied a preliminary injunction requested by 25 former Meta employees laid off during the company's roughly 8,000-person May 2026 cuts, who alleged AI productivity metrics penalized workers with disabilities or protected leave. In a 21-page ruling, the judge found plaintiffs fell short of proving likely success on the merits, revoked anonymity for most claimants, and moved the dispute toward private arbitration.",
     "engagement": "Low",
-    "raw_text": "Here is an important legal update for anyone following workplace AI lawsuits. On December 30, U.S. District Judge William H. Orrick in Northern California issued a 21-page ruling denying an emergency injunction sought by 25 former Meta employees in Doe 1 v. Meta Platforms. Those workers were cut during Meta's May 2026 downsizing of roughly 8,000 roles, and they asked the court for reinstatement, pay, and benefits while arguing that Meta's AI productivity tracking and automated performance metrics unfairly penalized employees with disabilities or protected medical and family leave. Judge Orrick wasn't convinced at this early stage, writing that the plaintiffs are still a long way from showing they are likely to win on the merits—even though he did admit the record paints a more nuanced picture than Meta initially claimed. Most plaintiffs also lost anonymity, and the dispute now shifts into private arbitration. I think this case won't be the last of its kind, because proving algorithmic bias in layoffs is notoriously tough behind closed doors.",
+    "raw_text": "Here is an important legal update for anyone following workplace AI lawsuits. On December 30, U.S. District Judge William H. Orrick in Northern California issued a 21-page ruling denying an emergency injunction sought by 25 former Meta employees in Doe 1 v. Meta Platforms. Those workers were cut during Meta's May 2026 downsizing of roughly 8,000 roles, and they asked the court for reinstatement, pay, and benefits while arguing that Meta's AI productivity tracking and automated performance metrics unfairly penalized employees with disabilities or protected medical and family leave. Judge Orrick wasn't convinced at this early stage, writing that the plaintiffs are still a long way from showing they are likely to win on the merits\u2014even though he did admit the record paints a more nuanced picture than Meta initially claimed. Most plaintiffs also lost anonymity, and the dispute now shifts into private arbitration. I think this case won't be the last of its kind, because proving algorithmic bias in layoffs is notoriously tough behind closed doors.",
     "id": "v1b5n9m3k7p4",
     "category": "Business",
-    "companies": ["Meta Platforms", "U.S. District Court for the Northern District of California"],
-    "people": ["William H. Orrick"],
-    "created_at": "2027-01-01T23:05:00+05:30"
+    "companies": [
+      "Meta Platforms",
+      "U.S. District Court for the Northern District of California"
+    ],
+    "people": [
+      "William H. Orrick"
+    ],
+    "created_at": "2027-01-01T23:05:00+05:30",
+    "image_url": "images/02_01_27/v1b5n9m3k7p4.png",
+    "image_prompt": "Photorealistic newsroom scene: U.S. district courthouse exterior at dusk, judge\u2019s bench implied by blurred silhouettes, subtle courthouse columns, muted tones, reporters with cameras, distant city lights; dramatic legal atmosphere, shallow depth of field, high detail, no text."
   }
 ]
